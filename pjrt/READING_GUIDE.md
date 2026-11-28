@@ -120,8 +120,8 @@ adb shell -T sh "$deviceDir/pjrt/run_on_phone.sh" --abi
 adb shell -T sh "$deviceDir/pjrt/run_on_phone.sh" --async
 ```
 
-- **想看 JAX 调哪一个 C 函数。** 在 VS Code 选 `Mali phone: PJRT plugin in Python`。在 `client_create()` 看握手，在 `loaded_execute()` 看 `argument_lists`、`output_lists` 和 `device_complete_events`。要看实际 socket 发送，在插件的 `execute()` 或 `exchange()` 下断点。 [VS Code 调试说明](README.md#vs-code-调试)
-- **想看 GPU 真正拿到什么。** 选 `Mali phone: Android worker`，在 `load_module()` 或 `execute_module()` 下断点。按 F5 让 worker 继续，再运行任务 `Mali phone: run client against debug worker`。`execute_module()` 里看 `iree_runtime_call_invoke()` 前后的输入句柄、IREE 状态和输出 view。要从 `open_vulkan()` 开始单步，使用手动 LLDB 启动流程。 [手动 LLDB](README.md#android-调试入门)
+- **想看 JAX 调哪一个 C 函数。** 在 VS Code 选 `Mali phone: PJRT plugin in Python`。在 `client_create()` 看握手，在 `loaded_execute()` 看 `argument_lists`、`output_lists` 和 `device_complete_events`。要看实际 socket 发送，在插件的 `execute()` 或 `exchange()` 下断点。 [VS Code 调试说明](README.md#debug-with-vs-code)
+- **想看 GPU 真正拿到什么。** 选 `Mali phone: Android worker`，在 `load_module()` 或 `execute_module()` 下断点。按 F5 让 worker 继续，再运行任务 `Mali phone: run client against debug worker`。`execute_module()` 里看 `iree_runtime_call_invoke()` 前后的输入句柄、IREE 状态和输出 view。要从 `open_vulkan()` 开始单步，使用手动 LLDB 启动流程。 [手动 LLDB](README.md#debug-manually-with-lldb-and-adb)
 - **想验证队列里的引用。** 从 `abi_smoke.c` 的 `check_async()` 读。它暂停自己的 worker，提交两个有依赖的任务，在任务未完成时删除输入和 executable，再恢复 worker 检查输出。 [C ABI 测试](abi_smoke.c)
 - **想看重启后的缓存加载。** 用 `--cache`，从 `check_cache()` 追到 `executable_serialize()`、`read_serialized_image()` 和 `load_image()`。第二个进程移除编译器路径后仍能用保存的产物执行，这是判断确实复用镜像的依据。 [缓存 smoke](smoke.py) · [Python 调用示例](README.md#reuse-a-compiled-executable-after-restart)
 
