@@ -1,0 +1,102 @@
+{
+  "device": "vivo Y36m (Mali-G57 MC2, Android 13)",
+  "shape": {
+    "m": 4096,
+    "n": 1024,
+    "k": 1024
+  },
+  "benchmark": "24 synchronous calls with resident inputs per process. Results include all dispatches in the VMFB.",
+  "variants": {
+    "baseline": "4x64x8 tile and FP32 FMA",
+    "late": "Baseline SPIR-V with 20 widening conversions moved immediately before first use",
+    "half": "Same tile with FP16 FMA and a separate FP16-to-FP32 output dispatch",
+    "small": "2x32x8 tile and FP32 FMA"
+  },
+  "median_times_ms": {
+    "baseline": 111.0195417082688,
+    "late": 110.05613777084022,
+    "small": 385.79524983333613,
+    "half": 114.76391510417253
+  },
+  "process_times_ms": {
+    "baseline": [
+      112.15846483329035,
+      109.88061858324727
+    ],
+    "late": [
+      109.93625958334026,
+      110.17601595834019
+    ],
+    "small": [
+      386.6437947500003,
+      384.94670491667193
+    ],
+    "half": [
+      115.04682370832597,
+      114.48100650001909
+    ]
+  },
+  "mali_offline_compiler_2026_5_0": {
+    "baseline": {
+      "work_registers_used": 63,
+      "thread_occupancy": 50,
+      "stack_spill_bytes": 0,
+      "fp16_arithmetic": 0
+    },
+    "late": {
+      "work_registers_used": 63,
+      "thread_occupancy": 50,
+      "stack_spill_bytes": 0,
+      "fp16_arithmetic": 0
+    },
+    "half-0": {
+      "work_registers_used": 32,
+      "thread_occupancy": 100,
+      "stack_spill_bytes": 0,
+      "fp16_arithmetic": 100
+    },
+    "half-1": {
+      "work_registers_used": 13,
+      "thread_occupancy": 100,
+      "stack_spill_bytes": 0,
+      "fp16_arithmetic": null
+    },
+    "small-0": {
+      "work_registers_used": 25,
+      "thread_occupancy": 100,
+      "stack_spill_bytes": 0,
+      "fp16_arithmetic": 0
+    }
+  },
+  "device_output_comparison": {
+    "late": {
+      "bitwise_equal": true,
+      "relative_l2_error_percent": 0.0,
+      "max_abs_error": 0.0
+    },
+    "half": {
+      "bitwise_equal": false,
+      "relative_l2_error_percent": 0.1663349858551923,
+      "max_abs_error": 0.6631546020507812
+    },
+    "small": {
+      "bitwise_equal": true,
+      "relative_l2_error_percent": 0.0,
+      "max_abs_error": 0.0
+    }
+  },
+  "cpu_simulation_fp16_fma_chunk_size_to_fp32_sum_32x128_output_sample": {
+    "1024": {
+      "relative_l2_error_percent": 0.4673038738485622
+    },
+    "256": {
+      "relative_l2_error_percent": 0.23856620578008242
+    },
+    "64": {
+      "relative_l2_error_percent": 0.12129983374755418
+    },
+    "32": {
+      "relative_l2_error_percent": 0.08468478536796092
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "device": "vivo Y36m (Mali-G57 MC2, Android 13)",
+  "iree_commit": "e4a3b0405d7d23554da26403658d0e8c3c5ecf25",
+  "tools": {
+    "mali_offline_compiler": "2026.5.0",
+    "gatord": "9.9.1"
+  },
+  "gemm": {
+    "m": 4096,
+    "n": 1024,
+    "k": 1024,
+    "operand_type": "FP16",
+    "accumulator_type": "FP32",
+    "reduction_tile": 8,
+    "outputs_per_thread": [
+      2,
+      8
+    ],
+    "input_seed": 42
+  },
+  "benchmark": {
+    "order": [
+      "A",
+      "B",
+      "C",
+      "C",
+      "B",
+      "A"
+    ],
+    "synchronous_calls_per_trial": 32
+  },
+  "profile": {
+    "synchronous_calls": 96,
+    "steady_window": "One-second bins above 80% of the peak active cycles and FMA instruction count in the capture."
+  },
+  "variants": {
+    "A": {
+      "description": "Direct loads",
+      "workgroup": [
+        8,
+        2
+      ],
+      "output_tile": [
+        4,
+        64
+      ],
+      "shared_bytes": 0,
+      "barriers_per_reduction_tile": 0,
+      "storage_buffer_b_loads_per_thread_per_reduction_tile": 8,
+      "shader_sha256": "ea1b3438c2f801d34e36fe3831424d71ffc731fff9bad3a3019afe99e3191289",
+      "process_times_ms": [
+        110.49776921872478,
+        110.81193262496924
+      ],
+      "median_ms": 110.65485092184701,
+      "bitwise_equal_to_baseline": true,
+      "offline_compiler": {
+        "work_registers_used": 63,
+        "thread_occupancy": 50,
+        "stack_spill_bytes": 0,
+        "shared_storage_size": 0,
+        "longest_path_load_store_cycles": 1280.0
+      },
+      "streamline": {
+        "profiled_ms_per_call": 109.66981733334553,
+        "steady_one_second_bins": 21,
+        "totals": {
+          "fma_instructions": 25490060472,
+          "gpu_active_cycles": 19357340596,
+          "core_active_cycles": 38689713015,
+          "ls_full_read_cycles": 12737863599,
+          "ls_partial_read_cycles": 3184466881,
+          "ls_full_write_cycles": 0,
+          "ls_partial_write_cycles": 99516843,
+          "shader_external_read_beats": 13228794220,
+          "shader_l2_read_beats": 29712471259,
+          "shader_l2_write_back_beats": 204985482,
+          "aggregate_external_read_beats": 0,
+          "l2_read_lookups": 0
+        },
+        "shader_l2_read_beats_per_fma_instruction": 1.1656493044274328,
+        "shader_external_read_beats_per_fma_instruction": 0.5189785341832123
+      }
+    },
+    "B": {
+      "description": "Larger workgroup, direct loads",
+      "workgroup": [
+        8,
+        4
+      ],
+      "output_tile": [
+        8,
+        64
+      ],
+      "shared_bytes": 0,
+      "barriers_per_reduction_tile": 0,
+      "storage_buffer_b_loads_per_thread_per_reduction_tile": 8,
+      "shader_sha256": "c312c5bb7aef077068743410db28ea7d0e77a2e9e38841df6df34604dd3433b6",
+      "process_times_ms": [
+        107.3604039999907,
+        107.14305046872141
+      ],
+      "median_ms": 107.25172723435605,
+      "bitwise_equal_to_baseline": true,
+      "offline_compiler": {
+        "work_registers_used": 63,
+        "thread_occupancy": 50,
+        "stack_spill_bytes": 0,
+        "shared_storage_size": 0,
+        "longest_path_load_store_cycles": 1280.0
+      },
+      "streamline": {
+        "profiled_ms_per_call": 107.94831008331111,
+        "steady_one_second_bins": 20,
+        "totals": {
+          "fma_instructions": 24781724696,
+          "gpu_active_cycles": 18273160161,
+          "core_active_cycles": 36528825879,
+          "ls_full_read_cycles": 12384519582,
+          "ls_partial_read_cycles": 3096131024,
+          "ls_full_write_cycles": 0,
+          "ls_partial_write_cycles": 96750066,
+          "shader_external_read_beats": 12504616577,
+          "shader_l2_read_beats": 24052782549,
+          "shader_l2_write_back_beats": 199896466,
+          "aggregate_external_read_beats": 0,
+          "l2_read_lookups": 0
+        },
+        "shader_l2_read_beats_per_fma_instruction": 0.970585495725499,
+        "shader_external_read_beats_per_fma_instruction": 0.5045902466594007
+      }
+    },
+    "C": {
+      "description": "Larger workgroup, shared B only",
+      "workgroup": [
+        8,
+        4
+      ],
+      "output_tile": [
+        8,
+        64
+      ],
+      "shared_bytes": 1024,
+      "barriers_per_reduction_tile": 2,
+      "storage_buffer_b_loads_per_thread_per_reduction_tile": 2,
+      "shader_sha256": "347aa1072a6cc5ed851ff47301a179efdf09f0fbcc8e04e7293512df77e1d95c",
+      "process_times_ms": [
+        145.89983912507876,
+        145.81014678127246
+      ],
+      "median_ms": 145.8549929531756,
+      "bitwise_equal_to_baseline": true,
+      "offline_compiler": {
+        "work_registers_used": 62,
+        "thread_occupancy": 50,
+        "stack_spill_bytes": 0,
+        "shared_storage_size": 1024,
+        "longest_path_load_store_cycles": null
+      },
+      "streamline": {
+        "profiled_ms_per_call": 147.85966988540622,
+        "steady_one_second_bins": 28,
+        "totals": {
+          "fma_instructions": 25242475127,
+          "gpu_active_cycles": 25850867022,
+          "core_active_cycles": 51690658554,
+          "ls_full_read_cycles": 15776264745,
+          "ls_partial_read_cycles": 3155253903,
+          "ls_full_write_cycles": 3155252843,
+          "ls_partial_write_cycles": 98607916,
+          "shader_external_read_beats": 6472037314,
+          "shader_l2_read_beats": 19128250519,
+          "shader_l2_write_back_beats": 202446784,
+          "aggregate_external_read_beats": 0,
+          "l2_read_lookups": 0
+        },
+        "shader_l2_read_beats_per_fma_instruction": 0.7577803057252469,
+        "shader_external_read_beats_per_fma_instruction": 0.25639471887910636
+      }
+    }
+  }
+}
