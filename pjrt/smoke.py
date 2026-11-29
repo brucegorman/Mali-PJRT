@@ -3,12 +3,13 @@
 import argparse
 import os
 from pathlib import Path
-import select
 import signal
 import subprocess
 import tempfile
 import time
 import uuid
+
+from phone_python import ready_worker
 
 def check_device(missing_worker):
     import jax
@@ -334,15 +335,7 @@ def check_valhall():
 
 
 def run_worker(package, command, disconnect=False, async_probe=False, timeout=90):
-    socket_name = f"mali-pjrt-{uuid.uuid4().hex}"
-    environment = {**os.environ, "MALI_PJRT_SOCKET": socket_name}
-    worker = subprocess.Popen([str(package / "mali_worker"), socket_name],
-                              stdout=subprocess.PIPE, text=True, env=environment)
-    try:
-        if not select.select([worker.stdout], [], [], 5)[0]:
-            raise TimeoutError("Mali worker did not become ready")
-        if worker.stdout.readline().strip() != "READY":
-            raise RuntimeError("Mali worker stopped before becoming ready")
+    with ready_worker(package) as (worker, environment):
         pass_fds = ()
         if disconnect:
             pass_fds = (worker.stdout.fileno(),)
@@ -354,11 +347,6 @@ def run_worker(package, command, disconnect=False, async_probe=False, timeout=90
         expected_exit = -signal.SIGKILL if disconnect else 0
         if worker.wait(timeout=5) != expected_exit:
             raise RuntimeError("Mali worker did not shut down cleanly")
-    finally:
-        if worker.poll() is None:
-            worker.kill()
-            worker.wait()
-        worker.stdout.close()
 
 
 def main():

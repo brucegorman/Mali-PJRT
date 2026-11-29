@@ -59,7 +59,8 @@ def prepare():
         raise RuntimeError(f"Could not find the arm64 NDK lldb-server under {clang}")
     adb("push", str(servers[0]), f"{PHONE}/lldb-server")
     adb("shell", shlex.join(["mkdir", "-p", REMOTE_PACKAGE]))
-    package_files = ("mali_worker", "run_on_phone.sh", "smoke.py", "training_fixture.py", "jax_plugins")
+    package_files = ("mali_worker", "run_on_phone.sh", "phone_python.py", "smoke.py",
+                     "training_fixture.py", "jax_plugins")
     adb("push", *(str(PACKAGE / name) for name in package_files), f"{REMOTE_PACKAGE}/")
     adb("shell", shlex.join(["chmod", "700", f"{PHONE}/lldb-server", f"{REMOTE_PACKAGE}/mali_worker"]))
 

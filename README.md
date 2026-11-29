@@ -1,6 +1,34 @@
 # JAX on Mali
 
-The Android training test runs JAX tracing and IREE compilation on the phone's arm64 CPU, then executes the resulting graph on Mali. Python and the IREE compiler run through a local arm64 glibc loader. The Android IREE runner uses the phone's native Vulkan driver. Direct JAX JIT through a single PJRT process remains a separate milestone.
+JAX traces models and IREE compiles them on the phone's arm64 CPU. The Android worker executes the resulting graph on Mali through the phone's native Vulkan driver. Python and the IREE compiler use a bundled glibc loader. The offline bundle runs ordinary Python scripts with JAX's `mali` backend.
+
+## Install the offline Android bundle
+
+Use an arm64 Android phone with API 29 or newer and a compatible Mali Vulkan driver. The bundle pins Python 3.11, JAX and jaxlib 0.6.1, and IREE 3.11.0. Setup runs offline and checks device discovery, buffer transfers, JIT, and training. [Build the bundle](pjrt/README.md#build-the-offline-bundle)
+
+Download `jax-mali-android-arm64.tar` from GitHub Releases. From PowerShell, upload the archive and install it in a fresh directory. [GitHub Releases](https://github.com/brucegorman/Mali-PJRT/releases)
+
+```powershell
+$deviceDir = (adb shell mktemp -d /data/local/tmp/jax-mali.XXXXXX).Trim()
+adb push build/jax-mali-android-arm64.tar "$deviceDir/bundle.tar"
+adb shell -T "tar -xf '$deviceDir/bundle.tar' -C '$deviceDir' && sh '$deviceDir/jax-mali-android-arm64/install.sh'"
+```
+
+Run your script with the included launcher. It starts a worker for the Python process and selects `mali` as JAX's default backend. It forwards Python options such as `-m` and `-c` and returns the Python process's exit status.
+
+```powershell
+adb push model.py "$deviceDir/model.py"
+adb shell -T "$deviceDir/jax-mali-android-arm64/mali-python" "$deviceDir/model.py"
+```
+
+```python
+import jax
+import jax.numpy as jnp
+
+print(jax.devices("mali"))
+x = jnp.arange(4, dtype=jnp.float32)
+print(jax.jit(lambda v: v * v)(x).block_until_ready())
+```
 
 ## Compile and train on the phone
 

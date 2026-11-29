@@ -4,6 +4,16 @@ This backend lets JAX 0.6.1 compile and run single-device JIT workloads on a Mal
 
 [Source reading guide (Chinese)](READING_GUIDE.md) · [Bug and reproduction log](BUGS.md) · [Benchmarks](../benchmarks/README.md)
 
+## Build the offline bundle
+
+Run `pjrt/build.py` as described below. With the matching arm64 archives and wheels in `build/phone-assets`, create the phone bundle from the repository root.
+
+```powershell
+python pjrt/package_phone.py
+```
+
+`build/jax-mali-android-arm64.tar` contains the Linux arm64 PJRT plugin, the native Android worker, the pinned Python and IREE compiler environment, and the launcher. `--package`, `--assets`, and `--output` override the default paths. [Install and run your own script](../README.md#install-the-offline-android-bundle)
+
 ## Build and check
 
 Set up Python, CMake, Ninja, and Zig. Prepare IREE v3.11 and its host generators, then set up the Python and compiler environment on the phone. Run the commands below from the repository root. Replace `$deviceDir` with the directory prepared for your phone. [Build the Android runtime](../README.md#build-the-android-runtime) · [Set up the phone](../README.md#compile-and-train-on-the-phone)

@@ -96,7 +96,7 @@ def main():
                    check=True, env=worker_env)
     shutil.copy2(android_build / "tools/mali_worker", output)
     shutil.copy2(SOURCE / "jax_plugins/mali/__init__.py", package)
-    for name in ("run_on_phone.sh", "smoke.py"):
+    for name in ("run_on_phone.sh", "smoke.py", "phone_python.py"):
         shutil.copy2(SOURCE / name, output)
     shutil.copy2(ROOT / "smoke.py", output / "training_fixture.py")
     print(output)
