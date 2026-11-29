@@ -1,0 +1,124 @@
+{
+  "blocks": [
+    {
+      "block": 1,
+      "wall_ns": 5376855616,
+      "dispatches": 168,
+      "copies": 96,
+      "copy_bytes": 69402688,
+      "compute_ns": 5284332395,
+      "copy_ns": 29059233
+    },
+    {
+      "block": 2,
+      "wall_ns": 5338740077,
+      "dispatches": 168,
+      "copies": 96,
+      "copy_bytes": 69402688,
+      "compute_ns": 5250782394,
+      "copy_ns": 29243464
+    },
+    {
+      "block": 3,
+      "wall_ns": 5348853154,
+      "dispatches": 168,
+      "copies": 96,
+      "copy_bytes": 69402688,
+      "compute_ns": 5260946470,
+      "copy_ns": 27761156
+    },
+    {
+      "block": 4,
+      "wall_ns": 5347595385,
+      "dispatches": 168,
+      "copies": 96,
+      "copy_bytes": 69402688,
+      "compute_ns": 5256723780,
+      "copy_ns": 29522462
+    },
+    {
+      "block": 5,
+      "wall_ns": 5389732077,
+      "dispatches": 168,
+      "copies": 96,
+      "copy_bytes": 69402688,
+      "compute_ns": 5297805164,
+      "copy_ns": 29161771
+    },
+    {
+      "block": 6,
+      "wall_ns": 5329776923,
+      "dispatches": 168,
+      "copies": 96,
+      "copy_bytes": 69402688,
+      "compute_ns": 5237437778,
+      "copy_ns": 26073693
+    },
+    {
+      "block": 7,
+      "wall_ns": 5375879077,
+      "dispatches": 168,
+      "copies": 96,
+      "copy_bytes": 69402688,
+      "compute_ns": 5284527626,
+      "copy_ns": 26384384
+    },
+    {
+      "block": 8,
+      "wall_ns": 5325708000,
+      "dispatches": 168,
+      "copies": 96,
+      "copy_bytes": 69402688,
+      "compute_ns": 5236252855,
+      "copy_ns": 26498693
+    },
+    {
+      "block": 9,
+      "wall_ns": 5404952923,
+      "dispatches": 168,
+      "copies": 96,
+      "copy_bytes": 69402688,
+      "compute_ns": 5326672937,
+      "copy_ns": 26672694
+    },
+    {
+      "block": 10,
+      "wall_ns": 5323432308,
+      "dispatches": 168,
+      "copies": 96,
+      "copy_bytes": 69402688,
+      "compute_ns": 5241624547,
+      "copy_ns": 25246155
+    },
+    {
+      "block": 11,
+      "wall_ns": 5375406539,
+      "dispatches": 168,
+      "copies": 96,
+      "copy_bytes": 69402688,
+      "compute_ns": 5286175627,
+      "copy_ns": 28440231
+    },
+    {
+      "block": 12,
+      "wall_ns": 5345460000,
+      "dispatches": 168,
+      "copies": 96,
+      "copy_bytes": 69402688,
+      "compute_ns": 5255824240,
+      "copy_ns": 27980463
+    }
+  ],
+  "totals": {
+    "wall_ns": 64282392079,
+    "dispatches": 2016,
+    "copies": 1152,
+    "copy_bytes": 832832256,
+    "compute_ns": 63219105813,
+    "copy_ns": 332044399,
+    "compute_fraction": 0.9834591366062845,
+    "copy_fraction": 0.005165402037185132,
+    "outside_timestamp_pairs_ns": 731241867
+  },
+  "control_wall_s": 63.851
+}

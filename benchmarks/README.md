@@ -34,6 +34,27 @@ The probe ran the default and four tile/workgroup candidates twice in forward an
 - **Valhall tiling.** `MALI_IREE_TUNING_SPEC` enables the selected tuning spec. It changes two matching mixed-precision gradients from `8 × 2` workgroups and `4 × 64 × 8` tiles to `8 × 4` workgroups and `16 × 64 × 16` tiles. The two backward GEMMs take about 42% less time in the probe. All four forward candidates were slower than the default. The FP32 control and standalone GEMM use the compiler's default tiles. [Compiler entry point](../pjrt/executable.c) · [Gradient tuning spec](data/valhall-y36m/reuse-gradients.mlir)
 - **Dispatch count.** The on-device IREE compiler emits 21 compute dispatches and 12 buffer copies per optimizer step in both the default and gradient-tuned graphs. The count comes from the generated HAL loop.
 
+### Training dispatch timestamps and buffer copies
+
+With `reuse-gradients`, the 96-step workload ran as 12 JAX executions of eight steps each. The control used the same worker without timestamp collection and took **63.851 s**. The instrumented pass used Vulkan timestamp pairs around compute dispatches and buffer copies. Each host measurement spans a JAX call and `block_until_ready()`.
+
+| Interval in the instrumented pass | Total | Share of wall time |
+|---|---:|---:|
+| Host wall time across 12 executions | 64.282 s | 100% |
+| 2,016 compute dispatch timestamp intervals | 63.219 s | 98.35% |
+| 1,152 buffer copy timestamp intervals | 0.332 s | 0.52% |
+| Wall time outside the timestamp pairs | 0.731 s | 1.14% |
+
+Subtracting compute intervals alone leaves **1.063 s**, which includes the timed copies. The remaining time can include command recording, synchronization, device gaps, JAX and worker scheduling, and socket traffic. Some CPU and GPU work can overlap. Timestamp insertion also changes scheduling, so this breakdown does not measure exclusive IPC costs or hardware utilization. Both runs reached `0.3545` held-out cross-entropy and `0.9831` NDCG@5. [Per-execution timings](data/valhall-y36m/training-timestamps.json)
+
+The 12 copies per step move the FP32 parameter and momentum buffers into the graph's transient allocation. Their logical payload is **8.27 MiB per step**. The two 4 MiB moves account for about 97% of the payload. CPU and GPU share physical memory on the Y36m, but these commands already move data between device buffer ranges. The compiler needs a lifetime and aliasing proof to remove them.
+
+Adding JAX `donate_argnums=(0,)` generated 12 `tf.aliasing_output` annotations. The pinned IREE compiler still emitted all 12 copies with the same sizes. A compiler-level experiment can keep the original state read-only and have the update kernels write the next state directly into alternate GPU ranges. Actual aliasing of caller-provided state would also require the backend and the caller to agree that the donated contents may be overwritten.
+
+```powershell
+.venv/Scripts/python.exe benchmarks/profile_valhall.py build/y36m-training-profile
+```
+
 ### Standalone GEMM profiling
 
 A separate Streamline capture repeated the 512-call Mali GEMM in **58.096 s** at **75.70 GFLOP/s**. Across 57 steady one-second bins, FMA pipe utilization was **65.25%**, and **99.994%** of warps used the full register allocation. Shader-side load/store read beats were nonzero. The L2 lookup and aggregate external-bus counters returned zero under load, so this capture leaves the cache hit rate and DRAM bandwidth unresolved. [Counter totals and sample selection](data/valhall-y36m/streamline-gemm.json)

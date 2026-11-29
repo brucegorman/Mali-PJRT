@@ -1,5 +1,6 @@
 """Run the sustained training and GEMM fixtures on the phone."""
 
+import os
 from pathlib import Path
 import sys
 import time
@@ -140,11 +141,16 @@ def benchmark_sustained_training(platform, width, blocks, precision):
 
     durations = []
     state = initial_state
+    trace = os.environ.get("MALI_VULKAN_TIMESTAMPS") is not None
     for block in range(1, blocks + 1):
+        if trace:
+            print(f"MALI_PROFILE_BEGIN {block}", file=sys.stderr, flush=True)
         start = time.perf_counter()
         state = train(state, batches, labels)
         jax.block_until_ready(state)
         elapsed = time.perf_counter() - start
+        if trace:
+            print(f"MALI_PROFILE_END {block} {elapsed * 1e9:.0f}", file=sys.stderr, flush=True)
         durations.append(elapsed)
         print(f"block={block}/{blocks}, train_s={elapsed:.3f}, "
               f"pairs_per_s={pairs_per_block / elapsed:.0f}", flush=True)
