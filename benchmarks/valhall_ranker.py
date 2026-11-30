@@ -1,5 +1,6 @@
 """Run the sustained training and GEMM fixtures on the phone."""
 
+from functools import partial
 import os
 from pathlib import Path
 import sys
@@ -39,28 +40,32 @@ def matmul_fp16_to_fp32(left, right):
     return jnp.matmul(left, right, preferred_element_type=jnp.float32)
 
 
-@jax.custom_vjp
-def mixed_matmul(left, right):
+@partial(jax.custom_vjp, nondiff_argnums=(2,))
+def mixed_matmul(left, right, pack_input_gradient=False):
     return matmul_fp16_to_fp32(left.astype(jnp.float16), right.astype(jnp.float16))
 
 
-def mixed_matmul_forward(left, right):
+def mixed_matmul_forward(left, right, pack_input_gradient):
     left = left.astype(jnp.float16)
     right = right.astype(jnp.float16)
     return matmul_fp16_to_fp32(left, right), (left, right)
 
 
-def mixed_matmul_backward(inputs, grad):
+def mixed_matmul_backward(pack_input_gradient, inputs, grad):
     left, right = inputs
     grad = grad.astype(jnp.float16)
-    return matmul_fp16_to_fp32(grad, right.T), matmul_fp16_to_fp32(left.T, grad)
+    transposed = right.T
+    if pack_input_gradient and right.shape == (1024, 1024) and grad.shape == (4096, 1024):
+        # Keep the transpose in its own dispatch so GEMM loads adjacent output columns.
+        transposed = jax.lax.optimization_barrier(transposed)
+    return matmul_fp16_to_fp32(grad, transposed), matmul_fp16_to_fp32(left.T, grad)
 
 
 mixed_matmul.defvjp(mixed_matmul_forward, mixed_matmul_backward)
 
 
-def predict(params, features, *, mixed_precision=False):
-    matmul = mixed_matmul if mixed_precision else jnp.matmul
+def predict(params, features, *, mixed_precision=False, pack_input_gradient=False):
+    matmul = partial(mixed_matmul, pack_input_gradient=pack_input_gradient) if mixed_precision else jnp.matmul
     for weights, bias in params[:-1]:
         features = jax.nn.relu(matmul(features, weights) + bias)
     weights, bias = params[-1]
@@ -75,11 +80,11 @@ def numpy_predict(params, features):
     return (features @ weights + bias).squeeze(-1)
 
 
-def train_epoch(state, batches, labels, *, learning_rate=0.04, mixed_precision=False):
+def train_epoch(state, batches, labels, *, learning_rate=0.04, mixed_precision=False, pack_input_gradient=False):
     loss_scale = 128.0 if mixed_precision else 1.0
 
     def loss(params, batch, target):
-        logits = predict(params, batch, mixed_precision=mixed_precision)
+        logits = predict(params, batch, mixed_precision=mixed_precision, pack_input_gradient=pack_input_gradient)
         return jnp.mean(jax.nn.softplus(logits) - target * logits) * loss_scale
 
     def step(state, batch):
@@ -127,10 +132,11 @@ def benchmark_sustained_training(platform, width, blocks, precision):
     jax.block_until_ready((initial_state, batches, labels))
 
     learning_rate = 0.04 * min(1, 256 / width)
-    train_jit = jax.jit(train_epoch, static_argnames=("learning_rate", "mixed_precision"))
+    train_jit = jax.jit(train_epoch, static_argnames=("learning_rate", "mixed_precision", "pack_input_gradient"))
     start = time.perf_counter()
     train = train_jit.lower(initial_state, batches, labels, learning_rate=learning_rate,
-                            mixed_precision=precision == "mixed").compile()
+                            mixed_precision=precision in ("mixed", "mixed-packed"),
+                            pack_input_gradient=precision == "mixed-packed").compile()
     compile_seconds = time.perf_counter() - start
     parameter_count = sum(param.size for param in jax.tree.leaves(initial))
     print(f"platform={platform}, device={device.device_kind}, layers={layer_sizes}, "
@@ -168,6 +174,7 @@ def benchmark_sustained_training(platform, width, blocks, precision):
           flush=True)
     if not (np.isfinite(final_loss) and final_loss < initial_loss):
         raise RuntimeError("Sustained training did not improve the held-out loss")
+    return state
 
 
 def benchmark_sustained_gemm(platform):
@@ -212,7 +219,7 @@ def main():
     if client:
         arguments.pop(0)
     case, = arguments or ["mixed"]
-    if case not in ("mixed", "fp32", "gemm"):
+    if case not in ("mixed", "mixed-packed", "fp32", "gemm"):
         raise ValueError(f"Unknown benchmark: {case}")
     if platform == "mali" and not client:
         from pjrt_smoke import run_worker

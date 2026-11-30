@@ -176,6 +176,9 @@ def valhall(output, remote, zig, revisions, *, resume):
         config = "baseline" if profile == "cpu" else profile
         text = phone_run(output, remote, training.name, f"train-{profile}", [platform], config, resume=resume)
         runs.append(training_record(profile, text))
+    text = phone_run(output, remote, training.name, "train-reuse-gradients-packed", ["mali", "mixed-packed"],
+                     "reuse-gradients", resume=resume)
+    runs.append(training_record("reuse-gradients-packed", text))
 
     write_json(output / "results.json", {
         "device": {"model": "vivo Y36m (V2318A)", "soc": "MT6833", "gpu": "Mali-G57 MC2", "android": 13},
