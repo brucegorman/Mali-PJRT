@@ -1,0 +1,294 @@
+{
+  "device": "vivo Y36m (V2318A), Mali-G57 MC2, Android 13",
+  "jax": "0.6.1",
+  "iree": "3.11.0",
+  "fixture_sha256": "68595b6fc300424396ef03f6e25b0475e89b1036946493b676a3104580b411e8",
+  "tuning_spec_sha256": "1e89c7b3a265f79b8fe69771c0f625d694a6e8f46ae8ceed3e8e34d211231691",
+  "input_gradient": {
+    "m_n_k": [
+      4096,
+      1024,
+      1024
+    ],
+    "input_type": "FP16",
+    "accumulator_type": "FP32",
+    "packed_weight_bytes": 2097152,
+    "probe_order": "direct, packed, packed, direct",
+    "probe_calls_per_trial": 16,
+    "probe_ms_per_call": {
+      "direct": [
+        559.877,
+        566.968
+      ],
+      "packed": [
+        120.353,
+        120.558
+      ]
+    },
+    "includes_transpose": true,
+    "outputs_checked": 4194304,
+    "bitwise_equal": true,
+    "numpy_reference_passed": true
+  },
+  "tile_screen": {
+    "candidates_per_shape": 28,
+    "calls_per_initial_trial": 5,
+    "calls_per_final_trial": 24,
+    "tile_key_order": [
+      "workgroup_x",
+      "workgroup_y",
+      "thread_m",
+      "thread_n",
+      "reduction_k"
+    ],
+    "methods": "Independent IREE benchmark-module processes, resident inputs, reverse-order retest of three finalists per shape.",
+    "finalist_ms_per_call": {
+      "gemm": {
+        "current": [
+          110.324,
+          110.173
+        ],
+        "t8-2-4-8-8": [
+          96.233,
+          96.927
+        ],
+        "t8-4-4-8-8": [
+          96.868,
+          97.037
+        ],
+        "t4-4-4-8-8": [
+          97.789,
+          97.254
+        ]
+      },
+      "input_gradient": {
+        "current": [
+          363.145,
+          363.544
+        ],
+        "t4-4-4-4-16": [
+          231.574,
+          231.024
+        ],
+        "t4-8-4-8-8": [
+          241.893,
+          242.934
+        ],
+        "t4-4-4-8-8": [
+          258.334,
+          259.231
+        ]
+      },
+      "weight_gradient": {
+        "current": [
+          110.988,
+          111.387
+        ],
+        "t8-4-4-8-4": [
+          98.246,
+          98.183
+        ],
+        "t4-4-4-8-8": [
+          104.191,
+          103.769
+        ],
+        "t8-4-4-8-32": [
+          105.829,
+          105.648
+        ]
+      }
+    },
+    "training_updates_per_screen_trial": 16,
+    "training_screen_s": {
+      "reuse-gradients": 11.206,
+      "reuse-gradients-packed": 6.403,
+      "retiled-weight-packed": 6.666,
+      "retiled-forward-and-weight-packed": 8.264,
+      "retiled-forward-and-gradients": 8.83
+    }
+  },
+  "training": {
+    "layers": [
+      32,
+      1024,
+      1024,
+      1
+    ],
+    "batch_size": 4096,
+    "updates": 96,
+    "runs_order": "Mali ABBA followed by CPU, fresh processes",
+    "timed_phase": "Twelve synchronized eight-update calls after one untimed warm-up. Compilation excluded.",
+    "runs": [
+      {
+        "case": "full-1-A",
+        "profile": "reuse-gradients",
+        "mode": "mixed",
+        "platform": "mali",
+        "seconds": 65.905,
+        "pairs_per_s": 5966,
+        "first_window_pairs_per_s": 5685,
+        "last_window_pairs_per_s": 6127,
+        "loss_before": 0.9799,
+        "loss_after": 0.3545,
+        "accuracy": 0.854,
+        "ndcg_at_5": 0.9831,
+        "state_sha256": "4a3c1bef5fa8fe414d44af811d039edb3ecbbbee8646a4c6005b580f11d5e9bc",
+        "blocks_s": [
+          6.609,
+          5.704,
+          5.342,
+          5.403,
+          5.317,
+          5.397,
+          5.342,
+          5.4,
+          5.325,
+          5.395,
+          5.347,
+          5.325
+        ],
+        "compile_and_load_s": 5.61
+      },
+      {
+        "case": "full-2-B",
+        "profile": "reuse-gradients",
+        "mode": "mixed-packed",
+        "platform": "mali",
+        "seconds": 38.444,
+        "pairs_per_s": 10228,
+        "first_window_pairs_per_s": 10224,
+        "last_window_pairs_per_s": 10243,
+        "loss_before": 0.9799,
+        "loss_after": 0.3545,
+        "accuracy": 0.854,
+        "ndcg_at_5": 0.9831,
+        "state_sha256": "4a3c1bef5fa8fe414d44af811d039edb3ecbbbee8646a4c6005b580f11d5e9bc",
+        "blocks_s": [
+          3.191,
+          3.2,
+          3.216,
+          3.213,
+          3.206,
+          3.204,
+          3.205,
+          3.213,
+          3.185,
+          3.195,
+          3.209,
+          3.208
+        ],
+        "compile_and_load_s": 5.692
+      },
+      {
+        "case": "full-3-B",
+        "profile": "reuse-gradients",
+        "mode": "mixed-packed",
+        "platform": "mali",
+        "seconds": 38.74,
+        "pairs_per_s": 10150,
+        "first_window_pairs_per_s": 9864,
+        "last_window_pairs_per_s": 10307,
+        "loss_before": 0.9799,
+        "loss_after": 0.3545,
+        "accuracy": 0.854,
+        "ndcg_at_5": 0.9831,
+        "state_sha256": "4a3c1bef5fa8fe414d44af811d039edb3ecbbbee8646a4c6005b580f11d5e9bc",
+        "blocks_s": [
+          3.654,
+          3.267,
+          3.183,
+          3.185,
+          3.194,
+          3.172,
+          3.186,
+          3.182,
+          3.169,
+          3.185,
+          3.183,
+          3.179
+        ],
+        "compile_and_load_s": 5.1
+      },
+      {
+        "case": "full-4-A",
+        "profile": "reuse-gradients",
+        "mode": "mixed",
+        "platform": "mali",
+        "seconds": 63.237,
+        "pairs_per_s": 6218,
+        "first_window_pairs_per_s": 6185,
+        "last_window_pairs_per_s": 6229,
+        "loss_before": 0.9799,
+        "loss_after": 0.3545,
+        "accuracy": 0.854,
+        "ndcg_at_5": 0.9831,
+        "state_sha256": "4a3c1bef5fa8fe414d44af811d039edb3ecbbbee8646a4c6005b580f11d5e9bc",
+        "blocks_s": [
+          5.424,
+          5.245,
+          5.257,
+          5.266,
+          5.262,
+          5.239,
+          5.264,
+          5.238,
+          5.265,
+          5.249,
+          5.277,
+          5.252
+        ],
+        "compile_and_load_s": 5.065
+      },
+      {
+        "case": "full-5-cpu",
+        "profile": "none",
+        "mode": "mixed",
+        "platform": "cpu",
+        "seconds": 57.601,
+        "pairs_per_s": 6827,
+        "first_window_pairs_per_s": 6357,
+        "last_window_pairs_per_s": 8133,
+        "loss_before": 0.9799,
+        "loss_after": 0.3545,
+        "accuracy": 0.854,
+        "ndcg_at_5": 0.9831,
+        "state_sha256": "f8b720a6efc1786e733dac65e7fe3b2dba2f01ae6fcec176ccf9144693485090",
+        "blocks_s": [
+          5.113,
+          5.113,
+          5.127,
+          5.266,
+          5.135,
+          4.933,
+          5.237,
+          5.561,
+          4.016,
+          4.047,
+          4.059,
+          3.995
+        ],
+        "compile_and_load_s": 0.935
+      }
+    ],
+    "mali_state_comparisons": [
+      {
+        "trial": "full-2-B",
+        "bitwise": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0
+      },
+      {
+        "trial": "full-3-B",
+        "bitwise": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0
+      },
+      {
+        "trial": "full-4-A",
+        "bitwise": true,
+        "max_abs": 0.0,
+        "relative_l2": 0.0
+      }
+    ]
+  }
+}

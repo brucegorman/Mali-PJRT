@@ -1,0 +1,51 @@
+{
+  "device": {
+    "model": "vivo Y36m (V2318A)",
+    "soc": "MT6833",
+    "gpu": "Mali-G57 MC2",
+    "android": 13
+  },
+  "valhall_source_revision": "a6fa8e57985f55e2537df3f64739345693f26a16",
+  "iree_source_revision": "e4a3b0405d7d23554da26403658d0e8c3c5ecf25",
+  "jax_version": "0.6.1",
+  "qwen_source_revision": "7c329d8d8bf97dd8a3b771588d26d35bfc58a70f",
+  "recovery": "ADB exited with status 255 before train-reuse emitted output. The Valhall runner resumed from completed cases after device reconnection.",
+  "training": {
+    "updates": 96,
+    "batch_size": 4096,
+    "timing": "Wall time for 12 synchronized eight-update calls after warm-up, excluding compilation.",
+    "mixed_precision_wall_s": {
+      "cpu": 61.561,
+      "baseline": 84.951,
+      "reuse-gradients": 65.247,
+      "reuse": 77.055,
+      "reuse-gradients-packed": 38.86
+    },
+    "fp32_wall_s": {
+      "cpu": 45.197,
+      "mali": 105.895
+    },
+    "mixed_precision_validation_metrics": {
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    }
+  },
+  "standalone_fp16_fp32_gemm_gflops": {
+    "cpu": 58.82,
+    "mali": 75.41
+  },
+  "qwen": {
+    "comparison_count": 12,
+    "total_compared_logits": 54696960,
+    "bitwise_mismatches": 0,
+    "aligned_96_token_warm_p50_ms": {
+      "cpu": 54.7515,
+      "mali": 261.827039
+    },
+    "paired_96_token_warm_p50_ms": 252.750038,
+    "paired_vulkan_calls": 4562,
+    "paired_bitwise_mismatches": 0
+  }
+}

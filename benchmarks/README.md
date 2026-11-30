@@ -92,6 +92,25 @@ B took **3.1% less time** than A. C took **36.0% more time** than B. Mali Offlin
 
 In separate Streamline captures, B reduced shader-side L2 read beats per FMA instruction by **16.7%** relative to A. C reduced shader-side external read beats per FMA instruction by **49.2%** relative to B, while adding full-width load/store writes and increasing full-width read cycles per FMA instruction. The aggregate bus and L2 lookup counters returned zero, leaving DRAM traffic unmeasured. These results cover one standalone forward GEMM shape. [Timing and counter data](data/valhall-y36m/workgroup-b-reuse.json)
 
+### Packed weights for the input-gradient GEMM
+
+The optimization log traces the decisions from the original training profile through the emitted operand layout and full-suite rerun. [Training optimization log](OPTIMIZATION_LOG.md)
+
+The middle layer computes the input gradient as `dY @ W.T`. Folding that transpose into the contraction makes adjacent output columns read weights from different rows. The `mixed-packed` case inserts a JAX optimization barrier after `W.T` for the `4096 × 1024 × 1024` gradient only. On-device IREE emits a separate 2 MiB FP16 transpose and then a GEMM with a contiguous right-hand operand along the output columns. FP32 accumulation and optimizer state use the same precision in both cases. [Training fixture](valhall_ranker.py)
+
+On the Y36m, the isolated JAX input-gradient probe used resident operands, two trials of 16 synchronized calls per case in ABBA order, and the same tuning spec in both cases. The median of the two trial means was **563.42 ms** for the direct contraction and **120.46 ms** with packing, including the transpose. All 4,194,304 outputs matched bit for bit and passed the FP32 NumPy comparison.
+
+An IREE runner screened 28 tile configurations per dense shape and retested the three fastest per shape with 24 calls per process in forward and reverse order. The best isolated forward, input-gradient and weight-gradient tiles took 96.58, 231.30 and 98.21 ms, respectively, versus 110.25, 363.34 and 111.19 ms with `reuse-gradients`. In the separate 16-step training screen, packing alone took **6.403 s**, the new weight-gradient tile with packing took **6.666 s**, and adding the new forward tile took **8.264 s**. Retiling all three contractions with direct weight access took **8.830 s**. The original training control took **11.206 s**. The full training comparison uses the existing `reuse-gradients` spec with packing enabled for the selected run.
+
+The full 96-step training comparison ran in ABBA order in fresh processes. After compilation and one untimed warm-up, each run timed 12 synchronized calls of eight updates each. The original and packed variants used the same input data, initialization, sample order and IREE tuning spec.
+
+| Mali configuration | 96-step trials | Mean |
+|---|---:|---:|
+| `reuse-gradients` | 65.905 s, 63.237 s | 64.571 s |
+| `reuse-gradients` with packed input-gradient weights | 38.444 s, 38.740 s | **38.592 s** |
+
+Packing cut mean training time by **40.2%**. A subsequent mixed-precision CPU run on the same phone took **57.601 s**, giving the packed Mali path **1.49×** its training throughput. Each GPU run reached held-out cross-entropy **0.3545** and NDCG@5 **0.9831**. The final weights and momentum matched bit for bit across all four GPU runs. [Trial timings and numerical checks](data/valhall-y36m/packed-input-gradient.json)
+
 ## Qwen Q4 decode
 
 The model uses Q4_0 weights. The Mali projections use Q8_0 inputs, integer products, and FP32 scaling and accumulation. With shader profiling disabled, the 96-token run measured a steady-state p50 of **56.38 ms/token** on the CPU and **259.19 ms/token** on Mali hybrid. All 14,585,856 teacher-forced logits matched bit for bit. [96-token measurements](data/qwen-y36m/shape-profile/long-aligned/compare.json)
@@ -115,5 +134,12 @@ python benchmarks/plot_qwen.py --qwen-results build/y36m-rerun/qwen --out build/
 ```
 
 Use `--suite qwen` or `--suite valhall` to run one suite. Valhall's `--resume` reuses successful runs when the device, bundle, and tuning specs match. To rebuild the four figures from the checked-in data, run `python benchmarks/plot_qwen.py`. [Benchmark runner](run_y36m.py)
+
+The Valhall suite records the packed run as `reuse-gradients-packed`. To run it directly with an installed Android bundle, substitute the bundle's installation path in the final command. [Android bundle installation](../README.md#install-the-offline-android-bundle)
+
+```powershell
+adb push benchmarks/valhall_ranker.py benchmarks/data/valhall-y36m/reuse-gradients.mlir /data/local/tmp/
+adb shell 'MALI_IREE_TUNING_SPEC=/data/local/tmp/reuse-gradients.mlir /data/local/tmp/jax-mali-android-arm64/mali-python /data/local/tmp/valhall_ranker.py mali client mixed-packed'
+```
 
 Use `--suite power` or the standalone collector for power measurements. Whole-phone energy at the battery requires a valid discharge window. An external meter can record power separately. [Power collector](capture_power.py) · [Energy plots](plot_energy.py)
