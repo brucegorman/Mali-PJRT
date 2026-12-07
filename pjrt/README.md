@@ -2,7 +2,7 @@
 
 This backend lets JAX 0.6.1 compile and run single-device JIT workloads on a Mali GPU. On the phone, the Linux arm64 PJRT plugin connects to an Android worker over an abstract Unix socket. IREE compiles StableHLO into a VMFB on the phone, and the worker executes it on Vulkan. JAX exposes the device through `jax.devices("mali")`.
 
-[Source reading guide (Chinese)](READING_GUIDE.md) · [Bug and reproduction log](BUGS.md) · [Benchmarks](../benchmarks/README.md)
+[Source reading guide](READING_GUIDE.md) · [Bug and reproduction log](BUGS.md) · [Benchmarks](../benchmarks/README.md)
 
 ## Build the offline bundle
 
@@ -16,17 +16,18 @@ python pjrt/package_phone.py
 
 ## Build and check
 
-Set up Python, CMake, Ninja, and Zig. Prepare IREE v3.11 and its host generators, then set up the Python and compiler environment on the phone. Run the commands below from the repository root. Replace `$deviceDir` with the directory prepared for your phone. [Build the Android runtime](../README.md#build-the-android-runtime) · [Set up the phone](../README.md#compile-and-train-on-the-phone)
+Run the Windows bootstrap to prepare Zig, the Android NDK, and IREE with its host generators. Set `JAX_MALI_PHONE_DIR` to your installed phone workspace if it differs from the default. Run the commands below from the repository root. [Host prerequisites](../README.md#build-and-test-from-source) · [Set up the phone](../README.md#install-the-offline-android-bundle)
 
 ```powershell
 adb devices -l
-python pjrt/build.py --zig build/pjrt-deps/zig-x86_64-windows-0.15.2/zig.exe
-$deviceDir = '/data/local/tmp/jax-mali-train.qCUUWZ'
+python pjrt/bootstrap.py
+$deviceDir = $env:JAX_MALI_PHONE_DIR
+if (!$deviceDir) { $deviceDir = '/data/local/tmp/jax-mali-android-arm64' }
 adb push build/pjrt "$deviceDir/"
 adb shell -T sh "$deviceDir/pjrt/run_on_phone.sh"
 ```
 
-The build fetches and verifies the PJRT header from the XLA revision used by JAX 0.6.1. The plugin targets glibc 2.28, and the worker targets Android API 29. Use `--ndk`, `--iree`, or `--host-bin` to override tool locations. If Zig is on `PATH`, omit `--zig`.
+The build fetches and verifies the PJRT header from the XLA revision used by JAX 0.6.1. The plugin targets glibc 2.28, and the worker targets Android API 29. After bootstrap, use `python pjrt/build.py` for incremental builds and pass `--ndk`, `--iree`, `--host-bin`, or `--zig` for prepared tool locations.
 
 The default smoke run covers upload, readback, host buffer lifetime, dense and strided inputs, static output metadata, JIT, and training. The training check executes two eight-step updates with intermediate weights resident on Mali and reduces loss from 14.500000 to 0.202128.
 
@@ -54,6 +55,8 @@ The tested Y36m exposes one `Mali-G57 MC2` device with Vulkan 1.1.177. The backe
 The plugin accepts the pinned JAX defaults and a single assignment to device 0. Custom compiler overrides, explicit XLA layouts, multi-device options, and unsupported output signatures return errors. PJRT reports output shapes and dtypes before execution and checks them against the returned buffers.
 
 IREE manages Vulkan allocation and transfer. The plugin returns pending output handles and a completion event when it enqueues a call. A dispatch thread sends requests in FIFO order, so a pending output can feed a later call. Jobs retain their inputs, outputs, and executables through completion. `Await` waits for the event, and pending `OnReady` callbacks run on a separate thread. Worker errors complete the event with an error and propagate to dependent calls. Host transfers are synchronous. A readback waits for its producer before acquiring the socket lock. Each worker runs one IREE invocation at a time. Host send/receive callbacks and distributed execution are outside the current backend scope.
+
+Protocol 7 transfers buffers up to 64 KiB inline. Larger transfers pass a sealed shared-memory descriptor for up to 16 MiB per request and perform one HAL transfer per request. The plugin falls back to inline chunks when shared memory is unavailable. A 4 MiB transfer therefore takes one request with shared memory. Update the plugin and worker together. Worker buffer and executable IDs have separate hash tables scoped to the connection. Device discovery and creation use the same IREE-owned Vulkan instance and physical device ID.
 
 ### Source map
 
@@ -110,7 +113,7 @@ Open the repository root in VS Code. The launch configurations use `.venv/Script
 
 | Run and Debug configuration | Where to break |
 |---|---|
-| `Python: CPU training smoke` | Break in `train_step()` to inspect the root `smoke.py` on the host. |
+| `Python: CPU training smoke` | Break in `train_step()` to inspect `bringup/training_fixture.py` on the host. |
 | `Mali phone: PJRT plugin in Python` | Break in `client_create()` or `loaded_execute()`. Press F5 at the initial stop. |
 | `Mali phone: Android worker` | Break in request handling after `serve_client()` starts, or in `execute_module()`. Press F5, then run **Tasks: Run Task** and choose **Mali phone: run client against debug worker**. Use the manual launch below to break in `open_vulkan()` before the worker opens Vulkan. |
 
@@ -126,9 +129,12 @@ Run from the repository root. If an existing debugger has the output bundle open
 
 ```powershell
 adb devices -l
-python pjrt/build.py --debug --zig build/pjrt-deps/zig-x86_64-windows-0.15.2/zig.exe
-$deviceDir = '/data/local/tmp/jax-mali-train.qCUUWZ'
-$llvm = 'D:/files/.gpu-android-tools/android-ndk-r30/toolchains/llvm/prebuilt/windows-x86_64'
+python pjrt/build.py --debug
+$deviceDir = $env:JAX_MALI_PHONE_DIR
+if (!$deviceDir) { $deviceDir = '/data/local/tmp/jax-mali-android-arm64' }
+$ndk = $env:ANDROID_NDK_HOME
+if (!$ndk) { $ndk = (Resolve-Path build/pjrt-deps/android-ndk-r30).Path }
+$llvm = "$ndk/toolchains/llvm/prebuilt/windows-x86_64"
 adb push build/pjrt-debug "$deviceDir/"
 adb push "$llvm/lib/clang/21/lib/linux/aarch64/lldb-server" "$deviceDir/"
 adb shell chmod 700 "$deviceDir/lldb-server" "$deviceDir/pjrt-debug/mali_worker"
@@ -160,7 +166,7 @@ frame variable vulkan
 next
 ```
 
-Step over `vkCreateInstance()` and use `frame variable result` to read its return code. Use `next` to step over, `step` to step in, `finish` to return from a function, and `bt` to print the stack. To end the session, enter `process kill` and `quit` in LLDB, then run `adb forward --remove tcp:49183` in PowerShell.
+Step over `iree_hal_driver_registry_try_create()` to follow Vulkan driver creation, then inspect the selected physical device in `open_vulkan()`. Use `next` to step over, `step` to step in, `finish` to return from a function, and `bt` to print the stack. To end the session, enter `process kill` and `quit` in LLDB, then run `adb forward --remove tcp:49183` in PowerShell.
 
 ### Debug the PJRT plugin inside phone Python
 
@@ -177,7 +183,7 @@ adb shell
 In the phone shell, start the worker. Set `root` to the same phone workspace used in PowerShell.
 
 ```sh
-root=/data/local/tmp/jax-mali-train.qCUUWZ
+root=/data/local/tmp/jax-mali-android-arm64
 p="$root/pjrt-debug"
 glibc="$root/glibc/usr/lib/aarch64-linux-gnu"
 export MALI_PJRT_SOCKET="mali-lldb-$$" JAX_PLATFORMS=mali

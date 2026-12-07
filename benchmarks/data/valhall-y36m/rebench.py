@@ -36,7 +36,11 @@ def shell(*args):
 
 
 def device_state():
-    output = adb("shell", "-T", "dumpsys battery; dumpsys thermalservice; dumpsys power")
+    output = adb("shell", "-T", "dumpsys battery; dumpsys thermalservice; dumpsys display")
+    return parse_device_state(output)
+
+
+def parse_device_state(output):
     current = output.partition("Current temperatures from HAL:")[2]
     current = current.split("Current cooling devices", 1)[0]
     sensors = {name: float(value) for value, name in re.findall(
@@ -44,7 +48,7 @@ def device_state():
     battery = re.search(r"^\s*temperature:\s*(\d+)", output, re.M)
     status = re.search(r"Thermal Status:\s*(\d+)", output)
     power = dict(re.findall(r"(AC|USB|Wireless|Dock) powered:\s*(true|false)", output))
-    screen = re.search(r"Display Power: state=(\w+)", output)
+    screen = re.search(r"^\s*DisplayDeviceInfo\{[^\n]*\btype INTERNAL, [^\n]*?\bstate (\w+),", output, re.M)
     if len(sensors) != 2 or battery is None or status is None or not power or screen is None:
         raise RuntimeError("ADB did not return the Y36m thermal, battery, and display measurements")
     return {"cpu_c": sensors["CPU"], "gpu_c": sensors["GPU"], "battery_c": int(battery[1]) / 10,
