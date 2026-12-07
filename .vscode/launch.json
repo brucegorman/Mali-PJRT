@@ -6,7 +6,7 @@
             "type": "debugpy",
             "request": "launch",
             "python": "${workspaceFolder}/.venv/Scripts/python.exe",
-            "program": "${workspaceFolder}/smoke.py",
+            "program": "${workspaceFolder}/bringup/training_fixture.py",
             "args": ["--platform", "cpu"],
             "cwd": "${workspaceFolder}",
             "console": "integratedTerminal"

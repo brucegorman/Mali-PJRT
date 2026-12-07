@@ -16,6 +16,8 @@ export MALI_IREE_COMPILER="$workspace/site-packages/iree/compiler/_mlir_libs/ire
 if [ "${1:-}" = --python ]; then
     shift
     set -- "$package/phone_python.py" "$@"
+elif [ "${1:-}" = --script ]; then
+    shift
 else
     cd "$package"
     set -- "$package/smoke.py" "$@"

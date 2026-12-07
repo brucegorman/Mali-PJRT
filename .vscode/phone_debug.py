@@ -1,7 +1,6 @@
 """Stage matching Android debug binaries and start an ADB-forwarded LLDB server."""
 
 import argparse
-import os
 from pathlib import Path
 from queue import Empty, Queue
 import re
@@ -12,10 +11,13 @@ from threading import Thread
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "pjrt"))
+from host_config import default_ndk, phone_root
+
 PACKAGE = ROOT / "build/pjrt-vscode"
 SYMBOLS = ROOT / "build/pjrt-vscode-symbols"
 PORT = 49185
-PHONE = os.environ.get("JAX_MALI_PHONE_DIR", "/data/local/tmp/jax-mali-train.qCUUWZ")
+PHONE = phone_root()
 REMOTE_PACKAGE = f"{PHONE}/{PACKAGE.name}"
 LOADER = "ld-linux-aarch64.so.1"
 WORKER_SOCKET = "mali-vscode-worker"
@@ -50,10 +52,9 @@ def adb(*args):
 
 
 def prepare():
-    zig = ROOT / "build/pjrt-deps/zig-x86_64-windows-0.15.2/zig.exe"
-    subprocess.run([sys.executable, str(ROOT / "pjrt/build.py"), "--debug", "--zig", str(zig),
+    subprocess.run([sys.executable, str(ROOT / "pjrt/build.py"), "--debug",
                     "--output", str(PACKAGE)], check=True, cwd=ROOT)
-    clang = ROOT.parent / ".gpu-android-tools/android-ndk-r30/toolchains/llvm/prebuilt/windows-x86_64/lib/clang"
+    clang = default_ndk() / "toolchains/llvm/prebuilt/windows-x86_64/lib/clang"
     servers = sorted(clang.glob("*/lib/linux/aarch64/lldb-server"), reverse=True)
     if not servers:
         raise RuntimeError(f"Could not find the arm64 NDK lldb-server under {clang}")

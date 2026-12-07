@@ -1,22 +1,25 @@
+#define _GNU_SOURCE
+#include <fcntl.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <sys/mman.h>
+#include <sys/stat.h>
 
 #include "iree/io/file_contents.h"
 #include "iree/vm/bytecode/module.h"
+#include "handle_table.h"
 #include "output_metadata.h"
 #include "pjrt_c_api.h"
 #include "protocol.h"
 #include "worker_buffers.h"
 
 struct device_buffer {
-    struct device_buffer *next;
-    uint64_t handle;
+    struct handle_entry entry;
     iree_hal_buffer_view_t *view;
 };
 
 struct executable {
-    struct executable *next;
-    uint64_t handle;
+    struct handle_entry entry;
     iree_runtime_session_t *session;
     iree_vm_function_t function;
     struct mali_executable_info info;
@@ -25,8 +28,8 @@ struct executable {
 struct worker {
     iree_runtime_instance_t *instance;
     iree_hal_device_t *device;
-    struct device_buffer *buffers;
-    struct executable *executables;
+    struct handle_table buffers;
+    struct handle_table executables;
     uint64_t next_handle;
 };
 
@@ -74,34 +77,23 @@ static enum mali_status runtime_status(iree_status_t status) {
     return exhausted ? MALI_OUT_OF_MEMORY : MALI_RUNTIME_ERROR;
 }
 
-static struct device_buffer **find_buffer(struct worker *worker, uint64_t handle) {
-    struct device_buffer **link = &worker->buffers;
-    while (*link != NULL && (*link)->handle != handle) {
-        link = &(*link)->next;
-    }
-    return link;
-}
-
-static struct executable **find_executable(struct worker *worker, uint64_t handle) {
-    struct executable **link = &worker->executables;
-    while (*link != NULL && (*link)->handle != handle) {
-        link = &(*link)->next;
-    }
-    return link;
-}
-
-static void release_buffer(struct device_buffer **link) {
-    struct device_buffer *buffer = *link;
-    *link = buffer->next;
+static void release_buffer(struct handle_entry *entry) {
+    struct device_buffer *buffer = (struct device_buffer *)entry;
     iree_hal_buffer_view_release(buffer->view);
     free(buffer);
 }
 
-static void release_executable(struct executable **link) {
-    struct executable *executable = *link;
-    *link = executable->next;
+static void release_executable(struct handle_entry *entry) {
+    struct executable *executable = (struct executable *)entry;
     iree_runtime_session_release(executable->session);
     free(executable);
+}
+
+static uint64_t add_handle(struct worker *worker, struct handle_table *table, struct handle_entry *entry) {
+    uint64_t id = worker->next_handle;
+    if (!handle_table_insert(table, id, entry)) return 0;
+    ++worker->next_handle;
+    return id;
 }
 
 static uint64_t retain_view(struct worker *worker, iree_hal_buffer_view_t *view) {
@@ -109,11 +101,10 @@ static uint64_t retain_view(struct worker *worker, iree_hal_buffer_view_t *view)
     if (buffer == NULL) {
         return 0;
     }
-    *buffer = (struct device_buffer){
-        .next = worker->buffers, .handle = worker->next_handle++, .view = view,
-    };
-    worker->buffers = buffer;
-    return buffer->handle;
+    buffer->view = view;
+    uint64_t handle = add_handle(worker, &worker->buffers, &buffer->entry);
+    if (!handle) free(buffer);
+    return handle;
 }
 
 static enum mali_status allocate_buffer(struct worker *worker, const struct mali_tensor *tensor,
@@ -209,7 +200,6 @@ static enum mali_status load_module(struct worker *worker, const char *path, uin
         free(executable);
         return result == MALI_OK ? MALI_INVALID : result;
     }
-    executable->handle = worker->next_handle++;
     executable->info.inputs = (uint32_t)inputs;
     executable->info.outputs = (uint32_t)outputs;
     iree_string_view_t declaration = iree_vm_function_lookup_attr_by_name(
@@ -220,9 +210,11 @@ static enum mali_status load_module(struct worker *worker, const char *path, uin
         free(executable);
         return MALI_UNSUPPORTED_SIGNATURE;
     }
-    executable->next = worker->executables;
-    worker->executables = executable;
-    *handle = executable->handle;
+    *handle = add_handle(worker, &worker->executables, &executable->entry);
+    if (!*handle) {
+        release_executable(&executable->entry);
+        return MALI_OUT_OF_MEMORY;
+    }
     *info = executable->info;
     return MALI_OK;
 }
@@ -238,7 +230,7 @@ static enum mali_status execute_module(struct worker *worker, struct executable 
     for (uint32_t i = 0; i < executable->info.inputs && iree_status_is_ok(status); ++i) {
         uint64_t handle;
         memcpy(&handle, payload + i * sizeof(handle), sizeof(handle));
-        struct device_buffer *buffer = *find_buffer(worker, handle);
+        struct device_buffer *buffer = (struct device_buffer *)handle_table_get(&worker->buffers, handle);
         status = buffer != NULL ? iree_runtime_call_inputs_push_back_buffer_view(&call, buffer->view)
                                 : iree_make_status(IREE_STATUS_NOT_FOUND, "Unknown Mali input");
     }
@@ -284,29 +276,56 @@ static enum mali_status execute_module(struct worker *worker, struct executable 
     iree_runtime_call_deinitialize(&call);
     if (!iree_status_is_ok(status)) {
         for (uint32_t i = 0; i < produced; ++i) {
-            release_buffer(find_buffer(worker, results[i].handle));
+            release_buffer(handle_table_remove(&worker->buffers, results[i].handle));
         }
     }
     return runtime_status(status);
 }
 
+static enum mali_status transfer_shared(struct worker *worker, const struct mali_request *request,
+                                        iree_hal_buffer_t *buffer, int fd, bool upload) {
+    int required = F_SEAL_SHRINK | F_SEAL_GROW | F_SEAL_SEAL;
+    if (upload) required |= F_SEAL_WRITE;
+    int seals = fcntl(fd, F_GET_SEALS);
+    struct stat info;
+    if (seals < 0 || (seals & required) != required || fstat(fd, &info) != 0 ||
+        !S_ISREG(info.st_mode) || info.st_size < 0 || (uint64_t)info.st_size != request->length) {
+        return MALI_INVALID;
+    }
+    size_t length = (size_t)request->length;
+    void *mapping = mmap(NULL, length, upload ? PROT_READ : PROT_READ | PROT_WRITE,
+                         MAP_SHARED, fd, 0);
+    if (mapping == MAP_FAILED) return MALI_SHARED_UNAVAILABLE;
+    iree_status_t status = upload ? iree_hal_device_transfer_h2d(
+        worker->device, mapping, buffer, request->offset, length, 0, iree_infinite_timeout())
+        : iree_hal_device_transfer_d2h(
+        worker->device, buffer, request->offset, mapping, length, 0, iree_infinite_timeout());
+    munmap(mapping, length);
+    return runtime_status(status);
+}
+
 static enum mali_status transfer(struct worker *worker, const struct mali_request *request,
-                                  size_t input_size, unsigned char *payload) {
-    struct device_buffer **link = find_buffer(worker, request->handle);
-    if (*link == NULL) {
+                                  size_t input_size, unsigned char *payload, int fd) {
+    struct device_buffer *entry = (struct device_buffer *)handle_table_get(&worker->buffers, request->handle);
+    if (entry == NULL) {
         return MALI_NOT_FOUND;
     }
     if (request->operation == MALI_RELEASE && input_size == 0) {
-        release_buffer(link);
+        release_buffer(handle_table_remove(&worker->buffers, request->handle));
         return MALI_OK;
     }
-    iree_hal_buffer_view_t *view = (*link)->view;
+    bool shared = request->operation == MALI_WRITE_SHARED || request->operation == MALI_READ_SHARED;
+    iree_hal_buffer_view_t *view = entry->view;
     iree_device_size_t size = iree_hal_buffer_view_byte_length(view);
     if (request->offset > size || request->length > size - request->offset ||
-        request->length > MALI_TRANSFER_CHUNK) {
+        request->length > (shared ? MALI_SHARED_TRANSFER_MAX : MALI_TRANSFER_CHUNK)) {
         return MALI_INVALID;
     }
     iree_hal_buffer_t *buffer = iree_hal_buffer_view_buffer(view);
+    if (shared) {
+        if (fd < 0 || input_size != 0 || request->length <= MALI_TRANSFER_CHUNK) return MALI_INVALID;
+        return transfer_shared(worker, request, buffer, fd, request->operation == MALI_WRITE_SHARED);
+    }
     if (request->operation == MALI_WRITE && input_size == request->length) {
         return runtime_status(iree_hal_device_transfer_h2d(
             worker->device, payload, buffer, request->offset, request->length, 0,
@@ -326,13 +345,16 @@ int serve_buffers(int socket, iree_runtime_instance_t *instance, iree_hal_device
     int result = 1;
     for (;;) {
         struct mali_request request;
-        ssize_t count = receive_packet(socket, &request, sizeof(request), payload, sizeof(payload));
+        int fd;
+        ssize_t count = receive_packet_fd(socket, &request, sizeof(request), payload, sizeof(payload), &fd);
         if (count == 0) {
+            if (fd >= 0) close(fd);
             result = 0;
             break;
         }
         if (count < (ssize_t)sizeof(request) ||
             count > (ssize_t)(sizeof(request) + sizeof(payload))) {
+            if (fd >= 0) close(fd);
             fputs("Invalid Mali packet length\n", stderr);
             break;
         }
@@ -343,7 +365,12 @@ int serve_buffers(int socket, iree_runtime_instance_t *instance, iree_hal_device
         size_t output_size = 0;
         struct mali_executable_info info;
         struct mali_result results[MALI_MAX_OUTPUTS] = {0};
-        if (request.operation == MALI_ALLOCATE && input_size == sizeof(struct mali_tensor)) {
+        if (fd >= 0) {
+            if (request.operation == MALI_WRITE_SHARED || request.operation == MALI_READ_SHARED) {
+                reply.status = transfer(&worker, &request, input_size, payload, fd);
+            }
+            close(fd);
+        } else if (request.operation == MALI_ALLOCATE && input_size == sizeof(struct mali_tensor)) {
             struct mali_tensor tensor;
             memcpy(&tensor, payload, sizeof(tensor));
             reply.status = allocate_buffer(&worker, &tensor, &reply.handle);
@@ -353,20 +380,20 @@ int serve_buffers(int socket, iree_runtime_instance_t *instance, iree_hal_device
             output = &info;
             output_size = sizeof(info);
         } else if (request.operation == MALI_EXECUTE || request.operation == MALI_UNLOAD) {
-            struct executable **link = find_executable(&worker, request.handle);
-            if (*link == NULL) {
+            struct executable *executable = (struct executable *)handle_table_get(&worker.executables, request.handle);
+            if (executable == NULL) {
                 reply.status = MALI_NOT_FOUND;
             } else if (request.operation == MALI_UNLOAD && input_size == 0) {
-                release_executable(link);
+                release_executable(handle_table_remove(&worker.executables, request.handle));
                 reply.status = MALI_OK;
             } else if (request.operation == MALI_EXECUTE &&
-                       input_size == (*link)->info.inputs * sizeof(uint64_t)) {
-                reply.status = execute_module(&worker, *link, payload, results);
+                       input_size == executable->info.inputs * sizeof(uint64_t)) {
+                reply.status = execute_module(&worker, executable, payload, results);
                 output = results;
-                output_size = (*link)->info.outputs * sizeof(results[0]);
+                output_size = executable->info.outputs * sizeof(results[0]);
             }
         } else {
-            reply.status = transfer(&worker, &request, input_size, payload);
+            reply.status = transfer(&worker, &request, input_size, payload, -1);
             if (request.operation == MALI_READ && reply.status == MALI_OK) {
                 output = payload;
                 output_size = request.length;
@@ -378,11 +405,7 @@ int serve_buffers(int socket, iree_runtime_instance_t *instance, iree_hal_device
             break;
         }
     }
-    while (worker.executables != NULL) {
-        release_executable(&worker.executables);
-    }
-    while (worker.buffers != NULL) {
-        release_buffer(&worker.buffers);
-    }
+    handle_table_destroy(&worker.executables, release_executable);
+    handle_table_destroy(&worker.buffers, release_buffer);
     return result;
 }

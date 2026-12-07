@@ -5,10 +5,6 @@ import csv
 import json
 from pathlib import Path
 
-import matplotlib
-
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 import numpy as np
 
 
@@ -91,6 +87,11 @@ def measure(run, root, source, max_gap_s):
 
 
 def plot(campaign, measured, output):
+    import matplotlib
+
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
     unit = campaign["work_unit"]
     title = campaign["title"]
     scope = campaign["scope"]

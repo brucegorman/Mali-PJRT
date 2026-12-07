@@ -11,7 +11,6 @@
 #include "worker_buffers.h"
 
 struct mali_vulkan {
-    VkInstance instance;
     iree_runtime_instance_t *runtime;
     iree_hal_device_t *device;
     struct mali_device_info info;
@@ -37,114 +36,70 @@ static bool find_compute_queue(VkPhysicalDevice physical_device, uint32_t *famil
 }
 
 static bool open_vulkan(struct mali_vulkan *vulkan) {
-    const VkApplicationInfo application = {
-        .sType = VK_STRUCTURE_TYPE_APPLICATION_INFO,
-        .pApplicationName = "Mali PJRT worker",
-        .apiVersion = VK_API_VERSION_1_1,
-    };
-    const VkInstanceCreateInfo instance_info = {
-        .sType = VK_STRUCTURE_TYPE_INSTANCE_CREATE_INFO,
-        .pApplicationInfo = &application,
-    };
-    VkResult result = vkCreateInstance(&instance_info, NULL, &vulkan->instance);
-    if (result != VK_SUCCESS) {
-        fprintf(stderr, "vkCreateInstance failed: %d\n", (int)result);
-        return false;
+    iree_allocator_t allocator = iree_allocator_system();
+    iree_runtime_instance_options_t options;
+    iree_runtime_instance_options_initialize(&options);
+    iree_runtime_instance_options_use_all_available_drivers(&options);
+    iree_status_t status = iree_runtime_instance_create(&options, allocator, &vulkan->runtime);
+    iree_hal_driver_t *driver = NULL;
+    iree_hal_device_info_t *devices = NULL;
+    iree_host_size_t count = 0;
+    if (iree_status_is_ok(status)) {
+        status = iree_hal_driver_registry_try_create(
+            iree_runtime_instance_driver_registry(vulkan->runtime),
+            IREE_SV("vulkan"), allocator, &driver);
     }
-
-    uint32_t count = 0;
-    result = vkEnumeratePhysicalDevices(vulkan->instance, &count, NULL);
-    if (result != VK_SUCCESS || count == 0) {
-        fprintf(stderr, "No Vulkan physical devices: %d\n", (int)result);
-        return false;
+    if (iree_status_is_ok(status)) {
+        status = iree_hal_driver_query_available_devices(driver, allocator, &count, &devices);
     }
-    VkPhysicalDevice *devices = calloc(count, sizeof(*devices));
-    if (devices == NULL) {
-        return false;
-    }
-    result = vkEnumeratePhysicalDevices(vulkan->instance, &count, devices);
-    if (result != VK_SUCCESS) {
-        fprintf(stderr, "vkEnumeratePhysicalDevices failed: %d\n", (int)result);
-        free(devices);
-        return false;
-    }
-
-    for (uint32_t index = 0; index < count; ++index) {
-        VkPhysicalDeviceProperties properties;
-        vkGetPhysicalDeviceProperties(devices[index], &properties);
-        uint32_t family;
-        if (properties.vendorID != MALI_VULKAN_VENDOR_ID ||
-            properties.apiVersion < VK_API_VERSION_1_1 ||
-            !find_compute_queue(devices[index], &family)) {
-            continue;
-        }
-        vulkan->info = (struct mali_device_info){
-            .protocol_version = MALI_PJRT_PROTOCOL_VERSION,
-            .vendor_id = properties.vendorID,
-            .device_id = properties.deviceID,
-            .api_version = properties.apiVersion,
-            .queue_family = family,
-            .driver_version = properties.driverVersion,
-        };
-        memcpy(vulkan->info.pipeline_cache_uuid, properties.pipelineCacheUUID,
-               sizeof(vulkan->info.pipeline_cache_uuid));
-        snprintf(vulkan->info.name, sizeof(vulkan->info.name), "%s", properties.deviceName);
-        free(devices);
-        iree_runtime_instance_options_t options;
-        iree_runtime_instance_options_initialize(&options);
-        iree_runtime_instance_options_use_all_available_drivers(&options);
-        iree_status_t status = iree_runtime_instance_create(
-            &options, iree_allocator_system(), &vulkan->runtime);
-        if (iree_status_is_ok(status)) {
-            iree_hal_driver_t *driver = NULL;
-            iree_hal_driver_registry_t *registry =
-                iree_runtime_instance_driver_registry(vulkan->runtime);
-            status = iree_hal_driver_registry_try_create(
-                registry, IREE_SV("vulkan"), iree_allocator_system(), &driver);
-            if (iree_status_is_ok(status)) {
-                iree_host_size_t device_count = 0;
-                iree_hal_device_info_t *iree_devices = NULL;
-                status = iree_hal_driver_query_available_devices(
-                    driver, iree_allocator_system(), &device_count, &iree_devices);
-                if (iree_status_is_ok(status)) {
-                    bool found = false;
-                    for (iree_host_size_t i = 0; i < device_count; ++i) {
-                        if (iree_string_view_equal(iree_devices[i].name,
-                                                   iree_make_cstring_view(vulkan->info.name))) {
-                            status = iree_hal_driver_create_device_by_id(
-                                driver, iree_devices[i].device_id, 0, NULL,
-                                iree_allocator_system(), &vulkan->device);
-                            found = true;
-                            break;
-                        }
-                    }
-                    if (!found) {
-                        status = iree_make_status(IREE_STATUS_NOT_FOUND,
-                                                  "IREE did not find %s", vulkan->info.name);
-                    }
-                }
-                iree_allocator_free(iree_allocator_system(), iree_devices);
-                iree_hal_driver_release(driver);
+    if (iree_status_is_ok(status)) {
+        for (iree_host_size_t i = 0; i < count; ++i) {
+            // The pinned IREE Vulkan driver uses its VkPhysicalDevice as the HAL ID.
+            // Query and open that exact handle while the owning driver is alive.
+            VkPhysicalDevice physical = (VkPhysicalDevice)(uintptr_t)devices[i].device_id;
+            VkPhysicalDeviceProperties properties;
+            vkGetPhysicalDeviceProperties(physical, &properties);
+            uint32_t family;
+            if (properties.vendorID != MALI_VULKAN_VENDOR_ID ||
+                properties.apiVersion < VK_API_VERSION_1_1 ||
+                !find_compute_queue(physical, &family)) {
+                continue;
             }
+            status = iree_hal_driver_create_device_by_id(
+                driver, devices[i].device_id, 0, NULL, allocator, &vulkan->device);
+            if (iree_status_is_ok(status)) {
+                vulkan->info = (struct mali_device_info){
+                    .protocol_version = MALI_PJRT_PROTOCOL_VERSION,
+                    .vendor_id = properties.vendorID,
+                    .device_id = properties.deviceID,
+                    .api_version = properties.apiVersion,
+                    .queue_family = family,
+                    .driver_version = properties.driverVersion,
+                };
+                memcpy(vulkan->info.pipeline_cache_uuid, properties.pipelineCacheUUID,
+                       sizeof(vulkan->info.pipeline_cache_uuid));
+                snprintf(vulkan->info.name, sizeof(vulkan->info.name), "%s", properties.deviceName);
+            }
+            break;
         }
-        if (!iree_status_is_ok(status)) {
-            iree_status_fprint(stderr, status);
-            iree_status_free(status);
-            return false;
+        if (iree_status_is_ok(status) && vulkan->device == NULL) {
+            status = iree_make_status(IREE_STATUS_NOT_FOUND,
+                                      "No Arm Vulkan 1.1 device with a compute queue");
         }
-        return true;
     }
-    free(devices);
-    fputs("Could not open an Arm Vulkan 1.1 device with a compute queue\n", stderr);
-    return false;
+    iree_allocator_free(allocator, devices);
+    iree_hal_driver_release(driver);
+    bool success = iree_status_is_ok(status);
+    if (!success) {
+        iree_status_fprint(stderr, status);
+        iree_status_free(status);
+    }
+    return success;
 }
 
 static void close_vulkan(struct mali_vulkan *vulkan) {
     iree_hal_device_release(vulkan->device);
     iree_runtime_instance_release(vulkan->runtime);
-    if (vulkan->instance != VK_NULL_HANDLE) {
-        vkDestroyInstance(vulkan->instance, NULL);
-    }
 }
 
 static int accept_client(int listener) {

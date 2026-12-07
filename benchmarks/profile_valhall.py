@@ -10,7 +10,7 @@ import subprocess
 import sys
 import uuid
 
-from run_y36m import ROOT, write_json
+from run_y36m import ROOT, phone_root, ranker_arguments, stage_ranker, write_json
 
 
 def add_timestamp_hooks(text, header):
@@ -100,9 +100,9 @@ def samples(text):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--phone-root", default="/data/local/tmp/jax-mali-train.qCUUWZ")
+    parser.add_argument("--phone-root", default=phone_root())
     parser.add_argument("--iree", type=Path, default=ROOT / "build/iree-3.11-src")
-    parser.add_argument("--zig", type=Path, default=ROOT / "build/pjrt-deps/zig-x86_64-windows-0.15.2/zig.exe")
+    parser.add_argument("--zig")
     parser.add_argument("--prepare-only", action="store_true")
     parser.add_argument("--package", type=Path, help="Reuse a package from --prepare-only")
     args = parser.parse_args()
@@ -111,20 +111,22 @@ def main():
     package = args.package.resolve() if args.package else output / f"pjrt-timestamps-{uuid.uuid4().hex[:8]}"
     if args.package is None:
         with instrumented_iree(args.iree.resolve()):
-            subprocess.run([sys.executable, "pjrt/build.py", "--zig", str(args.zig.resolve()),
-                            "--iree", str(args.iree.resolve()), "--output", str(package)], cwd=ROOT, check=True)
-        shutil.copyfile(package / "smoke.py", package / "pjrt_smoke.py")
-        shutil.copyfile(ROOT / "benchmarks/valhall_ranker.py", package / "smoke.py")
+            command = [sys.executable, "pjrt/build.py", "--iree", str(args.iree.resolve()), "--output", str(package)]
+            if args.zig:
+                command.extend(["--zig", args.zig])
+            subprocess.run(command, cwd=ROOT, check=True)
+        stage_ranker(package)
         shutil.copyfile(ROOT / "benchmarks/data/valhall-y36m/reuse-gradients.mlir",
                         package / "reuse-gradients.mlir")
     if args.prepare_only:
         print(package)
         return
 
-    subprocess.run(["adb", "push", str(package), args.phone_root + "/"], check=True)
-    remote = args.phone_root + "/" + package.name
+    phone = args.phone_root.rstrip("/")
+    subprocess.run(["adb", "push", str(package), phone + "/"], check=True)
+    remote = phone + "/" + package.name
     base = ["env", f"MALI_IREE_TUNING_SPEC={remote}/reuse-gradients.mlir"]
-    workload = ["sh", remote + "/run_on_phone.sh", "mali", "mixed"]
+    workload = ["sh", remote + "/run_on_phone.sh", *ranker_arguments(remote, "mali", "mixed")]
     for label, flags in (("control", []), ("profile", ["MALI_VULKAN_TIMESTAMPS=1"])):
         with (output / f"{label}.log").open("w", encoding="utf-8") as log:
             subprocess.run(["adb", "shell", "-T", shlex.join(base + flags + workload)],

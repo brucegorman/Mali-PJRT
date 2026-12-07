@@ -39,7 +39,7 @@ fi
 output="$workspace/on-device"
 mkdir -p "$output"
 printf 'Compiling on Android %s (%s)\n' "$(getprop ro.product.model)" "$(uname -m)"
-run_python "$workspace/smoke.py" --export "$output"
+run_python "$workspace/training_fixture.py" --export "$output"
 compiler="$PYTHONPATH/iree/compiler/_mlir_libs/iree-compile"
 run_linux "$compiler" --version
 run_linux "$compiler" "$output/train_eight_steps.mlir" \

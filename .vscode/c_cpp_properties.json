@@ -3,7 +3,6 @@
     "configurations": [
         {
             "name": "Android ARM64",
-            "compilerPath": "${workspaceFolder}/../.gpu-android-tools/android-ndk-r30/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe",
             "compilerArgs": ["--target=aarch64-linux-android29"],
             "intelliSenseMode": "linux-clang-arm64",
             "cStandard": "c11",

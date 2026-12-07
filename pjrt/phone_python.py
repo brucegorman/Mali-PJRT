@@ -4,6 +4,7 @@ from contextlib import contextmanager
 import os
 from pathlib import Path
 import select
+import signal
 import subprocess
 import sys
 import uuid
@@ -26,6 +27,21 @@ def ready_worker(package):
             worker.kill()
             worker.wait()
         worker.stdout.close()
+
+
+def run_worker(package, command, disconnect=False, async_probe=False, timeout=90):
+    with ready_worker(package) as (worker, environment):
+        pass_fds = ()
+        if disconnect:
+            pass_fds = (worker.stdout.fileno(),)
+            command = [*command, "--disconnect-client", str(worker.pid), str(pass_fds[0])]
+        if async_probe:
+            command = [*command, str(worker.pid)]
+        subprocess.run(command, check=True, timeout=30 if disconnect else timeout,
+                       env=environment, pass_fds=pass_fds)
+        expected_exit = -signal.SIGKILL if disconnect else 0
+        if worker.wait(timeout=5) != expected_exit:
+            raise RuntimeError("Mali worker did not shut down cleanly")
 
 
 def main():

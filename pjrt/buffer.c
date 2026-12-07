@@ -1,5 +1,8 @@
+#define _GNU_SOURCE
+#include <fcntl.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <sys/mman.h>
 #include <unistd.h>
 
 #include "plugin_internal.h"
@@ -13,17 +16,17 @@ enum transport_status {
 
 // The caller holds worker_lock through the whole transfer. A failed transport
 // closes the connection so the worker can release all remaining allocations.
-int exchange(PJRT_Client *client, const struct mali_request *request,
-             const void *input, size_t input_size, void *output, size_t output_size,
-             struct mali_reply *reply) {
+static int exchange_fd(PJRT_Client *client, const struct mali_request *request,
+                       const void *input, size_t input_size, void *output, size_t output_size,
+                       struct mali_reply *reply, int fd) {
     if (client->worker < 0) {
         return TRANSPORT_CLOSED;
     }
     int status = TRANSPORT_SEND_FAILED;
-    if (send_packet(client->worker, request, sizeof(*request), input, input_size)) {
+    if (send_packet_fd(client->worker, request, sizeof(*request), input, input_size, fd)) {
         ssize_t count = receive_packet(client->worker, reply, sizeof(*reply), output, output_size);
         if (count >= (ssize_t)sizeof(*reply) &&
-            reply->status <= MALI_UNSUPPORTED_SIGNATURE && reply->reserved == 0 &&
+            reply->status <= MALI_SHARED_UNAVAILABLE && reply->reserved == 0 &&
             count == (ssize_t)(sizeof(*reply) + (reply->status == MALI_OK ? output_size : 0))) {
             return (int)reply->status;
         }
@@ -32,6 +35,12 @@ int exchange(PJRT_Client *client, const struct mali_request *request,
     close(client->worker);
     client->worker = -1;
     return status;
+}
+
+int exchange(PJRT_Client *client, const struct mali_request *request,
+             const void *input, size_t input_size, void *output, size_t output_size,
+             struct mali_reply *reply) {
+    return exchange_fd(client, request, input, input_size, output, output_size, reply, -1);
 }
 
 PJRT_Error *transfer_error(enum mali_operation operation, int status) {
@@ -198,16 +207,60 @@ static void pack_host_array(const PJRT_Client_BufferFromHostBuffer_Args *args,
     }
 }
 
+static int transfer_shared(struct mali_resource *resource, size_t offset, size_t size,
+                           const void *input, void *output) {
+    int fd = memfd_create("mali-transfer", MFD_CLOEXEC | MFD_ALLOW_SEALING);
+    if (fd < 0) return MALI_SHARED_UNAVAILABLE;
+    int status = MALI_SHARED_UNAVAILABLE;
+    if (posix_fallocate(fd, 0, (off_t)size) == 0) {
+        int seals = F_SEAL_SHRINK | F_SEAL_GROW;
+        void *mapping = mmap(NULL, size, input ? PROT_READ | PROT_WRITE : PROT_READ,
+                             MAP_SHARED, fd, 0);
+        if (mapping != MAP_FAILED) {
+            if (input != NULL) {
+                memcpy(mapping, input, size);
+                // A write seal requires dropping our writable shared mapping first.
+                munmap(mapping, size);
+                seals |= F_SEAL_WRITE;
+            }
+            if (fcntl(fd, F_ADD_SEALS, seals | F_SEAL_SEAL) == 0) {
+                struct mali_request request = {
+                    .operation = input ? MALI_WRITE_SHARED : MALI_READ_SHARED,
+                    .handle = resource->handle, .offset = offset, .length = size,
+                };
+                struct mali_reply reply;
+                status = exchange_fd(resource->client, &request, NULL, 0, NULL, 0, &reply, fd);
+                if (status == MALI_OK && output != NULL) memcpy(output, mapping, size);
+            }
+            if (input == NULL) munmap(mapping, size);
+        }
+    }
+    close(fd);
+    return status;
+}
+
 static int transfer(struct mali_resource *resource, enum mali_operation operation,
                     size_t offset, size_t size, const void *input, void *output) {
     struct mali_reply reply;
+    bool allow_shared = true;
     while (size > 0) {
-        const size_t chunk = size < MALI_TRANSFER_CHUNK ? size : MALI_TRANSFER_CHUNK;
-        struct mali_request request = {
-            .operation = operation, .handle = resource->handle, .offset = offset, .length = chunk,
-        };
-        int status = exchange(resource->client, &request, input, input ? chunk : 0,
+        size_t chunk;
+        int status;
+        if (allow_shared && size > MALI_TRANSFER_CHUNK) {
+            chunk = size < MALI_SHARED_TRANSFER_MAX ? size : MALI_SHARED_TRANSFER_MAX;
+            status = transfer_shared(resource, offset, chunk, input, output);
+            if (status == MALI_SHARED_UNAVAILABLE) {
+                allow_shared = false;
+                continue;
+            }
+        } else {
+            chunk = size < MALI_TRANSFER_CHUNK ? size : MALI_TRANSFER_CHUNK;
+            struct mali_request request = {
+                .operation = operation, .handle = resource->handle, .offset = offset, .length = chunk,
+            };
+            status = exchange(resource->client, &request, input, input ? chunk : 0,
                               output, output ? chunk : 0, &reply);
+        }
         if (status != MALI_OK) {
             return status;
         }

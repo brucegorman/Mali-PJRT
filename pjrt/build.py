@@ -8,6 +8,7 @@ import shutil
 import subprocess
 import urllib.request
 
+from host_config import HOST_BIN, IREE_REVISION, IREE_SOURCE, default_ndk, default_zig
 
 SOURCE = Path(__file__).resolve().parent
 ROOT = SOURCE.parent
@@ -32,14 +33,13 @@ def pjrt_header(directory):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--zig", default=shutil.which("zig"), help="Zig executable on the host")
+    parser.add_argument("--zig", default=default_zig(), help="Zig executable on the host")
     parser.add_argument("--debug", action="store_true", help="Build with LLDB symbols")
     parser.add_argument("--output", type=Path, help="Use a separate package directory")
-    parser.add_argument("--ndk", type=Path,
-                        default=ROOT.parent / ".gpu-android-tools" / "android-ndk-r30")
-    parser.add_argument("--iree", type=Path, default=ROOT / "build/iree-3.11-src",
+    parser.add_argument("--ndk", type=Path, default=default_ndk())
+    parser.add_argument("--iree", type=Path, default=IREE_SOURCE,
                         help="Prepared IREE v3.11 source, with runtime submodules")
-    parser.add_argument("--host-bin", type=Path, default=ROOT / "build/host-bin",
+    parser.add_argument("--host-bin", type=Path, default=HOST_BIN,
                         help="Directory containing the IREE host generators")
     args = parser.parse_args()
     if not args.zig:
@@ -48,7 +48,10 @@ def main():
     if not toolchain.is_file():
         parser.error(f"Android NDK toolchain not found: {toolchain}")
     if not (args.iree / "CMakeLists.txt").is_file() or not args.host_bin.is_dir():
-        parser.error("Prepare IREE source and host tools using the root README first")
+        parser.error("Run python pjrt/bootstrap.py or supply --iree and --host-bin")
+    revision = subprocess.check_output(["git", "-C", str(args.iree), "rev-parse", "HEAD"], text=True).strip()
+    if revision != IREE_REVISION:
+        parser.error(f"Expected IREE {IREE_REVISION}, found {revision}")
 
     header = pjrt_header(ROOT / "build/pjrt-deps")
     output = (args.output.resolve() if args.output is not None else
@@ -98,7 +101,7 @@ def main():
     shutil.copy2(SOURCE / "jax_plugins/mali/__init__.py", package)
     for name in ("run_on_phone.sh", "smoke.py", "phone_python.py"):
         shutil.copy2(SOURCE / name, output)
-    shutil.copy2(ROOT / "smoke.py", output / "training_fixture.py")
+    shutil.copy2(ROOT / "bringup/training_fixture.py", output / "training_fixture.py")
     print(output)
 
 

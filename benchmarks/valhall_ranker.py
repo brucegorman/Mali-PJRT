@@ -222,10 +222,11 @@ def main():
     if case not in ("mixed", "mixed-packed", "fp32", "gemm"):
         raise ValueError(f"Unknown benchmark: {case}")
     if platform == "mali" and not client:
-        from pjrt_smoke import run_worker
+        from phone_python import run_worker
 
         package = Path(__file__).resolve().parent
-        command = ["/system/bin/sh", str(package / "run_on_phone.sh"), platform, "client", case]
+        command = ["/system/bin/sh", str(package / "run_on_phone.sh"),
+                   "--script", str(Path(__file__).resolve()), platform, "client", case]
         run_worker(package, command, timeout=900)
         return
 

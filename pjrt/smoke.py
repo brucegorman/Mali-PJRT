@@ -9,7 +9,7 @@ import tempfile
 import time
 import uuid
 
-from phone_python import ready_worker
+from phone_python import run_worker
 
 def check_device(missing_worker):
     import jax
@@ -45,6 +45,9 @@ def check_device(missing_worker):
 
     cases = (
         np.arange(257 * 257, dtype=np.float32).reshape(257, 257),
+        np.arange(65536, dtype=np.uint8),
+        np.arange(65537, dtype=np.uint8),
+        np.arange(16 * 1024**2 + 1, dtype=np.uint8),
         np.arange(35, dtype=np.int32).reshape(5, 7)[::-1, ::2].T,
         np.array(3.5, dtype=np.float32),
         np.empty((0, 3), dtype=np.float16),
@@ -63,7 +66,7 @@ def check_device(missing_worker):
         array.delete()
         if not array.is_deleted():
             raise RuntimeError("Mali buffer was not marked deleted")
-    print("PASS: Mali upload, readback, and deletion for five input layouts", flush=True)
+    print(f"PASS: Mali upload, readback, and deletion for {len(cases)} input layouts and sizes", flush=True)
 
     x = jax.device_put(np.array([1, 2], dtype=np.float32), device)
     doubled = jax.jit(lambda values: values + values)(x)
@@ -332,21 +335,6 @@ def check_valhall():
                                rtol=0.01, atol=0.01)
     print(f"backward_two_matmuls_ms={median_ms(lambda: compiled(activation, features, second_weights)):.3f}",
           flush=True)
-
-
-def run_worker(package, command, disconnect=False, async_probe=False, timeout=90):
-    with ready_worker(package) as (worker, environment):
-        pass_fds = ()
-        if disconnect:
-            pass_fds = (worker.stdout.fileno(),)
-            command = [*command, "--disconnect-client", str(worker.pid), str(pass_fds[0])]
-        if async_probe:
-            command = [*command, str(worker.pid)]
-        subprocess.run(command, check=True, timeout=30 if disconnect else timeout,
-                       env=environment, pass_fds=pass_fds)
-        expected_exit = -signal.SIGKILL if disconnect else 0
-        if worker.wait(timeout=5) != expected_exit:
-            raise RuntimeError("Mali worker did not shut down cleanly")
 
 
 def main():

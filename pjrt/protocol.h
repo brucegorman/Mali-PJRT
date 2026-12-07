@@ -9,11 +9,13 @@
 #include <sys/socket.h>
 #include <sys/un.h>
 #include <sys/uio.h>
+#include <unistd.h>
 
-#define MALI_PJRT_HELLO "MALI-PJRT/6 HELLO"
-#define MALI_PJRT_PROTOCOL_VERSION 6
+#define MALI_PJRT_HELLO "MALI-PJRT/7 HELLO"
+#define MALI_PJRT_PROTOCOL_VERSION 7
 #define MALI_VULKAN_VENDOR_ID 0x13b5u
 #define MALI_TRANSFER_CHUNK (64 * 1024u)
+#define MALI_SHARED_TRANSFER_MAX (16 * 1024 * 1024u)
 #define MALI_MAX_RANK 64
 #define MALI_MAX_OUTPUTS 32
 
@@ -39,6 +41,8 @@ enum mali_operation {
     MALI_LOAD,
     MALI_EXECUTE,
     MALI_UNLOAD,
+    MALI_WRITE_SHARED,
+    MALI_READ_SHARED,
 };
 
 enum mali_status {
@@ -49,6 +53,7 @@ enum mali_status {
     MALI_UNSUPPORTED_MEMORY,
     MALI_RUNTIME_ERROR,
     MALI_UNSUPPORTED_SIGNATURE,
+    MALI_SHARED_UNAVAILABLE,
 };
 
 struct mali_tensor {
@@ -88,10 +93,25 @@ _Static_assert(sizeof(struct mali_request) == 32 && sizeof(struct mali_reply) ==
 _Static_assert(sizeof(struct mali_tensor) == 528 && sizeof(struct mali_result) == 536,
                "Unexpected tensor packet layout");
 
-static inline bool send_packet(int socket, const void *header, size_t header_size,
-                               const void *data, size_t data_size) {
+union mali_control {
+    struct cmsghdr alignment;
+    unsigned char bytes[CMSG_SPACE(sizeof(int))];
+};
+
+static inline bool send_packet_fd(int socket, const void *header, size_t header_size,
+                                  const void *data, size_t data_size, int fd) {
     struct iovec iov[] = {{(void *)header, header_size}, {(void *)data, data_size}};
     struct msghdr message = {.msg_iov = iov, .msg_iovlen = data_size ? 2 : 1};
+    union mali_control control = {0};
+    if (fd >= 0) {
+        message.msg_control = control.bytes;
+        message.msg_controllen = sizeof(control.bytes);
+        struct cmsghdr *rights = CMSG_FIRSTHDR(&message);
+        rights->cmsg_level = SOL_SOCKET;
+        rights->cmsg_type = SCM_RIGHTS;
+        rights->cmsg_len = CMSG_LEN(sizeof(fd));
+        memcpy(CMSG_DATA(rights), &fd, sizeof(fd));
+    }
     ssize_t count;
     do {
         count = sendmsg(socket, &message, MSG_NOSIGNAL);
@@ -99,15 +119,58 @@ static inline bool send_packet(int socket, const void *header, size_t header_siz
     return count == (ssize_t)(header_size + data_size);
 }
 
-static inline ssize_t receive_packet(int socket, void *header, size_t header_size,
-                                     void *data, size_t data_size) {
+static inline bool send_packet(int socket, const void *header, size_t header_size,
+                               const void *data, size_t data_size) {
+    return send_packet_fd(socket, header, header_size, data, data_size, -1);
+}
+
+static inline ssize_t receive_packet_fd(int socket, void *header, size_t header_size,
+                                        void *data, size_t data_size, int *fd) {
     struct iovec iov[] = {{header, header_size}, {data, data_size}};
     struct msghdr message = {.msg_iov = iov, .msg_iovlen = data_size ? 2 : 1};
+    union mali_control control = {0};
+    if (fd != NULL) {
+        *fd = -1;
+        message.msg_control = control.bytes;
+        message.msg_controllen = sizeof(control.bytes);
+    }
     ssize_t count;
     do {
-        count = recvmsg(socket, &message, MSG_TRUNC);
+        count = recvmsg(socket, &message, MSG_TRUNC | MSG_CMSG_CLOEXEC);
     } while (count < 0 && errno == EINTR);
+    if (count >= 0 && fd != NULL) {
+        bool valid = !(message.msg_flags & MSG_CTRUNC);
+        for (struct cmsghdr *rights = CMSG_FIRSTHDR(&message); rights != NULL;
+             rights = CMSG_NXTHDR(&message, rights)) {
+            if (rights->cmsg_level != SOL_SOCKET || rights->cmsg_type != SCM_RIGHTS) {
+                valid = false;
+                continue;
+            }
+            size_t descriptors = (rights->cmsg_len - CMSG_LEN(0)) / sizeof(int);
+            for (size_t i = 0; i < descriptors; ++i) {
+                int received;
+                memcpy(&received, CMSG_DATA(rights) + i * sizeof(received), sizeof(received));
+                if (*fd < 0) {
+                    *fd = received;
+                } else {
+                    close(received);
+                    valid = false;
+                }
+            }
+        }
+        if (!valid) {
+            if (*fd >= 0) close(*fd);
+            *fd = -1;
+            errno = EPROTO;
+            return -1;
+        }
+    }
     return count;
+}
+
+static inline ssize_t receive_packet(int socket, void *header, size_t header_size,
+                                     void *data, size_t data_size) {
+    return receive_packet_fd(socket, header, header_size, data, data_size, NULL);
 }
 
 static inline bool worker_address(const char *name, struct sockaddr_un *address,
