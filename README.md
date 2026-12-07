@@ -34,7 +34,7 @@ print(jax.jit(lambda v: v * v)(x).block_until_ready())
 
 ## Build and test from source
 
-On Windows x64, put Python 3.11, Git, CMake, Ninja, and MinGW `gcc` and `g++` on `PATH`. The bootstrap prepares the pinned Zig, Android NDK r30, IREE checkout and host generators, then builds the PJRT plugin and Android worker. Reuse an existing NDK with `ANDROID_NDK_HOME`. Set `JAX_MALI_ZIG` to use an existing Zig executable. [Android NDK downloads](https://developer.android.com/ndk/downloads) ? [Zig 0.15.2](https://ziglang.org/download/)
+On Windows x64, put Python 3.11, Git, CMake, Ninja, and MinGW `gcc` and `g++` on `PATH`. The bootstrap prepares the pinned Zig, Android NDK r30, IREE checkout and host generators, then builds the PJRT plugin and Android worker. Reuse an existing NDK with `ANDROID_NDK_HOME`. Set `JAX_MALI_ZIG` to use an existing Zig executable. [Android NDK downloads](https://developer.android.com/ndk/downloads) · [Zig 0.15.2](https://ziglang.org/download/)
 
 ```powershell
 python pjrt/bootstrap.py

@@ -5,7 +5,6 @@
     "gpu": "Mali-G57 MC2",
     "android": 13
   },
-  "valhall_source_revision": "a6fa8e57985f55e2537df3f64739345693f26a16",
   "iree_source_revision": "e4a3b0405d7d23554da26403658d0e8c3c5ecf25",
   "jax_version": "0.6.1",
   "qwen_source_revision": "7c329d8d8bf97dd8a3b771588d26d35bfc58a70f",
@@ -47,5 +46,8 @@
     "paired_96_token_warm_p50_ms": 252.750038,
     "paired_vulkan_calls": 4562,
     "paired_bitwise_mismatches": 0
-  }
+  },
+  "archived_build_revision": "a6fa8e57985f55e2537df3f64739345693f26a16",
+  "reproducible_source_revision": "de78cf34ee261b813f064b5a18f9894575664f8f",
+  "source_revision_note": "The archived build revision differs from the reachable source revision only in benchmark documentation and captured results."
 }

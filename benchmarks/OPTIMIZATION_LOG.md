@@ -68,4 +68,4 @@ Run the normal Valhall suite from the repository root. Its `reuse-gradients` and
 .venv/Scripts/python.exe benchmarks/run_y36m.py build/y36m-rerun --suite valhall
 ```
 
-Following an ADB interruption, add `--resume` to the same command and output path. The runner checks the device and input manifest and retains successful cases. The full rerun recovered this way after the `reuse` case exited with status 255 before producing training output. Implementation commit `de78cf3` adds the packed layout and runner case. Benchmark commit `a6fa8e5` records the original packed comparison.
+Following an ADB interruption, add `--resume` to the same command and output path. The runner checks the device and input manifest and retains successful cases. The full rerun recovered this way after the `reuse` case exited with status 255 before producing training output. Implementation commit `de78cf3` adds the packed layout and runner case. The original packed comparison is available directly in the repository. [Original packed comparison](data/valhall-y36m/packed-input-gradient.json)

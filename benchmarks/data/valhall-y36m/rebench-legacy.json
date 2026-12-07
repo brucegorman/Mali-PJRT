@@ -1,0 +1,447 @@
+{
+  "method": "96 synchronized updates, compile excluded, 4096 batch, rotated order, screen off, USB attached",
+  "initial": {
+    "battery_c": 24.4,
+    "cpu_sensor_c": 28.731,
+    "thermal_status": 0,
+    "screen": "mWakefulness=Awake"
+  },
+  "screen_off_idle": {
+    "battery_c": 24.4,
+    "cpu_sensor_c": 28.486,
+    "thermal_status": 0,
+    "screen": "mWakefulness=Asleep"
+  },
+  "package": {
+    "device_model": "V2318A",
+    "sha256": {
+      "run_on_phone.sh": "25f39dbbd127a5e6af66edbee51ec7f2230f2683e5289678bce1468e2117dbbb",
+      "smoke.py": "68595b6fc300424396ef03f6e25b0475e89b1036946493b676a3104580b411e8",
+      "mali_worker": "188aff84e90617565df6ea71529011ebaae60201de8d8d2499bce8c8287db09a",
+      "jax_plugins/mali/libpjrt_mali.so": "a1473f80ad67c6a0b8c219345d818ef638a76de84d11d9c4a6131a7594e76060",
+      "reuse-gradients.mlir": "1e89c7b3a265f79b8fe69771c0f625d694a6e8f46ae8ceed3e8e34d211231691",
+      "pjrt_smoke.py": "1547b89eb9900b5daa0d355b63590688f1dc5d78cc4a96834a13b05c646866f4",
+      "phone_python.py": "e39a5988b1161312014e88ef236794a83965c587068afdace45e89bec8e3d1e7",
+      "training_fixture.py": "aaf12d99ea77fbc0c9f3a2cd9885ca094608c7b891f3aadcfb0241562b02df32"
+    },
+    "build_provenance": "Reused the full-suite binaries and verified their archived fingerprints. This was not a fresh build."
+  },
+  "rounds": [
+    [
+      "fp32-cpu",
+      "mixed-cpu",
+      "packed-mali"
+    ],
+    [
+      "mixed-cpu",
+      "packed-mali",
+      "fp32-cpu"
+    ],
+    [
+      "packed-mali",
+      "fp32-cpu",
+      "mixed-cpu"
+    ]
+  ],
+  "trials": [
+    {
+      "trial": "r1-fp32-cpu",
+      "case": "fp32-cpu",
+      "before": {
+        "battery_c": 24.8,
+        "cpu_sensor_c": 30.84,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "after": {
+        "battery_c": 24.7,
+        "cpu_sensor_c": 42.107,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "profile": "fp32-cpu",
+      "compile_and_load_s": 0.986,
+      "block_seconds": [
+        3.861,
+        3.717,
+        3.797,
+        3.805,
+        3.683,
+        3.832,
+        3.793,
+        3.798,
+        3.659,
+        3.809,
+        3.747,
+        3.771
+      ],
+      "total_train_s": 45.272,
+      "pairs_per_s": 8686,
+      "first_window_pairs_per_s": 8635,
+      "last_window_pairs_per_s": 8746,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r1-mixed-cpu",
+      "case": "mixed-cpu",
+      "before": {
+        "battery_c": 24.7,
+        "cpu_sensor_c": 32.14,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "after": {
+        "battery_c": 25.1,
+        "cpu_sensor_c": 40.41,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "profile": "mixed-cpu",
+      "compile_and_load_s": 0.828,
+      "block_seconds": [
+        5.02,
+        5.12,
+        5.433,
+        5.226,
+        5.312,
+        5.039,
+        5.321,
+        5.501,
+        4.132,
+        4.102,
+        3.991,
+        4.072
+      ],
+      "total_train_s": 58.27,
+      "pairs_per_s": 6748,
+      "first_window_pairs_per_s": 6302,
+      "last_window_pairs_per_s": 8042,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r1-packed-mali",
+      "case": "packed-mali",
+      "before": {
+        "battery_c": 25.4,
+        "cpu_sensor_c": 31.345,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "after": {
+        "battery_c": 25.5,
+        "cpu_sensor_c": 37.031,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "profile": "packed-mali",
+      "compile_and_load_s": 5.96,
+      "block_seconds": [
+        3.205,
+        3.208,
+        3.199,
+        3.201,
+        3.192,
+        3.205,
+        3.199,
+        3.209,
+        3.201,
+        3.214,
+        3.22,
+        3.199
+      ],
+      "total_train_s": 38.451,
+      "pairs_per_s": 10227,
+      "first_window_pairs_per_s": 10230,
+      "last_window_pairs_per_s": 10213,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r2-mixed-cpu",
+      "case": "mixed-cpu",
+      "before": {
+        "battery_c": 25.5,
+        "cpu_sensor_c": 33.164,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "after": {
+        "battery_c": 25.8,
+        "cpu_sensor_c": 41.373,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "profile": "mixed-cpu",
+      "compile_and_load_s": 0.927,
+      "block_seconds": [
+        5.047,
+        5.008,
+        4.878,
+        4.88,
+        4.958,
+        5.466,
+        5.292,
+        5.414,
+        5.22,
+        5.078,
+        4.836,
+        5.401
+      ],
+      "total_train_s": 61.478,
+      "pairs_per_s": 6396,
+      "first_window_pairs_per_s": 6615,
+      "last_window_pairs_per_s": 6383,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r2-packed-mali",
+      "case": "packed-mali",
+      "before": {
+        "battery_c": 26.0,
+        "cpu_sensor_c": 34.723,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "after": {
+        "battery_c": 26.1,
+        "cpu_sensor_c": 38.927,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "profile": "packed-mali",
+      "compile_and_load_s": 5.839,
+      "block_seconds": [
+        3.482,
+        3.258,
+        3.179,
+        3.193,
+        3.177,
+        3.184,
+        3.191,
+        3.194,
+        3.177,
+        3.208,
+        3.191,
+        3.194
+      ],
+      "total_train_s": 38.629,
+      "pairs_per_s": 10179,
+      "first_window_pairs_per_s": 9996,
+      "last_window_pairs_per_s": 10263,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r2-fp32-cpu",
+      "case": "fp32-cpu",
+      "before": {
+        "battery_c": 26.1,
+        "cpu_sensor_c": 34.83,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "after": {
+        "battery_c": 26.6,
+        "cpu_sensor_c": 43.651,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "profile": "fp32-cpu",
+      "compile_and_load_s": 0.768,
+      "block_seconds": [
+        3.865,
+        3.799,
+        3.826,
+        3.776,
+        3.789,
+        3.81,
+        3.814,
+        3.761,
+        3.825,
+        3.848,
+        3.833,
+        3.768
+      ],
+      "total_train_s": 45.715,
+      "pairs_per_s": 8602,
+      "first_window_pairs_per_s": 8586,
+      "last_window_pairs_per_s": 8582,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r3-packed-mali",
+      "case": "packed-mali",
+      "before": {
+        "battery_c": 26.8,
+        "cpu_sensor_c": 35.518,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "after": {
+        "battery_c": 26.8,
+        "cpu_sensor_c": 39.783,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "profile": "packed-mali",
+      "compile_and_load_s": 5.651,
+      "block_seconds": [
+        3.187,
+        3.192,
+        3.189,
+        3.192,
+        3.189,
+        3.191,
+        3.177,
+        3.185,
+        3.2,
+        3.213,
+        3.186,
+        3.189
+      ],
+      "total_train_s": 38.29,
+      "pairs_per_s": 10269,
+      "first_window_pairs_per_s": 10272,
+      "last_window_pairs_per_s": 10249,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r3-fp32-cpu",
+      "case": "fp32-cpu",
+      "before": {
+        "battery_c": 27.1,
+        "cpu_sensor_c": 35.579,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "after": {
+        "battery_c": 27.2,
+        "cpu_sensor_c": 47.457,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "profile": "fp32-cpu",
+      "compile_and_load_s": 0.705,
+      "block_seconds": [
+        3.646,
+        3.626,
+        3.715,
+        3.789,
+        3.811,
+        3.772,
+        3.813,
+        3.846,
+        3.907,
+        3.685,
+        3.748,
+        4.386
+      ],
+      "total_train_s": 45.743,
+      "pairs_per_s": 8596,
+      "first_window_pairs_per_s": 8871,
+      "last_window_pairs_per_s": 8335,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r3-mixed-cpu",
+      "case": "mixed-cpu",
+      "before": {
+        "battery_c": 27.2,
+        "cpu_sensor_c": 44.384,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "after": {
+        "battery_c": 27.6,
+        "cpu_sensor_c": 44.247,
+        "thermal_status": 0,
+        "screen": "mWakefulness=Asleep"
+      },
+      "profile": "mixed-cpu",
+      "compile_and_load_s": 1.4,
+      "block_seconds": [
+        5.95,
+        6.297,
+        6.048,
+        6.151,
+        4.344,
+        4.539,
+        4.33,
+        4.357,
+        4.34,
+        4.318,
+        4.337,
+        4.309
+      ],
+      "total_train_s": 59.32,
+      "pairs_per_s": 6629,
+      "first_window_pairs_per_s": 5362,
+      "last_window_pairs_per_s": 7575,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    }
+  ],
+  "summary": {
+    "fp32-cpu": {
+      "seconds": [
+        45.272,
+        45.715,
+        45.743
+      ],
+      "median_s": 45.715,
+      "range_percent_of_median": 1.0302964016187326
+    },
+    "mixed-cpu": {
+      "seconds": [
+        58.27,
+        61.478,
+        59.32
+      ],
+      "median_s": 59.32,
+      "range_percent_of_median": 5.407956844234657
+    },
+    "packed-mali": {
+      "seconds": [
+        38.451,
+        38.629,
+        38.29
+      ],
+      "median_s": 38.451,
+      "range_percent_of_median": 0.881641569790119
+    }
+  },
+  "mixed_cpu_to_packed_mali_ratio": 1.5427427115029517,
+  "failed_trial": {
+    "trial": "r1-packed-mali",
+    "error": "ModuleNotFoundError: No module named 'pjrt_smoke'",
+    "recovery": "Staged the missing launcher dependencies and reran this trial."
+  },
+  "conditions": {
+    "minimum_pause_s": 8,
+    "externally_powered": true
+  }
+}

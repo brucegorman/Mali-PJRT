@@ -69,6 +69,7 @@ Protocol 7 transfers buffers up to 64 KiB inline. Larger transfers pass a sealed
 | [async.c](async.c) | Owns the FIFO queue, completion events, callback thread, and in-flight references. |
 | [worker.c](worker.c) | Opens Vulkan in `open_vulkan()` and handles the client's requests in `serve_client()`. |
 | [worker_buffers.c](worker_buffers.c) | Manages Vulkan HAL buffer views and IREE execution sessions. |
+| [handle_table.c](handle_table.c) | Indexes live worker objects by their connection-local handles. |
 | [compile_options.c](compile_options.c) | Validates the pinned XLA options and device assignment. |
 | [output_metadata.c](output_metadata.c) | Reads static output shapes and dtypes from IREE reflection, including unsigned types from the ABI encoding. |
 | [executable_image.c](executable_image.c) | Writes and validates the versioned executable image. |

@@ -111,6 +111,8 @@ The full 96-step training comparison ran in ABBA order in fresh processes. After
 
 Packing cut mean training time by **40.2%**. A subsequent mixed-precision CPU run on the same phone took **57.601 s**, giving the packed Mali path **1.49×** its training throughput. Each GPU run reached held-out cross-entropy **0.3545** and NDCG@5 **0.9831**. The final weights and momentum matched bit for bit across all four GPU runs. [Trial timings and numerical checks](data/valhall-y36m/packed-input-gradient.json)
 
+CPU wall times varied across campaigns. The original and full-suite FP32 CPU runs took **62.560 s** and **45.197 s**. Mixed-precision CPU took **63.645 s** in the original campaign, **57.601 s** in the packed ABBA campaign, and **61.561 s** in the full rerun. The **1.49×** result uses **57.601 ÷ 38.592** within the packed ABBA campaign. The full rerun's **61.561 ÷ 38.860** gives **1.58×**. Use same-campaign CPU controls when quoting a ratio. [Original controls](data/valhall-y36m/compute-controls.json) · [Full-suite rerun](data/valhall-y36m/full-rerun-summary.json)
+
 ## Qwen Q4 decode
 
 The model uses Q4_0 weights. The Mali projections use Q8_0 inputs, integer products, and FP32 scaling and accumulation. With shader profiling disabled, the 96-token run measured a steady-state p50 of **56.38 ms/token** on the CPU and **259.19 ms/token** on Mali hybrid. All 14,585,856 teacher-forced logits matched bit for bit. [96-token measurements](data/qwen-y36m/shape-profile/long-aligned/compare.json)
@@ -126,7 +128,7 @@ Q4 weight alignment reduced steady-state p50 from `353.54` to `315.36 ms/token`.
 
 ## Reproduce the benchmarks
 
-Prepare the Android NDK, Zig, a Python environment with NumPy, the PJRT workspace on the phone, and a sibling `mali-q4-decode` checkout with its pinned GGUF. Plotting requires Matplotlib. [Phone setup](../pjrt/README.md)
+Run the Windows bootstrap and install `requirements.txt`. Set `JAX_MALI_PHONE_DIR` or pass `--phone-root` for a phone workspace outside the default path. The Qwen suite also needs a `mali-q4-decode` checkout with its pinned GGUF. Pass `--qwen-repo` when it is outside the default sibling directory. [Host build](../README.md#build-and-test-from-source) · [Phone setup](../pjrt/README.md)
 
 ```powershell
 .venv/Scripts/python.exe benchmarks/run_y36m.py build/y36m-rerun
@@ -143,3 +145,13 @@ adb shell 'MALI_IREE_TUNING_SPEC=/data/local/tmp/reuse-gradients.mlir /data/loca
 ```
 
 Use `--suite power` or the standalone collector for power measurements. Whole-phone energy at the battery requires a valid discharge window. An external meter can record power separately. [Power collector](capture_power.py) · [Energy plots](plot_energy.py)
+
+### Repeat the CPU and packed Mali controls
+
+The rebench builds a clean checkout, verifies the fresh package hashes on the phone, and rotates FP32 CPU, mixed-precision CPU, and packed Mali over three rounds. Every trial starts with the internal display off after at least 30 seconds of cooldown. The script requires CPU, GPU, and battery temperatures to be at most 3 °C above the screen-off baseline and thermal status to be at or below that baseline. It records temperatures, power state, logs, and per-block times. Use `--require-unplugged` with wireless ADB to enforce operation without external power. The timing runner reports wall time. Use the power collector and a valid discharge window for battery energy. [Rebench script](data/valhall-y36m/rebench.py)
+
+```powershell
+.venv/Scripts/python.exe benchmarks/data/valhall-y36m/rebench.py build/y36m-rebench
+```
+
+The earlier rotated run used the archived binary, USB power, and an eight-second pause. Its traces and the recovered missing-launcher failure are preserved with those conditions. [Archived rebench](data/valhall-y36m/rebench-legacy.json)

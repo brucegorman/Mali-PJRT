@@ -38,6 +38,9 @@ def run(*args):
 def prepare_iree():
     if not (IREE_SOURCE / ".git").exists():
         run("git", "init", IREE_SOURCE)
+    current = subprocess.run(["git", "-C", IREE_SOURCE, "rev-parse", "--verify", "HEAD"],
+                             text=True, capture_output=True)
+    if current.returncode:
         run("git", "-C", IREE_SOURCE, "fetch", "--depth", "1", "https://github.com/iree-org/iree.git", IREE_REVISION)
         run("git", "-C", IREE_SOURCE, "checkout", "--detach", IREE_REVISION)
     actual = subprocess.check_output(["git", "-C", IREE_SOURCE, "rev-parse", "HEAD"], text=True).strip()
