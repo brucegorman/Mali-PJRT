@@ -16,7 +16,9 @@ int main(void) {
     assert(received == sent && passed == -1);
     assert(send_packet_fd(sockets[0], &sent, sizeof(sent), NULL, 0, file));
     assert(receive_packet_fd(sockets[1], &received, sizeof(received), NULL, 0, &passed) == sizeof(received));
-    assert(received == sent && passed >= 0 && (fcntl(passed, F_GETFD) & FD_CLOEXEC));
+    assert(received == sent && passed >= 0);
+    int flags = fcntl(passed, F_GETFD);
+    assert(flags >= 0 && (flags & FD_CLOEXEC));
     close(passed);
 
     struct iovec iov = {.iov_base = &sent, .iov_len = sizeof(sent)};

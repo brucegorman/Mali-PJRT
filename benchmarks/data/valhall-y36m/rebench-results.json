@@ -1,0 +1,496 @@
+{
+  "provenance": {
+    "source_revision": "0f0e87e962952743ac129cf4b91178e3bd618b7b",
+    "iree_revision": "e4a3b0405d7d23554da26403658d0e8c3c5ecf25",
+    "min_cooldown_s": 30,
+    "max_cooldown_s": 300,
+    "temperature_tolerance_c": 3,
+    "require_unplugged": false,
+    "device_model": "V2318A",
+    "android_release": "13"
+  },
+  "package_sha256": {
+    "abi_smoke": "3bde99bafcc0e72a21c5e6a46e89ed71d17788f922ceeba689aa17ffedf27bf2",
+    "jax_plugins/mali/__init__.py": "011fa935a54c62c9e15523e842a5aec43783355c5b09dbd9e0226d828b4f5fc1",
+    "jax_plugins/mali/libpjrt_mali.so": "1477c7464b4ab44469b62a109e0869ddbd665e7bf800afa1fd3633935611cafd",
+    "mali_worker": "325647180c01a0e425b7bec435d9c07524307206b3ba940d87b56840faee72b2",
+    "phone_python.py": "4493954852186abd3656cf16671d6faa9151daf74bc6504761a9772578fe79c1",
+    "reuse-gradients.mlir": "1e89c7b3a265f79b8fe69771c0f625d694a6e8f46ae8ceed3e8e34d211231691",
+    "run_on_phone.sh": "f5e27e522a889be36dedbc8febb6eb0d311758693c83ed06260eff171cf3febd",
+    "smoke.py": "09a96d95f7abe6758379855a2b50b2fa65650f26bbf986895890ffb26d619538",
+    "training_fixture.py": "aaf12d99ea77fbc0c9f3a2cd9885ca094608c7b891f3aadcfb0241562b02df32",
+    "valhall_ranker.py": "20ee8fd18a76bff9fcaf0aed37a2a4aa67a1786314993abd707634bad18f9d9c"
+  },
+  "rounds": [
+    [
+      "fp32-cpu",
+      "mixed-cpu",
+      "packed-mali"
+    ],
+    [
+      "mixed-cpu",
+      "packed-mali",
+      "fp32-cpu"
+    ],
+    [
+      "packed-mali",
+      "fp32-cpu",
+      "mixed-cpu"
+    ]
+  ],
+  "trials": [
+    {
+      "trial": "r1-fp32-cpu",
+      "case": "fp32-cpu",
+      "cooldown_s": 30.2,
+      "before": {
+        "cpu_c": 26.254,
+        "gpu_c": 26.254,
+        "battery_c": 24.1,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "after": {
+        "cpu_c": 39.997,
+        "gpu_c": 39.997,
+        "battery_c": 24.1,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "profile": "fp32-cpu",
+      "compile_and_load_s": 0.992,
+      "block_seconds": [
+        3.78,
+        3.886,
+        4.054,
+        4.053,
+        4.86,
+        4.792,
+        3.984,
+        3.94,
+        3.855,
+        3.768,
+        4.146,
+        3.569
+      ],
+      "total_train_s": 48.688,
+      "pairs_per_s": 8076,
+      "first_window_pairs_per_s": 8310,
+      "last_window_pairs_per_s": 8545,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r1-mixed-cpu",
+      "case": "mixed-cpu",
+      "cooldown_s": 30.2,
+      "before": {
+        "cpu_c": 29.128,
+        "gpu_c": 29.128,
+        "battery_c": 24.1,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "after": {
+        "cpu_c": 39.34,
+        "gpu_c": 39.34,
+        "battery_c": 24.3,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "profile": "mixed-cpu",
+      "compile_and_load_s": 0.803,
+      "block_seconds": [
+        5.037,
+        5.286,
+        5.391,
+        5.433,
+        5.149,
+        5.0,
+        5.141,
+        4.994,
+        5.348,
+        5.4,
+        5.41,
+        5.098
+      ],
+      "total_train_s": 62.688,
+      "pairs_per_s": 6273,
+      "first_window_pairs_per_s": 6198,
+      "last_window_pairs_per_s": 6166,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r1-packed-mali",
+      "case": "packed-mali",
+      "cooldown_s": 35.4,
+      "before": {
+        "cpu_c": 29.357,
+        "gpu_c": 29.357,
+        "battery_c": 24.3,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "after": {
+        "cpu_c": 35.166,
+        "gpu_c": 35.166,
+        "battery_c": 24.4,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "profile": "packed-mali",
+      "compile_and_load_s": 5.733,
+      "block_seconds": [
+        3.49,
+        3.248,
+        3.195,
+        3.192,
+        3.184,
+        3.176,
+        3.186,
+        3.187,
+        3.187,
+        3.192,
+        3.195,
+        3.168
+      ],
+      "total_train_s": 38.601,
+      "pairs_per_s": 10187,
+      "first_window_pairs_per_s": 9986,
+      "last_window_pairs_per_s": 10286,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r2-mixed-cpu",
+      "case": "mixed-cpu",
+      "cooldown_s": 56.1,
+      "before": {
+        "cpu_c": 29.266,
+        "gpu_c": 29.266,
+        "battery_c": 24.5,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "after": {
+        "cpu_c": 38.896,
+        "gpu_c": 38.896,
+        "battery_c": 24.8,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "profile": "mixed-cpu",
+      "compile_and_load_s": 0.804,
+      "block_seconds": [
+        5.425,
+        5.287,
+        5.223,
+        5.119,
+        5.114,
+        5.265,
+        5.388,
+        5.286,
+        4.301,
+        4.195,
+        4.188,
+        4.273
+      ],
+      "total_train_s": 59.063,
+      "pairs_per_s": 6658,
+      "first_window_pairs_per_s": 6226,
+      "last_window_pairs_per_s": 7730,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r2-packed-mali",
+      "case": "packed-mali",
+      "cooldown_s": 76.9,
+      "before": {
+        "cpu_c": 29.434,
+        "gpu_c": 29.434,
+        "battery_c": 25.0,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "after": {
+        "cpu_c": 35.442,
+        "gpu_c": 35.442,
+        "battery_c": 25.0,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "profile": "packed-mali",
+      "compile_and_load_s": 5.853,
+      "block_seconds": [
+        3.192,
+        3.19,
+        3.18,
+        3.196,
+        3.19,
+        3.182,
+        3.194,
+        3.207,
+        3.182,
+        3.168,
+        3.192,
+        3.183
+      ],
+      "total_train_s": 38.254,
+      "pairs_per_s": 10279,
+      "first_window_pairs_per_s": 10274,
+      "last_window_pairs_per_s": 10301,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r2-fp32-cpu",
+      "case": "fp32-cpu",
+      "cooldown_s": 82.1,
+      "before": {
+        "cpu_c": 29.388,
+        "gpu_c": 29.388,
+        "battery_c": 25.3,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "after": {
+        "cpu_c": 40.333,
+        "gpu_c": 40.333,
+        "battery_c": 25.4,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "profile": "fp32-cpu",
+      "compile_and_load_s": 0.994,
+      "block_seconds": [
+        3.875,
+        3.895,
+        3.87,
+        3.835,
+        3.742,
+        3.834,
+        3.773,
+        3.8,
+        3.865,
+        3.766,
+        3.733,
+        3.829
+      ],
+      "total_train_s": 45.818,
+      "pairs_per_s": 8582,
+      "first_window_pairs_per_s": 8470,
+      "last_window_pairs_per_s": 8627,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r3-packed-mali",
+      "case": "packed-mali",
+      "cooldown_s": 123.7,
+      "before": {
+        "cpu_c": 29.419,
+        "gpu_c": 29.419,
+        "battery_c": 25.6,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "after": {
+        "cpu_c": 36.848,
+        "gpu_c": 36.848,
+        "battery_c": 25.7,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "profile": "packed-mali",
+      "compile_and_load_s": 5.649,
+      "block_seconds": [
+        3.202,
+        3.203,
+        3.188,
+        3.181,
+        3.179,
+        3.176,
+        3.18,
+        3.192,
+        3.19,
+        3.187,
+        3.193,
+        3.19
+      ],
+      "total_train_s": 38.261,
+      "pairs_per_s": 10277,
+      "first_window_pairs_per_s": 10261,
+      "last_window_pairs_per_s": 10272,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r3-fp32-cpu",
+      "case": "fp32-cpu",
+      "cooldown_s": 76.9,
+      "before": {
+        "cpu_c": 29.419,
+        "gpu_c": 29.419,
+        "battery_c": 25.7,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "after": {
+        "cpu_c": 42.581,
+        "gpu_c": 42.581,
+        "battery_c": 25.8,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "profile": "fp32-cpu",
+      "compile_and_load_s": 0.863,
+      "block_seconds": [
+        3.978,
+        3.816,
+        3.767,
+        3.67,
+        3.728,
+        3.718,
+        3.669,
+        3.769,
+        3.664,
+        3.746,
+        3.76,
+        3.776
+      ],
+      "total_train_s": 45.06,
+      "pairs_per_s": 8726,
+      "first_window_pairs_per_s": 8606,
+      "last_window_pairs_per_s": 8770,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    },
+    {
+      "trial": "r3-mixed-cpu",
+      "case": "mixed-cpu",
+      "cooldown_s": 160.3,
+      "before": {
+        "cpu_c": 29.22,
+        "gpu_c": 29.22,
+        "battery_c": 25.9,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "after": {
+        "cpu_c": 40.868,
+        "gpu_c": 40.868,
+        "battery_c": 25.9,
+        "thermal_status": 0,
+        "externally_powered": true,
+        "screen": "OFF"
+      },
+      "profile": "mixed-cpu",
+      "compile_and_load_s": 0.8,
+      "block_seconds": [
+        5.241,
+        5.364,
+        5.389,
+        5.177,
+        5.562,
+        5.174,
+        5.24,
+        5.062,
+        5.318,
+        5.111,
+        5.37,
+        5.393
+      ],
+      "total_train_s": 63.4,
+      "pairs_per_s": 6202,
+      "first_window_pairs_per_s": 6191,
+      "last_window_pairs_per_s": 6185,
+      "eval_loss_before": 0.9799,
+      "eval_loss_after": 0.3545,
+      "accuracy": 0.854,
+      "ndcg_at_5": 0.9831
+    }
+  ],
+  "thermal_baseline": {
+    "cpu_c": 26.438,
+    "gpu_c": 26.438,
+    "battery_c": 24.0,
+    "thermal_status": 0,
+    "externally_powered": true,
+    "screen": "OFF"
+  },
+  "summary": {
+    "fp32-cpu": {
+      "seconds": [
+        48.688,
+        45.818,
+        45.06
+      ],
+      "median_s": 45.818
+    },
+    "mixed-cpu": {
+      "seconds": [
+        62.688,
+        59.063,
+        63.4
+      ],
+      "median_s": 62.688
+    },
+    "packed-mali": {
+      "seconds": [
+        38.601,
+        38.254,
+        38.261
+      ],
+      "median_s": 38.261
+    }
+  },
+  "mixed_cpu_to_packed_mali_ratio": 1.638430778076893,
+  "independent_rebuild": {
+    "source_revision": "9ca58e68b25f91d07e8963e2d0df18c6b6ed8e8a",
+    "binary_and_launcher_hashes": {
+      "mali_worker": "325647180c01a0e425b7bec435d9c07524307206b3ba940d87b56840faee72b2",
+      "jax_plugins/mali/libpjrt_mali.so": "1477c7464b4ab44469b62a109e0869ddbd665e7bf800afa1fd3633935611cafd",
+      "run_on_phone.sh": "f5e27e522a889be36dedbc8febb6eb0d311758693c83ed06260eff171cf3febd",
+      "phone_python.py": "4493954852186abd3656cf16671d6faa9151daf74bc6504761a9772578fe79c1",
+      "smoke.py": "09a96d95f7abe6758379855a2b50b2fa65650f26bbf986895890ffb26d619538",
+      "training_fixture.py": "aaf12d99ea77fbc0c9f3a2cd9885ca094608c7b891f3aadcfb0241562b02df32"
+    },
+    "matches_phone_rebench_package": true
+  },
+  "measurement_scope": "Training wall time on external USB power. No energy measurements."
+}

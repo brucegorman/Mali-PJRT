@@ -1,0 +1,54 @@
+{
+  "device": "vivo Y36m",
+  "bytes_per_direction": 4194304,
+  "method": "Three warm-up calls, then 20 4 MiB JAX uploads and readbacks in each process. All arrays matched the host source. Two processes per package in ABBA order.",
+  "A": "Protocol 6 archived full-rerun binaries",
+  "B": "Protocol 7 rebench binaries",
+  "package_sha256": {
+    "A": {
+      "mali_worker": "188aff84e90617565df6ea71529011ebaae60201de8d8d2499bce8c8287db09a",
+      "jax_plugins/mali/libpjrt_mali.so": "a1473f80ad67c6a0b8c219345d818ef638a76de84d11d9c4a6131a7594e76060"
+    },
+    "B": {
+      "mali_worker": "325647180c01a0e425b7bec435d9c07524307206b3ba940d87b56840faee72b2",
+      "jax_plugins/mali/libpjrt_mali.so": "1477c7464b4ab44469b62a109e0869ddbd665e7bf800afa1fd3633935611cafd"
+    }
+  },
+  "trials": [
+    {
+      "configuration": "A",
+      "upload_ms": 85.71442350000001,
+      "readback_ms": 99.2974615,
+      "measured_calls": 20
+    },
+    {
+      "configuration": "B",
+      "upload_ms": 19.757807999999997,
+      "readback_ms": 25.805385,
+      "measured_calls": 20
+    },
+    {
+      "configuration": "B",
+      "upload_ms": 19.3167695,
+      "readback_ms": 25.5028845,
+      "measured_calls": 20
+    },
+    {
+      "configuration": "A",
+      "upload_ms": 84.7652305,
+      "readback_ms": 99.543192,
+      "measured_calls": 20
+    }
+  ],
+  "fd_round_trip_checked": true,
+  "mean_of_process_medians_ms": {
+    "protocol_6": {
+      "upload_ms": 85.239827,
+      "readback_ms": 99.42032675
+    },
+    "protocol_7": {
+      "upload_ms": 19.53728875,
+      "readback_ms": 25.65413475
+    }
+  }
+}

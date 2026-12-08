@@ -154,4 +154,17 @@ The rebench builds a clean checkout, verifies the fresh package hashes on the ph
 .venv/Scripts/python.exe benchmarks/data/valhall-y36m/rebench.py build/y36m-rebench
 ```
 
-The earlier rotated run used the archived binary, USB power, and an eight-second pause. Its traces and the recovered missing-launcher failure are preserved with those conditions. [Archived rebench](data/valhall-y36m/rebench-legacy.json)
+The earlier rotated run used the archived binary, USB power, and an eight-second pause. Its results and the recovered missing-launcher failure are preserved with those conditions. [Archived rebench](data/valhall-y36m/rebench-legacy.json)
+
+The fresh-build run completed all nine trials with cooldowns from **30.2 to 160.3 s** and the display off. For 96 updates, the medians were **45.818 s** on FP32 CPU, **62.688 s** on mixed-precision CPU, and **38.261 s** on packed Mali. This gives **1.64×** the mixed-precision CPU throughput within the same campaign. The phone was on USB power, so this run records timing only. An independent build verified the same plugin, worker, and launcher hashes. [Fresh rebench and build fingerprints](data/valhall-y36m/rebench-results.json)
+
+### Host transfer probe
+
+The 4 MiB test ran both protocol packages in ABBA order with three warm-up iterations and 20 checked upload/readback pairs per process. The mean of the two upload medians went from **85.24 to 19.54 ms**, and readback went from **99.42 to 25.65 ms**. A separate socket-level check verified that protocol 7 returned all bytes intact through one shared write request and one shared read request. [Transfer probe](transfer_probe.py) · [Trial timings and binary hashes](data/valhall-y36m/transfer-review.json)
+
+```powershell
+$deviceDir = $env:JAX_MALI_PHONE_DIR
+if (!$deviceDir) { $deviceDir = '/data/local/tmp/jax-mali-android-arm64' }
+adb push benchmarks/transfer_probe.py "$deviceDir/transfer_probe.py"
+adb shell -T "$deviceDir/mali-python" "$deviceDir/transfer_probe.py"
+```

@@ -47,7 +47,7 @@
     "paired_vulkan_calls": 4562,
     "paired_bitwise_mismatches": 0
   },
-  "archived_build_revision": "a6fa8e57985f55e2537df3f64739345693f26a16",
+  "valhall_source_revision": "a6fa8e57985f55e2537df3f64739345693f26a16",
   "reproducible_source_revision": "de78cf34ee261b813f064b5a18f9894575664f8f",
   "source_revision_note": "The archived build revision differs from the reachable source revision only in benchmark documentation and captured results."
 }
