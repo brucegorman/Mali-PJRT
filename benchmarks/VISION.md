@@ -27,6 +27,44 @@ The trial also records `VmHWM` and `VmRSS` from `/proc/<pid>/status` for the Pyt
 
 The three-step MLP probe reported IREE device and host allocation peaks of **136.82 MiB** and **4.38 MiB**. The worker's `/proc` RSS peak was **92.99 MiB**. `dumpsys meminfo` reported **9.10 MiB** of worker `Graphics` at the final sample. Its graphics entry is a driver-attributed snapshot. The three measurements account for different things and have different timing scopes. [MLP probe source](vision_memory_probe.py) · [Raw measurements](data/vision-y36m/memory-pilot.json)
 
+## First sweep results
+
+The Y36m completed all 36 configurations with batch sizes 2, 8 and 16, one measured trial per configuration, 24 optimizer updates and 128 fixed test images. The run order was ResNet-8, Tiny ViT, then MobileNetV2-small. Each trial waited at least 20 seconds and required thermal status 0 and a start temperature of at most 38 °C. Recorded start temperatures on the CPU and GPU sensors were 27.4–35.7 °C. The phone was USB-powered. The results give a first measurement of each configuration. [Manifest](data/vision-y36m/sweep-manifest.json) · [Trial records](data/vision-y36m/sweep-results.json) · [Power attachment](data/vision-y36m/battery.txt)
+
+The two throughput columns show each device's fastest eligible configuration in images/s. The last three columns give the ratio of Mali throughput to CPU throughput.
+
+| Model | Batch | Best CPU | Best Mali | Best / best | Both FP32 | Both mixed |
+|---|---:|---:|---:|---:|---:|---:|
+| Tiny ViT | 2 | 51.77 (FP32) | 65.15 (FP32) | 1.26 | 1.26 | 1.5 |
+| Tiny ViT | 8 | 61.97 (FP32) | 157.73 (FP32) | 2.55 | 2.55 | 2.57 |
+| Tiny ViT | 16 | 81.38 (mixed) | 265.54 (mixed) | 3.26 | 3.38 | 3.26 |
+| MobileNetV2-small | 2 | 79.11 (FP32) | 47.76 (FP32) | 0.604 | 0.604 | 0.552 |
+| MobileNetV2-small | 8 | 137.87 (FP32) | 136.66 (FP32) | 0.991 | 0.991 | 0.943 |
+| MobileNetV2-small | 16 | 148.54 (mixed) | 120.18 (FP32) | 0.809 | 0.811 | 0.753 |
+| ResNet-8 | 2 | 86.53 (FP32) | 5.88 (FP32) | 0.068 | 0.068 | 0.0752 |
+| ResNet-8 | 8 | 163.38 (FP32) | 5.15 (FP32) | 0.0315 | 0.0315 | 0.0322 |
+| ResNet-8 | 16 | 193.86 (FP32) | 4.59 (FP32) | 0.0237 | 0.0237 | 0.0255 |
+
+Tiny ViT's fastest CPU configuration at batch 16 was mixed at 4.718 s compared with 5.239 s in FP32. The fastest Mali configuration was mixed at 1.446 s. The best-to-best ratio was 3.26. The timings for the two CNNs include the Mali split-convolution path.
+
+Across the measured shapes, on-device training compile and load ranged from 0.93 to 3.58 s on CPU and 14.02 to 31.55 s on Mali. The Mali IREE device allocation high-water mark ranged from 97.9 to 647.8 MiB. At training end the Mali worker's process RSS high-water mark ranged from 56.7 to 88.0 MiB. The CPU Python process's corresponding range was 200.2 to 272.3 MiB. Compile, evaluation and raw memory values for each run are in the [trial records](data/vision-y36m/sweep-results.json).
+
+All loss and parameter checks passed. The largest per-update loss error against the CPU FP32 reference was 0.007753. The maximum against the CPU at matching precision was 3.695e-05 for Mali FP32 and 0.003213 for Mali mixed. The largest relative L2 error in final parameters against CPU FP32 was 0.0007274. The table gives the held-out top-1 count and mean cross-entropy after 24 updates for the fastest eligible configurations.
+
+| Model | Batch | CPU top-1 | Mali top-1 | CPU validation loss | Mali validation loss |
+|---|---:|---:|---:|---:|---:|
+| Tiny ViT | 2 | 18/128 | 18/128 | 2.3851 | 2.3851 |
+| Tiny ViT | 8 | 27/128 | 27/128 | 2.0964 | 2.0964 |
+| Tiny ViT | 16 | 33/128 | 33/128 | 2.0725 | 2.0725 |
+| MobileNetV2-small | 2 | 13/128 | 13/128 | 2.3016 | 2.3016 |
+| MobileNetV2-small | 8 | 9/128 | 9/128 | 2.3024 | 2.3024 |
+| MobileNetV2-small | 16 | 10/128 | 10/128 | 2.3027 | 2.3027 |
+| ResNet-8 | 2 | 13/128 | 13/128 | 2.3068 | 2.3068 |
+| ResNet-8 | 8 | 22/128 | 22/128 | 2.2840 | 2.2840 |
+| ResNet-8 | 16 | 19/128 | 19/128 | 2.2889 | 2.2889 |
+
+![CIFAR-10 cross-entropy at every timed update for all four configurations](figures/vision-loss.png)
+
 ## Reproduce on Android
 
 Install the offline Android bundle built from this revision and download the official Python CIFAR-10 archive. The runner verifies its SHA-256 and stages it through ADB. A phone-side preparation step makes memory-mappable arrays from the archive. Every measured compilation and update runs on the phone. [Offline bundle](../README.md#install-the-offline-android-bundle) · [CIFAR-10 download](https://www.cs.toronto.edu/~kriz/cifar.html)

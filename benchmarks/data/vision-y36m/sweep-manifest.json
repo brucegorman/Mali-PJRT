@@ -1,0 +1,45 @@
+{
+  "device_model": "V2318A",
+  "android_fingerprint": "vivo/PD2318M/PD2318:13/TP1A.220624.014/compiler07171447:user/release-keys",
+  "phone_files_sha256": {
+    "mali_worker": "b1036ee199e6921cb6acf243837f424e0e9074ce6bd9452554a3d54d89b6e6f6",
+    "libpjrt_mali.so": "1477c7464b4ab44469b62a109e0869ddbd665e7bf800afa1fd3633935611cafd",
+    "iree-lld.sh": "49d981cce2f2999356bcacd7723f54b7d9f2704aef96434fd39861cd8b4c4ed9",
+    "run_on_phone.sh": "b2325a20a39558902d98137deffacb86c8b4652f67d33b45b3bdcd97a74a8163",
+    "phone_python.py": "e80c344101244f354fc67416553476d433dbd04a4d60a5f84cdccc37ca8969d7",
+    "iree-compile": "f856d24e35282804e046d80d421590a5e76df3819f29bafee65feb185bbe2736",
+    "iree-lld": "3cf7ba92af3b15a107f7573c8b5ebd0bedaf5e85b3930f76ad1da9dfcb6528c2",
+    "libIREECompiler.so": "80474434d0ccbec98df6c1afab6de55e4ec0873f3baf8e7ce98b5aaae3f16455"
+  },
+  "benchmark_files_sha256": {
+    "prepare_cifar10.py": "e011a6d7f7e007cf3d189842735371e89ab65d5633103e0a74fd046327df477a",
+    "vision_models.py": "87a0d8ba8857aad11662cbd41cb650ee5058ed9a135f0a994e1de84b9d265e86",
+    "vision_trial.py": "88385cd614fc2a5915f6943eed19e2822797b6ce457dc6a08da63daef90c887c",
+    "vision_memory_probe.py": "9f46889303fa914abfd9d7005939bb93946f737536af8b5c811348e12fdabbec",
+    "run_vision_y36m.py": "975acee3bdbcb45c12a8fd0d007a8bd5789277684deb1417fe0eadf08cb303fa"
+  },
+  "data": {
+    "archive_sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+    "train": 50000,
+    "test": 10000
+  },
+  "models": [
+    "resnet-8",
+    "tiny-vit",
+    "mobilenet-v2-small"
+  ],
+  "batches": [
+    2,
+    8,
+    16
+  ],
+  "steps": 24,
+  "eval_examples": 128,
+  "eval_batch": 8,
+  "cooldown_s": 20.0,
+  "max_start_celsius": 38.0,
+  "loss_atol": 0.01,
+  "loss_rtol": 0.003,
+  "checkpoint_relative_l2": 0.01,
+  "benchmark_source_commit": "cdd690f6ea022e7596c7d1927d1726d122731d07"
+}

@@ -17,6 +17,11 @@ The default test device is the vivo Y36m with Mali-G57 MC2, Android 13, and Vulk
 - `x[:, ::2, ::2, :]` in the ResNet-8 projection lowered through a gather. Its adjoint reached `iree_linalg_ext.scatter` and was rejected because of the dimension map.
 - The benchmark expresses regular decimation as a `jax.lax.slice` with explicit strides. It preserves the selected positions and gives differentiation a slice with a padding adjoint. [Projection implementation](../benchmarks/vision_models.py)
 
+## FP32 convolution outputs caused an operand type mismatch during JAX differentiation
+
+- With FP16 input and filter tensors and `preferred_element_type=jnp.float32`, JAX 0.6.1's convolution transpose attempted a convolution with one FP16 operand and one FP32 operand.
+- The mixed vision cases use a convolution result of the same type as its two operands, then convert it to FP32 for the next arithmetic. Stride 1 and stride 2 gradient probes passed with that path. The matrix multiplications still request FP32 output. [Convolution implementation](../benchmarks/vision_models.py)
+
 ## Worker accepted connections before checking the peer UID
 
 - A process that could reach the abstract socket could occupy the worker's sole session and submit `MALI_LOAD` after the handshake.
