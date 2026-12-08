@@ -21,6 +21,7 @@ def ready_worker(package):
             raise TimeoutError("Mali worker did not become ready")
         if worker.stdout.readline().strip() != "READY":
             raise RuntimeError("Mali worker stopped before becoming ready")
+        environment["MALI_WORKER_PID"] = str(worker.pid)
         yield worker, environment
     finally:
         if worker.poll() is None:
@@ -49,8 +50,14 @@ def main():
     command = [os.environ["MALI_GLIBC_LOADER"], "--library-path",
                os.environ["MALI_GLIBC_LIBRARIES"],
                str(Path(os.environ["PYTHONHOME"]) / "bin/python3.11"), *sys.argv[1:]]
-    with ready_worker(package) as (_, environment):
+    with ready_worker(package) as (worker, environment):
         status = subprocess.run(command, env=environment).returncode
+        if status == 0 and "MALI_ALLOCATOR_STATS" in environment:
+            try:
+                status = worker.wait(timeout=5)
+            except subprocess.TimeoutExpired:
+                # Some scripts do not open a Mali client. The context closes the idle worker.
+                pass
     return status if status >= 0 else 128 - status
 
 

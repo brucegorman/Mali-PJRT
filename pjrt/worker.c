@@ -1,5 +1,6 @@
 #define _GNU_SOURCE
 #include <errno.h>
+#include <inttypes.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <sys/socket.h>
@@ -187,6 +188,17 @@ int main(int argc, char **argv) {
             puts("READY");
             fflush(stdout);
             result = serve_client(listener, &vulkan);
+            if (getenv("MALI_ALLOCATOR_STATS") != NULL) {
+#if IREE_STATISTICS_ENABLE
+                iree_hal_allocator_statistics_t statistics;
+                iree_hal_allocator_query_statistics(iree_hal_device_allocator(vulkan.device), &statistics);
+                fprintf(stderr, "MALI_ALLOCATOR_STATS {\"device_bytes_peak\":%" PRIu64
+                                ",\"host_bytes_peak\":%" PRIu64 "}\n",
+                        (uint64_t)statistics.device_bytes_peak, (uint64_t)statistics.host_bytes_peak);
+#else
+                fputs("MALI_ALLOCATOR_STATS null\n", stderr);
+#endif
+            }
         }
         close_vulkan(&vulkan);
     }
