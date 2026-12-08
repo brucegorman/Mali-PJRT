@@ -1,0 +1,49 @@
+{
+  "device": "Mali-G57 MC2",
+  "loss": 1.0024170875549316,
+  "before": {
+    "worker_status_bytes": {
+      "VmHWM": 35991552,
+      "VmRSS": 35991552
+    },
+    "python_status_bytes": {
+      "VmHWM": 106504192,
+      "VmRSS": 106504192
+    },
+    "dumpsys_kib": [
+      "GL mtrack      368      368        0        0      368",
+      "Graphics:      368                            368",
+      "TOTAL PSS:    18446            TOTAL RSS:    35080      TOTAL SWAP (KB):        0"
+    ]
+  },
+  "after": {
+    "worker_status_bytes": {
+      "VmHWM": 97509376,
+      "VmRSS": 48185344
+    },
+    "python_status_bytes": {
+      "VmHWM": 132579328,
+      "VmRSS": 132579328
+    },
+    "dumpsys_kib": [
+      "GL mtrack     9320     9320        0        0     9320",
+      "Graphics:     9320                           9320",
+      "TOTAL PSS:    30209            TOTAL RSS:    46892      TOTAL SWAP (KB):        0"
+    ]
+  },
+  "iree_allocator": {
+    "device_bytes_peak": 143466880,
+    "host_bytes_peak": 4587524
+  },
+  "model": {
+    "layers": [
+      32,
+      1024,
+      1024,
+      1
+    ],
+    "batch": 2048,
+    "updates": 3,
+    "precision": "fp32"
+  }
+}

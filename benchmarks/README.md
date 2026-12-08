@@ -2,6 +2,8 @@
 
 These benchmarks run on a vivo Y36m with a Mali-G57 MC2 GPU and Android 13. The phone compiles and executes the JAX training graph. Qwen decode offloads eligible Q4 projections through Vulkan and runs the rest of the model on the CPU. [Qwen build and data](data/qwen-y36m/SOURCE.json) · [PJRT build and data](data/valhall-y36m/results.json)
 
+The CIFAR-10 study compares CPU and Mali training at several batch sizes for Tiny ViT, MobileNetV2-small and ResNet-8. [Vision methodology and measurements](VISION.md)
+
 ## PJRT training and matrix multiplication
 
 The 96-step training run uses a `32 → 1024 → 1024 → 1` network and a batch size of 4,096. Every run uses the same data, initial weights, and sample order. Timing starts after one warm-up and includes execution and device synchronization. In mixed precision, the forward and backward matrix multiplications take FP16 inputs and request FP32 accumulation and output. The model parameters, optimizer state, and loss use FP32.

@@ -2,6 +2,21 @@
 
 The default test device is the vivo Y36m with Mali-G57 MC2, Android 13, and Vulkan 1.1.177. Record the trigger, observed behavior, and verification for each issue alongside the relevant changes.
 
+## The bundled IREE linker could not start on Android
+
+- The vision training graph contains constant expressions that IREE evaluates at compile time using its embedded LLVM CPU backend. `iree-compile` invoked `iree-lld` and failed with `No such file or directory` even though the binary was present. The ELF interpreter named by the wheel is absent on Android.
+- The phone launcher sets `IREE_LLVM_EMBEDDED_LINKER_PATH` to a packaged launcher for the wheel's linker. It invokes the linker through the same bundled glibc interpreter as `iree-compile`. The Tiny ViT and MobileNetV2-small graphs compiled and ran on the Y36m after the change. [Linker launcher](iree-lld.sh)
+
+## Default convolution attributes broke the named 2-D conversion
+
+- A standard NHWC 3×3 convolution failed before Vulkan code generation. JAX emitted unit stride and dilation pairs. The pinned StableHLO canonicalizer removes default pairs, and the named convolution conversion constructs a length-one dense attribute when either pair is absent. `linalg.conv_2d_nhwc_hwcf` requires length two. NCHW input also reached the broken conversion.
+- The vision benchmark uses an equivalent two-group convolution for Mali's ordinary spatial convolutions. Each group receives the original full input and produces a disjoint half of the output channels. The additional input concatenation and changed lowering can affect performance. Separate forward and gradient probes passed against on-phone CPU for both stride 1 and stride 2. [Pinned StableHLO conversion](https://github.com/openxla/stablehlo/blob/46af9d3590bc712d1c9e2f8ef408d2ecbb6108a3/stablehlo/conversions/linalg/transforms/StablehloToLinalgConvolution.cpp#L251-L282) · [Benchmark implementation](../benchmarks/vision_models.py)
+
+## Strided residual projection produced an invalid scatter during differentiation
+
+- `x[:, ::2, ::2, :]` in the ResNet-8 projection lowered through a gather. Its adjoint reached `iree_linalg_ext.scatter` and was rejected because of the dimension map.
+- The benchmark expresses regular decimation as a `jax.lax.slice` with explicit strides. It preserves the selected positions and gives differentiation a slice with a padding adjoint. [Projection implementation](../benchmarks/vision_models.py)
+
 ## Worker accepted connections before checking the peer UID
 
 - A process that could reach the abstract socket could occupy the worker's sole session and submit `MALI_LOAD` after the handshake.
