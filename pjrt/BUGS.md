@@ -11,6 +11,7 @@ The default test device is the vivo Y36m with Mali-G57 MC2, Android 13, and Vulk
 
 - A standard NHWC 3×3 convolution failed before Vulkan code generation. JAX emitted unit stride and dilation pairs. The pinned StableHLO canonicalizer removes default pairs, and the named convolution conversion constructs a length-one dense attribute when either pair is absent. `linalg.conv_2d_nhwc_hwcf` requires length two. NCHW input also reached the broken conversion.
 - The vision benchmark uses an equivalent two-group convolution for Mali's ordinary spatial convolutions. Each group receives the original full input and produces a disjoint half of the output channels. The additional input concatenation and changed lowering can affect performance. Separate forward and gradient probes passed against on-phone CPU for both stride 1 and stride 2. [Pinned StableHLO conversion](https://github.com/openxla/stablehlo/blob/46af9d3590bc712d1c9e2f8ef408d2ecbb6108a3/stablehlo/conversions/linalg/transforms/StablehloToLinalgConvolution.cpp#L251-L282) · [Benchmark implementation](../benchmarks/vision_models.py)
+- A matched FP32 forward probe bypassed the conversion by entering at the named ungrouped Linalg operation. At batch 16 the grouped implementation remained 17.41× slower with both input preparations moved outside the timed graph. [Convolution path isolation](../benchmarks/VISION.md#convolution-path-isolation)
 
 ## Strided residual projection produced an invalid scatter during differentiation
 

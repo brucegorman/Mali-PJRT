@@ -31,7 +31,7 @@ The three-step MLP probe reported IREE device and host allocation peaks of **136
 
 The Y36m completed all 36 configurations with batch sizes 2, 8 and 16, one measured trial per configuration, 24 optimizer updates and 128 fixed test images. The run order was ResNet-8, Tiny ViT, then MobileNetV2-small. Each trial waited at least 20 seconds and required thermal status 0 and a start temperature of at most 38 °C. Recorded start temperatures on the CPU and GPU sensors were 27.4–35.7 °C. The phone was USB-powered. The results give a first measurement of each configuration. [Manifest](data/vision-y36m/sweep-manifest.json) · [Trial records](data/vision-y36m/sweep-results.json) · [Power attachment](data/vision-y36m/battery.txt)
 
-The two throughput columns show each device's fastest eligible configuration in images/s. The last three columns give the ratio of Mali throughput to CPU throughput.
+The two throughput columns show each device's fastest eligible configuration in images/s. The last three columns give the ratio of Mali throughput to CPU throughput. MobileNetV2-small uses the split-convolution fallback in its stem. The ResNet-8 measurements appear in the [compiler fallback analysis](#resnet-8-compiler-fallback).
 
 | Model | Batch | Best CPU | Best Mali | Best / best | Both FP32 | Both mixed |
 |---|---:|---:|---:|---:|---:|---:|
@@ -41,11 +41,8 @@ The two throughput columns show each device's fastest eligible configuration in 
 | MobileNetV2-small | 2 | 79.11 (FP32) | 47.76 (FP32) | 0.604 | 0.604 | 0.552 |
 | MobileNetV2-small | 8 | 137.87 (FP32) | 136.66 (FP32) | 0.991 | 0.991 | 0.943 |
 | MobileNetV2-small | 16 | 148.54 (mixed) | 120.18 (FP32) | 0.809 | 0.811 | 0.753 |
-| ResNet-8 | 2 | 86.53 (FP32) | 5.88 (FP32) | 0.068 | 0.068 | 0.0752 |
-| ResNet-8 | 8 | 163.38 (FP32) | 5.15 (FP32) | 0.0315 | 0.0315 | 0.0322 |
-| ResNet-8 | 16 | 193.86 (FP32) | 4.59 (FP32) | 0.0237 | 0.0237 | 0.0255 |
 
-Tiny ViT's fastest CPU configuration at batch 16 was mixed at 4.718 s compared with 5.239 s in FP32. The fastest Mali configuration was mixed at 1.446 s. The best-to-best ratio was 3.26. The timings for the two CNNs include the Mali split-convolution path.
+Tiny ViT's fastest CPU configuration at batch 16 was mixed at 4.718 s compared with 5.239 s in FP32. The fastest Mali configuration was mixed at 1.446 s. The best-to-best ratio was 3.26.
 
 Across the measured shapes, on-device training compile and load ranged from 0.93 to 3.58 s on CPU and 14.02 to 31.55 s on Mali. The Mali IREE device allocation high-water mark ranged from 97.9 to 647.8 MiB. At training end the Mali worker's process RSS high-water mark ranged from 56.7 to 88.0 MiB. The CPU Python process's corresponding range was 200.2 to 272.3 MiB. Compile, evaluation and raw memory values for each run are in the [trial records](data/vision-y36m/sweep-results.json).
 
@@ -64,6 +61,28 @@ All loss and parameter checks passed. The largest per-update loss error against 
 | ResNet-8 | 16 | 19/128 | 19/128 | 2.2889 | 2.2889 |
 
 ![CIFAR-10 cross-entropy at every timed update for all four configurations](figures/vision-loss.png)
+
+## ResNet-8 compiler fallback
+
+The original sweep ran ResNet-8 on Mali with the split-convolution workaround at every 3×3 layer. Its throughput fell from 5.88 to 4.59 images/s as batch grew from 2 to 16. These timings characterize that implementation. Ordinary ungrouped ResNet-8 training on Mali still needs an end-to-end measurement with a repaired input conversion.
+
+| Batch | CPU native convolution, images/s | Mali split convolution, images/s |
+|---|---:|---:|
+| 2 | 86.53 | 5.88 |
+| 8 | 163.38 | 5.15 |
+| 16 | 193.86 | 4.59 |
+
+### Convolution path isolation
+
+On the same Y36m, the probe measures one FP32 ResNet-8 layer with NHWC input `batch × 32 × 32 × 16` and a `3 × 3 × 16 × 16` filter, stride 1 and SAME padding. The split case uses the benchmark's JAX rewrite. The ungrouped case enters at `linalg.conv_2d_nhwc_hwcf` with explicit two-element attributes, bypassing the broken StableHLO conversion. Both use the pinned on-phone IREE compiler and its `mali-g57` Vulkan target. Each case uses the same weights and image values and agrees with the native CPU output within `2.39e-6` maximum absolute error. Each row reports wall time per call from two runs of 12 iterations in split, ungrouped, ungrouped, split order. [Probe source](conv_path_probe.py) · [Raw data and tool fingerprints](data/vision-y36m/resnet-conv-probe.json)
+
+| Batch | Split, ms | Ungrouped, ms | Split / ungrouped | Split / ungrouped with prepared inputs |
+|---|---:|---:|---:|---:|
+| 2 | 38.75 | 4.43 | 8.74× | 9.23× |
+| 8 | 131.90 | 11.21 | 11.77× | 10.66× |
+| 16 | 252.55 | 16.25 | 15.54× | 17.41× |
+
+At batch 16 the Flow IR shows two extra copy dispatches in the split graph to construct the duplicated input. The split contraction also has an explicit group iteration and loads a `16 × 34 × 34 × 2 × 16` activation tensor, with eight output channels per group. The ungrouped contraction reads a `16 × 34 × 34 × 16` activation tensor and produces all 16 output channels. With padding and duplication prepared outside the timed graph, both modules execute a single convolution dispatch. In that comparison the split path takes **252.33 ms** and the ungrouped path takes **14.50 ms** at batch 16. The persistent gap isolates the grouped contraction path and its input representation from the copy dispatches. The split forward probe processes more images per second at batch 16 than at batch 2. The decrease in whole-model training throughput calls for separate measurements of the backward and combined graphs.
 
 ## Reproduce on Android
 
@@ -85,3 +104,5 @@ The independent memory probe uses the same installed bundle.
 adb push benchmarks/vision_memory_probe.py "$trialDir/vision_memory_probe.py"
 adb shell -T "MALI_ALLOCATOR_STATS=1 sh '$env:JAX_MALI_PHONE_DIR/pjrt/run_on_phone.sh' --python '$trialDir/vision_memory_probe.py'"
 ```
+
+For the convolution probe, build `iree-run-module` and `iree-benchmark-module` from the pinned IREE Android build, stage them and `conv_path_probe.py`, and make the two binaries executable on the phone. Invoke the script with `run_on_phone.sh --script`. Pass `--runner`, `--benchmark` and `--output` with absolute device paths. Repeat with `--prepad` and a separate output directory for the single-dispatch comparison.
