@@ -156,7 +156,13 @@ The rebench builds a clean checkout, verifies the fresh package hashes on the ph
 
 The earlier rotated run used the archived binary, USB power, and an eight-second pause. Its results and the recovered missing-launcher failure are preserved with those conditions. [Archived rebench](data/valhall-y36m/rebench-legacy.json)
 
-The fresh-build run completed all nine trials with cooldowns from **30.2 to 160.3 s** and the display off. For 96 updates, the medians were **45.818 s** on FP32 CPU, **62.688 s** on mixed-precision CPU, and **38.261 s** on packed Mali. This gives **1.64×** the mixed-precision CPU throughput within the same campaign. The phone was on USB power, so this run records timing only. An independent build verified the same plugin, worker, and launcher hashes. [Fresh rebench and build fingerprints](data/valhall-y36m/rebench-results.json)
+**Best tested configuration on each device.** Over 96 updates the packed mixed-precision Mali path took a median of **38.261 s**. FP32, the fastest tested CPU configuration in the same campaign, took a median of **45.818 s**. Packed Mali delivered **1.20×** the throughput of that CPU baseline. Both configurations reached a held-out loss of **0.3545** and NDCG@5 of **0.9831** to the reported precision. [Fresh rebench and build fingerprints](data/valhall-y36m/rebench-results.json)
+
+**Mixed precision on both devices.** Mixed-precision CPU took **59.063–63.400 s** across three trials, with a median of **62.688 s**. The throughput ratio computed from the CPU and packed Mali median wall times was **1.64×**. The observed within-round ratios spanned **1.54×–1.66×**. [Per-round measurements](data/valhall-y36m/rebench-results.json)
+
+**FP32 on both devices.** In the separate full-suite run, the CPU took **45.197 s** and Mali took **105.895 s** for the FP32 control. [Full-suite precision controls](data/valhall-y36m/full-rerun-summary.json)
+
+The fresh-build rebench completed all nine trials with the display off and cooldowns of **30.2–160.3 s**. The phone was on USB power, so the run records timing only. An independent build verified the same plugin, worker, and launcher hashes. [Fresh rebench and build fingerprints](data/valhall-y36m/rebench-results.json)
 
 ### Host transfer probe
 

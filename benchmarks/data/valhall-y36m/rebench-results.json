@@ -492,5 +492,12 @@
     },
     "matches_phone_rebench_package": true
   },
-  "measurement_scope": "Training wall time on external USB power. No energy measurements."
+  "measurement_scope": "Training wall time on external USB power. No energy measurements.",
+  "best_cpu_case": "fp32-cpu",
+  "best_cpu_to_packed_mali_ratio": 1.197511826664227,
+  "mixed_cpu_to_packed_mali_paired_round_ratios": [
+    1.6239993782544495,
+    1.5439692581167983,
+    1.6570398055461173
+  ]
 }

@@ -130,6 +130,19 @@ def run_trial(output, remote, name, case, before, cooldown_s, args):
     return dict(trial=name, case=case, cooldown_s=cooldown_s, before=before, after=after, **report)
 
 
+def throughput_comparisons(summary):
+    cpu_case = min(("fp32-cpu", "mixed-cpu"), key=lambda case: summary[case]["median_s"])
+    mali = summary["packed-mali"]
+    mixed_cpu = summary["mixed-cpu"]
+    round_ratios = [cpu / gpu for cpu, gpu in zip(mixed_cpu["seconds"], mali["seconds"], strict=True)]
+    return {
+        "best_cpu_case": cpu_case,
+        "best_cpu_to_packed_mali_ratio": summary[cpu_case]["median_s"] / mali["median_s"],
+        "mixed_cpu_to_packed_mali_ratio": mixed_cpu["median_s"] / mali["median_s"],
+        "mixed_cpu_to_packed_mali_paired_round_ratios": round_ratios,
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
@@ -190,8 +203,7 @@ def main():
         for case in CASES:
             values = [trial["total_train_s"] for trial in data["trials"] if trial["case"] == case]
             data["summary"][case] = {"seconds": values, "median_s": statistics.median(values)}
-        data["mixed_cpu_to_packed_mali_ratio"] = (data["summary"]["mixed-cpu"]["median_s"] /
-                                                 data["summary"]["packed-mali"]["median_s"])
+        data.update(throughput_comparisons(data["summary"]))
         write_json(result, data)
 
 

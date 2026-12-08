@@ -60,6 +60,8 @@ The best short run went to the 96-update ABBA check. The original Mali trials we
 
 The full suite also measured **75.41 vs 58.82 GFLOP/s** for the standalone mixed-precision GEMM on Mali and CPU respectively. The FP32 training control favored CPU at **45.197 s vs 105.895 s**. Qwen's aligned 96-token decode still favored CPU at **54.75 vs 261.83 ms/token** p50. Each result measures its own workload. [Full rerun controls](data/valhall-y36m/full-rerun-summary.json)
 
+The subsequent nine-trial rebench compared the fastest tested configurations on each device using their median 96-update times. Packed mixed-precision Mali took **38.261 s** and FP32 CPU took **45.818 s**, giving Mali **1.20×** the CPU throughput. With mixed precision on both devices, the median wall times gave a throughput ratio of **1.64×** and the three within-round ratios ranged from **1.54× to 1.66×**. [Fresh rebench](data/valhall-y36m/rebench-results.json)
+
 ## Reproduce the selected path
 
 Run the normal Valhall suite from the repository root. Its `reuse-gradients` and `reuse-gradients-packed` cases provide the end-to-end comparison and record compile time separately. [Runner](run_y36m.py#L170-L181) · [Android bundle command](README.md#reproduce-the-benchmarks)
