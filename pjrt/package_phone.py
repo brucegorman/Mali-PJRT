@@ -23,7 +23,7 @@ ASSETS = (
     "sympy-1.14.0-py3-none-any.whl",
 )
 PACKAGE_FILES = (
-    "mali_worker", "abi_smoke", "run_on_phone.sh", "phone_python.py", "smoke.py",
+    "mali_worker", "abi_smoke", "run_on_phone.sh", "iree-lld.sh", "phone_python.py", "smoke.py",
     "training_fixture.py", "jax_plugins/mali/__init__.py", "jax_plugins/mali/libpjrt_mali.so",
 )
 
