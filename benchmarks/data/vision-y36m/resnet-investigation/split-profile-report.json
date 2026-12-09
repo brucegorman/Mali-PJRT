@@ -1,0 +1,3500 @@
+{
+  "2": {
+    "median": {
+      "wall_ns": 361189231,
+      "dispatches": 120,
+      "copies": 0,
+      "copy_bytes": 0,
+      "compute_ns": 332848169,
+      "copy_ns": 0,
+      "wall_outside_intervals_ns": 28341062,
+      "groups": {
+        "other_kernels": 3383849,
+        "shader_memory_ops": 1503232,
+        "fwd_conv": 82919774,
+        "weight_grad_conv": 50325157,
+        "input_grad_conv": 194229086
+      }
+    },
+    "steps": [
+      {
+        "step": 1,
+        "kernels": {
+          "main_dispatch_0_elementwise_6144_i8xf32": [
+            9231
+          ],
+          "main_dispatch_1_slow_memcpy": [
+            50231
+          ],
+          "main_dispatch_2_slow_memcpy": [
+            50154
+          ],
+          "main_dispatch_3_slow_memcpy": [
+            28385
+          ],
+          "main_dispatch_4_conv_2x8x32x32x2x3x3x3_f32": [
+            1128308
+          ],
+          "main_dispatch_5_elementwise_32768_f32": [
+            17538,
+            17615
+          ],
+          "main_dispatch_6_slow_memcpy": [
+            45538,
+            43000,
+            67769
+          ],
+          "main_dispatch_7_slow_memcpy": [
+            37769,
+            43462,
+            35385
+          ],
+          "main_dispatch_8_slow_memcpy": [
+            86077,
+            74154
+          ],
+          "main_dispatch_9_conv_2x8x32x32x2x3x3x16_f32": [
+            30470463
+          ],
+          "main_dispatch_14_conv_2x8x32x32x2x3x3x16_f32": [
+            10934462
+          ],
+          "main_dispatch_15_slow_memcpy": [
+            23692
+          ],
+          "main_dispatch_16_matmul_512x32x16_f32": [
+            27077
+          ],
+          "main_dispatch_19_slow_memcpy": [
+            72615
+          ],
+          "main_dispatch_20_conv_2x16x16x16x2x3x3x16_f32": [
+            13467770
+          ],
+          "main_dispatch_21_elementwise_16384_f32": [
+            10692
+          ],
+          "main_dispatch_22_slow_memcpy": [
+            21846,
+            33846
+          ],
+          "main_dispatch_23_slow_memcpy": [
+            22077,
+            20846
+          ],
+          "main_dispatch_24_slow_memcpy": [
+            32615
+          ],
+          "main_dispatch_25_conv_2x16x16x16x2x3x3x32_f32": [
+            9023616
+          ],
+          "main_dispatch_26_slow_memcpy": [
+            14846
+          ],
+          "main_dispatch_27_matmul_128x64x32_f32": [
+            38077
+          ],
+          "main_dispatch_30_slow_memcpy": [
+            33538
+          ],
+          "main_dispatch_31_conv_2x32x8x8x2x3x3x32_f32": [
+            10463385
+          ],
+          "main_dispatch_32_elementwise_8192_f32": [
+            6846
+          ],
+          "main_dispatch_33_slow_memcpy": [
+            12000
+          ],
+          "main_dispatch_34_slow_memcpy": [
+            11769
+          ],
+          "main_dispatch_35_slow_memcpy": [
+            16846
+          ],
+          "main_dispatch_36_conv_2x32x8x8x2x3x3x64_f32": [
+            7431770
+          ],
+          "main_dispatch_37_reduction_2x64x64_f32": [
+            12846
+          ],
+          "main_dispatch_38_matmul_2x10x64_f32": [
+            8692
+          ],
+          "main_dispatch_39_reduction_2x10_f32": [
+            16538
+          ],
+          "main_dispatch_40_reduction_2x10_f32": [
+            5308
+          ],
+          "main_dispatch_41_elementwise_2x10_f32": [
+            6077
+          ],
+          "main_dispatch_42_elementwise_broadcast_2x10_i32xf32": [
+            4615
+          ],
+          "main_dispatch_43_matvec_like_2x10_f32": [
+            5154
+          ],
+          "main_dispatch_44_reduction_2_f32": [
+            5231
+          ],
+          "main_dispatch_45_elementwise": [
+            5231
+          ],
+          "main_dispatch_46_elementwise_20_f32": [
+            5308
+          ],
+          "main_dispatch_47_reduction_2x10_f32": [
+            6462
+          ],
+          "main_dispatch_48_matmul_10x64x2_f32": [
+            8000
+          ],
+          "main_dispatch_49_matmul_2x64x10_f32": [
+            8538
+          ],
+          "main_dispatch_50_elementwise_2x64x64_f32": [
+            7462
+          ],
+          "main_dispatch_51_transpose_2x8x8x128_f32": [
+            35692
+          ],
+          "main_dispatch_52_conv_2x32x3x3x64x2x8x8_f32": [
+            5604539
+          ],
+          "main_dispatch_53_transpose_9x64x2x32_f32": [
+            59462
+          ],
+          "main_dispatch_54_slow_memcpy": [
+            12923
+          ],
+          "main_dispatch_55_elementwise_broadcast_36864_f32": [
+            71077
+          ],
+          "main_dispatch_56_conv_2x64x8x8x2x3x3x32_f32": [
+            18972924
+          ],
+          "main_dispatch_57_slow_memcpy": [
+            15077
+          ],
+          "main_dispatch_58_slow_memcpy": [
+            12000
+          ],
+          "main_dispatch_59_elementwise_8192_f32": [
+            22462
+          ],
+          "main_dispatch_60_transpose_2x16x16x64_f32": [
+            96615
+          ],
+          "main_dispatch_61_transpose_2x64x64_f32": [
+            13231
+          ],
+          "main_dispatch_62_slow_memcpy": [
+            21000
+          ],
+          "main_dispatch_63_conv_2x32x3x3x32x15x15x2_f32": [
+            10046462
+          ],
+          "main_dispatch_64_transpose_9x32x2x32_f32": [
+            58538
+          ],
+          "main_dispatch_65_slow_memcpy": [
+            23308
+          ],
+          "main_dispatch_66_elementwise_broadcast_18432_f32": [
+            57538
+          ],
+          "main_dispatch_67_conv_2x32x16x16x2x3x3x32_f32": [
+            50510387
+          ],
+          "main_dispatch_68_slow_memcpy": [
+            35077,
+            19692
+          ],
+          "main_dispatch_69_slow_memcpy": [
+            23385,
+            19462
+          ],
+          "main_dispatch_70_transpose_128x64_f32": [
+            25000
+          ],
+          "main_dispatch_71_matmul_64x32x128_f32": [
+            53000
+          ],
+          "main_dispatch_72_matmul_128x32x64_f32": [
+            55308
+          ],
+          "main_dispatch_73_slow_memcpy": [
+            8538
+          ],
+          "main_dispatch_74_elementwise_16384_f32": [
+            122154
+          ],
+          "main_dispatch_75_transpose_2x16x16x64_f32": [
+            97615
+          ],
+          "main_dispatch_76_conv_2x16x3x3x32x2x16x16_f32": [
+            6535693
+          ],
+          "main_dispatch_77_transpose_9x32x2x16_f32": [
+            39615
+          ],
+          "main_dispatch_78_slow_memcpy": [
+            21231
+          ],
+          "main_dispatch_79_elementwise_broadcast_9216_f32": [
+            40538
+          ],
+          "main_dispatch_80_conv_2x32x16x16x2x3x3x16_f32": [
+            26874463
+          ],
+          "main_dispatch_83_elementwise_16384_f32": [
+            39769
+          ],
+          "main_dispatch_84_transpose_2x32x32x32_f32": [
+            216000
+          ],
+          "main_dispatch_85_transpose_2x256x32_f32": [
+            40000
+          ],
+          "main_dispatch_86_slow_memcpy": [
+            28923
+          ],
+          "main_dispatch_87_conv_2x16x3x3x16x31x31x2_f32": [
+            10680847
+          ],
+          "main_dispatch_88_transpose_9x16x2x16_f32": [
+            18462
+          ],
+          "main_dispatch_89_slow_memcpy": [
+            41538
+          ],
+          "main_dispatch_90_elementwise_broadcast_4608_f32": [
+            10462
+          ],
+          "main_dispatch_91_conv_2x16x32x32x2x3x3x16_f32": [
+            67818465
+          ],
+          "main_dispatch_92_slow_memcpy": [
+            43308,
+            45462,
+            39462
+          ],
+          "main_dispatch_93_slow_memcpy": [
+            52231,
+            47000,
+            45231
+          ],
+          "main_dispatch_94_transpose_512x32_f32": [
+            36923
+          ],
+          "main_dispatch_95_matmul_32x16x512_f32": [
+            226538
+          ],
+          "main_dispatch_96_matmul_512x16x32_f32": [
+            47462
+          ],
+          "main_dispatch_97_slow_memcpy": [
+            11462
+          ],
+          "main_dispatch_98_elementwise_32768_f32": [
+            153846
+          ],
+          "main_dispatch_99_transpose_2x32x32x32_f32": [
+            111077,
+            116077
+          ],
+          "main_dispatch_100_conv_2x8x3x3x16x2x32x32_f32": [
+            8335462,
+            8017539
+          ],
+          "main_dispatch_101_transpose_9x16x2x8_f32": [
+            9538,
+            9462
+          ],
+          "main_dispatch_102_slow_memcpy": [
+            30462,
+            28000
+          ],
+          "main_dispatch_103_elementwise_broadcast_2304_f32": [
+            7385,
+            7385
+          ],
+          "main_dispatch_104_conv_2x16x32x32x2x3x3x8_f32": [
+            12349616,
+            12046539
+          ],
+          "main_dispatch_107_elementwise_32768_f32": [
+            92923
+          ],
+          "main_dispatch_116_transpose_2x32x32x6_f32": [
+            32615
+          ],
+          "main_dispatch_117_elementwise_transpose_2x1024x16_f32": [
+            150154
+          ],
+          "main_dispatch_118_conv_2x8x3x3x3x32x32x2_f32": [
+            1104615
+          ],
+          "main_dispatch_119_elementwise_77360_f32": [
+            858462
+          ]
+        },
+        "samples": [
+          [
+            120,
+            0,
+            0,
+            326585476,
+            0
+          ]
+        ],
+        "wall_ns": 351099385,
+        "dispatches": 120,
+        "copies": 0,
+        "copy_bytes": 0,
+        "compute_ns": 326585476,
+        "copy_ns": 0,
+        "classified_gpu_ns": {
+          "other_kernels": 3264923,
+          "shader_memory_ops": 1503232,
+          "fwd_conv": 82919774,
+          "weight_grad_conv": 50325157,
+          "input_grad_conv": 188572394
+        },
+        "wall_outside_intervals_ns": 24513909
+      },
+      {
+        "step": 2,
+        "kernels": {
+          "main_dispatch_0_elementwise_6144_i8xf32": [
+            9308
+          ],
+          "main_dispatch_1_slow_memcpy": [
+            50538
+          ],
+          "main_dispatch_2_slow_memcpy": [
+            49923
+          ],
+          "main_dispatch_3_slow_memcpy": [
+            28231
+          ],
+          "main_dispatch_4_conv_2x8x32x32x2x3x3x3_f32": [
+            1123462
+          ],
+          "main_dispatch_5_elementwise_32768_f32": [
+            16615,
+            17231
+          ],
+          "main_dispatch_6_slow_memcpy": [
+            39692,
+            42462,
+            64308
+          ],
+          "main_dispatch_7_slow_memcpy": [
+            32692,
+            41846,
+            33462
+          ],
+          "main_dispatch_8_slow_memcpy": [
+            65769,
+            75308
+          ],
+          "main_dispatch_9_conv_2x8x32x32x2x3x3x16_f32": [
+            30468078
+          ],
+          "main_dispatch_14_conv_2x8x32x32x2x3x3x16_f32": [
+            10819154
+          ],
+          "main_dispatch_15_slow_memcpy": [
+            24231
+          ],
+          "main_dispatch_16_matmul_512x32x16_f32": [
+            26846
+          ],
+          "main_dispatch_19_slow_memcpy": [
+            73000
+          ],
+          "main_dispatch_20_conv_2x16x16x16x2x3x3x16_f32": [
+            13692308
+          ],
+          "main_dispatch_21_elementwise_16384_f32": [
+            10154
+          ],
+          "main_dispatch_22_slow_memcpy": [
+            22385,
+            29846
+          ],
+          "main_dispatch_23_slow_memcpy": [
+            22154,
+            21231
+          ],
+          "main_dispatch_24_slow_memcpy": [
+            31154
+          ],
+          "main_dispatch_25_conv_2x16x16x16x2x3x3x32_f32": [
+            9219385
+          ],
+          "main_dispatch_26_slow_memcpy": [
+            14231
+          ],
+          "main_dispatch_27_matmul_128x64x32_f32": [
+            37000
+          ],
+          "main_dispatch_30_slow_memcpy": [
+            33769
+          ],
+          "main_dispatch_31_conv_2x32x8x8x2x3x3x32_f32": [
+            10517231
+          ],
+          "main_dispatch_32_elementwise_8192_f32": [
+            6769
+          ],
+          "main_dispatch_33_slow_memcpy": [
+            12385
+          ],
+          "main_dispatch_34_slow_memcpy": [
+            12231
+          ],
+          "main_dispatch_35_slow_memcpy": [
+            16538
+          ],
+          "main_dispatch_36_conv_2x32x8x8x2x3x3x64_f32": [
+            7407077
+          ],
+          "main_dispatch_37_reduction_2x64x64_f32": [
+            14231
+          ],
+          "main_dispatch_38_matmul_2x10x64_f32": [
+            8000
+          ],
+          "main_dispatch_39_reduction_2x10_f32": [
+            16308
+          ],
+          "main_dispatch_40_reduction_2x10_f32": [
+            5462
+          ],
+          "main_dispatch_41_elementwise_2x10_f32": [
+            5538
+          ],
+          "main_dispatch_42_elementwise_broadcast_2x10_i32xf32": [
+            4615
+          ],
+          "main_dispatch_43_matvec_like_2x10_f32": [
+            5154
+          ],
+          "main_dispatch_44_reduction_2_f32": [
+            5231
+          ],
+          "main_dispatch_45_elementwise": [
+            5846
+          ],
+          "main_dispatch_46_elementwise_20_f32": [
+            5154
+          ],
+          "main_dispatch_47_reduction_2x10_f32": [
+            6462
+          ],
+          "main_dispatch_48_matmul_10x64x2_f32": [
+            7615
+          ],
+          "main_dispatch_49_matmul_2x64x10_f32": [
+            8538
+          ],
+          "main_dispatch_50_elementwise_2x64x64_f32": [
+            8077
+          ],
+          "main_dispatch_51_transpose_2x8x8x128_f32": [
+            33923
+          ],
+          "main_dispatch_52_conv_2x32x3x3x64x2x8x8_f32": [
+            5507308
+          ],
+          "main_dispatch_53_transpose_9x64x2x32_f32": [
+            77769
+          ],
+          "main_dispatch_54_slow_memcpy": [
+            13462
+          ],
+          "main_dispatch_55_elementwise_broadcast_36864_f32": [
+            84000
+          ],
+          "main_dispatch_56_conv_2x64x8x8x2x3x3x32_f32": [
+            18968616
+          ],
+          "main_dispatch_57_slow_memcpy": [
+            13538
+          ],
+          "main_dispatch_58_slow_memcpy": [
+            12077
+          ],
+          "main_dispatch_59_elementwise_8192_f32": [
+            16692
+          ],
+          "main_dispatch_60_transpose_2x16x16x64_f32": [
+            73923
+          ],
+          "main_dispatch_61_transpose_2x64x64_f32": [
+            13000
+          ],
+          "main_dispatch_62_slow_memcpy": [
+            16308
+          ],
+          "main_dispatch_63_conv_2x32x3x3x32x15x15x2_f32": [
+            10103077
+          ],
+          "main_dispatch_64_transpose_9x32x2x32_f32": [
+            66462
+          ],
+          "main_dispatch_65_slow_memcpy": [
+            23769
+          ],
+          "main_dispatch_66_elementwise_broadcast_18432_f32": [
+            62154
+          ],
+          "main_dispatch_67_conv_2x32x16x16x2x3x3x32_f32": [
+            53694695
+          ],
+          "main_dispatch_68_slow_memcpy": [
+            36308,
+            19692
+          ],
+          "main_dispatch_69_slow_memcpy": [
+            20923,
+            19385
+          ],
+          "main_dispatch_70_transpose_128x64_f32": [
+            24000
+          ],
+          "main_dispatch_71_matmul_64x32x128_f32": [
+            53846
+          ],
+          "main_dispatch_72_matmul_128x32x64_f32": [
+            53846
+          ],
+          "main_dispatch_73_slow_memcpy": [
+            8385
+          ],
+          "main_dispatch_74_elementwise_16384_f32": [
+            124308
+          ],
+          "main_dispatch_75_transpose_2x16x16x64_f32": [
+            99077
+          ],
+          "main_dispatch_76_conv_2x16x3x3x32x2x16x16_f32": [
+            6597231
+          ],
+          "main_dispatch_77_transpose_9x32x2x16_f32": [
+            26154
+          ],
+          "main_dispatch_78_slow_memcpy": [
+            18385
+          ],
+          "main_dispatch_79_elementwise_broadcast_9216_f32": [
+            27462
+          ],
+          "main_dispatch_80_conv_2x32x16x16x2x3x3x16_f32": [
+            25451001
+          ],
+          "main_dispatch_83_elementwise_16384_f32": [
+            23385
+          ],
+          "main_dispatch_84_transpose_2x32x32x32_f32": [
+            125308
+          ],
+          "main_dispatch_85_transpose_2x256x32_f32": [
+            24308
+          ],
+          "main_dispatch_86_slow_memcpy": [
+            20846
+          ],
+          "main_dispatch_87_conv_2x16x3x3x16x31x31x2_f32": [
+            10698847
+          ],
+          "main_dispatch_88_transpose_9x16x2x16_f32": [
+            16923
+          ],
+          "main_dispatch_89_slow_memcpy": [
+            41154
+          ],
+          "main_dispatch_90_elementwise_broadcast_4608_f32": [
+            10538
+          ],
+          "main_dispatch_91_conv_2x16x32x32x2x3x3x16_f32": [
+            71593542
+          ],
+          "main_dispatch_92_slow_memcpy": [
+            43385,
+            45231,
+            49000
+          ],
+          "main_dispatch_93_slow_memcpy": [
+            53000,
+            47154,
+            56308
+          ],
+          "main_dispatch_94_transpose_512x32_f32": [
+            36000
+          ],
+          "main_dispatch_95_matmul_32x16x512_f32": [
+            228000
+          ],
+          "main_dispatch_96_matmul_512x16x32_f32": [
+            47077
+          ],
+          "main_dispatch_97_slow_memcpy": [
+            11923
+          ],
+          "main_dispatch_98_elementwise_32768_f32": [
+            157000
+          ],
+          "main_dispatch_99_transpose_2x32x32x32_f32": [
+            107077,
+            114385
+          ],
+          "main_dispatch_100_conv_2x8x3x3x16x2x32x32_f32": [
+            8222847,
+            8289154
+          ],
+          "main_dispatch_101_transpose_9x16x2x8_f32": [
+            9846,
+            8308
+          ],
+          "main_dispatch_102_slow_memcpy": [
+            31077,
+            28231
+          ],
+          "main_dispatch_103_elementwise_broadcast_2304_f32": [
+            7692,
+            6846
+          ],
+          "main_dispatch_104_conv_2x16x32x32x2x3x3x8_f32": [
+            12380001,
+            12141231
+          ],
+          "main_dispatch_107_elementwise_32768_f32": [
+            91385
+          ],
+          "main_dispatch_116_transpose_2x32x32x6_f32": [
+            33462
+          ],
+          "main_dispatch_117_elementwise_transpose_2x1024x16_f32": [
+            198231
+          ],
+          "main_dispatch_118_conv_2x8x3x3x3x32x32x2_f32": [
+            1103154
+          ],
+          "main_dispatch_119_elementwise_77360_f32": [
+            1071308
+          ]
+        },
+        "samples": [
+          [
+            120,
+            0,
+            0,
+            332848169,
+            0
+          ]
+        ],
+        "wall_ns": 361189231,
+        "dispatches": 120,
+        "copies": 0,
+        "copy_bytes": 0,
+        "compute_ns": 332848169,
+        "copy_ns": 0,
+        "classified_gpu_ns": {
+          "other_kernels": 3383849,
+          "shader_memory_ops": 1466927,
+          "fwd_conv": 83246695,
+          "weight_grad_conv": 50521618,
+          "input_grad_conv": 194229086
+        },
+        "wall_outside_intervals_ns": 28341062
+      },
+      {
+        "step": 3,
+        "kernels": {
+          "main_dispatch_0_elementwise_6144_i8xf32": [
+            9231
+          ],
+          "main_dispatch_1_slow_memcpy": [
+            50538
+          ],
+          "main_dispatch_2_slow_memcpy": [
+            50692
+          ],
+          "main_dispatch_3_slow_memcpy": [
+            28385
+          ],
+          "main_dispatch_4_conv_2x8x32x32x2x3x3x3_f32": [
+            1104846
+          ],
+          "main_dispatch_5_elementwise_32768_f32": [
+            16000,
+            17000
+          ],
+          "main_dispatch_6_slow_memcpy": [
+            40000,
+            41769,
+            65846
+          ],
+          "main_dispatch_7_slow_memcpy": [
+            34231,
+            41000,
+            34769
+          ],
+          "main_dispatch_8_slow_memcpy": [
+            64846,
+            74154
+          ],
+          "main_dispatch_9_conv_2x8x32x32x2x3x3x16_f32": [
+            30399617
+          ],
+          "main_dispatch_14_conv_2x8x32x32x2x3x3x16_f32": [
+            10875077
+          ],
+          "main_dispatch_15_slow_memcpy": [
+            25000
+          ],
+          "main_dispatch_16_matmul_512x32x16_f32": [
+            27385
+          ],
+          "main_dispatch_19_slow_memcpy": [
+            75385
+          ],
+          "main_dispatch_20_conv_2x16x16x16x2x3x3x16_f32": [
+            13165539
+          ],
+          "main_dispatch_21_elementwise_16384_f32": [
+            10846
+          ],
+          "main_dispatch_22_slow_memcpy": [
+            21846,
+            29538
+          ],
+          "main_dispatch_23_slow_memcpy": [
+            21462,
+            21538
+          ],
+          "main_dispatch_24_slow_memcpy": [
+            32615
+          ],
+          "main_dispatch_25_conv_2x16x16x16x2x3x3x32_f32": [
+            9170770
+          ],
+          "main_dispatch_26_slow_memcpy": [
+            13462
+          ],
+          "main_dispatch_27_matmul_128x64x32_f32": [
+            37000
+          ],
+          "main_dispatch_30_slow_memcpy": [
+            33308
+          ],
+          "main_dispatch_31_conv_2x32x8x8x2x3x3x32_f32": [
+            10473154
+          ],
+          "main_dispatch_32_elementwise_8192_f32": [
+            6769
+          ],
+          "main_dispatch_33_slow_memcpy": [
+            12615
+          ],
+          "main_dispatch_34_slow_memcpy": [
+            12000
+          ],
+          "main_dispatch_35_slow_memcpy": [
+            16538
+          ],
+          "main_dispatch_36_conv_2x32x8x8x2x3x3x64_f32": [
+            7396616
+          ],
+          "main_dispatch_37_reduction_2x64x64_f32": [
+            14231
+          ],
+          "main_dispatch_38_matmul_2x10x64_f32": [
+            8692
+          ],
+          "main_dispatch_39_reduction_2x10_f32": [
+            16231
+          ],
+          "main_dispatch_40_reduction_2x10_f32": [
+            5308
+          ],
+          "main_dispatch_41_elementwise_2x10_f32": [
+            5538
+          ],
+          "main_dispatch_42_elementwise_broadcast_2x10_i32xf32": [
+            4615
+          ],
+          "main_dispatch_43_matvec_like_2x10_f32": [
+            4923
+          ],
+          "main_dispatch_44_reduction_2_f32": [
+            5000
+          ],
+          "main_dispatch_45_elementwise": [
+            5462
+          ],
+          "main_dispatch_46_elementwise_20_f32": [
+            5154
+          ],
+          "main_dispatch_47_reduction_2x10_f32": [
+            6462
+          ],
+          "main_dispatch_48_matmul_10x64x2_f32": [
+            8000
+          ],
+          "main_dispatch_49_matmul_2x64x10_f32": [
+            8538
+          ],
+          "main_dispatch_50_elementwise_2x64x64_f32": [
+            8000
+          ],
+          "main_dispatch_51_transpose_2x8x8x128_f32": [
+            33000
+          ],
+          "main_dispatch_52_conv_2x32x3x3x64x2x8x8_f32": [
+            5620539
+          ],
+          "main_dispatch_53_transpose_9x64x2x32_f32": [
+            80692
+          ],
+          "main_dispatch_54_slow_memcpy": [
+            12308
+          ],
+          "main_dispatch_55_elementwise_broadcast_36864_f32": [
+            86154
+          ],
+          "main_dispatch_56_conv_2x64x8x8x2x3x3x32_f32": [
+            19378847
+          ],
+          "main_dispatch_57_slow_memcpy": [
+            13308
+          ],
+          "main_dispatch_58_slow_memcpy": [
+            12077
+          ],
+          "main_dispatch_59_elementwise_8192_f32": [
+            18692
+          ],
+          "main_dispatch_60_transpose_2x16x16x64_f32": [
+            74462
+          ],
+          "main_dispatch_61_transpose_2x64x64_f32": [
+            13769
+          ],
+          "main_dispatch_62_slow_memcpy": [
+            16308
+          ],
+          "main_dispatch_63_conv_2x32x3x3x32x15x15x2_f32": [
+            10140924
+          ],
+          "main_dispatch_64_transpose_9x32x2x32_f32": [
+            44077
+          ],
+          "main_dispatch_65_slow_memcpy": [
+            20000
+          ],
+          "main_dispatch_66_elementwise_broadcast_18432_f32": [
+            44923
+          ],
+          "main_dispatch_67_conv_2x32x16x16x2x3x3x32_f32": [
+            54926156
+          ],
+          "main_dispatch_68_slow_memcpy": [
+            28000,
+            19077
+          ],
+          "main_dispatch_69_slow_memcpy": [
+            21615,
+            20846
+          ],
+          "main_dispatch_70_transpose_128x64_f32": [
+            20000
+          ],
+          "main_dispatch_71_matmul_64x32x128_f32": [
+            54538
+          ],
+          "main_dispatch_72_matmul_128x32x64_f32": [
+            55077
+          ],
+          "main_dispatch_73_slow_memcpy": [
+            8308
+          ],
+          "main_dispatch_74_elementwise_16384_f32": [
+            87385
+          ],
+          "main_dispatch_75_transpose_2x16x16x64_f32": [
+            74692
+          ],
+          "main_dispatch_76_conv_2x16x3x3x32x2x16x16_f32": [
+            6624000
+          ],
+          "main_dispatch_77_transpose_9x32x2x16_f32": [
+            30769
+          ],
+          "main_dispatch_78_slow_memcpy": [
+            21154
+          ],
+          "main_dispatch_79_elementwise_broadcast_9216_f32": [
+            30385
+          ],
+          "main_dispatch_80_conv_2x32x16x16x2x3x3x16_f32": [
+            23368616
+          ],
+          "main_dispatch_83_elementwise_16384_f32": [
+            40385
+          ],
+          "main_dispatch_84_transpose_2x32x32x32_f32": [
+            218462
+          ],
+          "main_dispatch_85_transpose_2x256x32_f32": [
+            39000
+          ],
+          "main_dispatch_86_slow_memcpy": [
+            28615
+          ],
+          "main_dispatch_87_conv_2x16x3x3x16x31x31x2_f32": [
+            10730154
+          ],
+          "main_dispatch_88_transpose_9x16x2x16_f32": [
+            13615
+          ],
+          "main_dispatch_89_slow_memcpy": [
+            42769
+          ],
+          "main_dispatch_90_elementwise_broadcast_4608_f32": [
+            11077
+          ],
+          "main_dispatch_91_conv_2x16x32x32x2x3x3x16_f32": [
+            72639080
+          ],
+          "main_dispatch_92_slow_memcpy": [
+            52538,
+            71385,
+            49000
+          ],
+          "main_dispatch_93_slow_memcpy": [
+            67462,
+            61538,
+            54846
+          ],
+          "main_dispatch_94_transpose_512x32_f32": [
+            46154
+          ],
+          "main_dispatch_95_matmul_32x16x512_f32": [
+            248923
+          ],
+          "main_dispatch_96_matmul_512x16x32_f32": [
+            50385
+          ],
+          "main_dispatch_97_slow_memcpy": [
+            11692
+          ],
+          "main_dispatch_98_elementwise_32768_f32": [
+            157462
+          ],
+          "main_dispatch_99_transpose_2x32x32x32_f32": [
+            108308,
+            142231
+          ],
+          "main_dispatch_100_conv_2x8x3x3x16x2x32x32_f32": [
+            7865231,
+            7984616
+          ],
+          "main_dispatch_101_transpose_9x16x2x8_f32": [
+            10538,
+            12385
+          ],
+          "main_dispatch_102_slow_memcpy": [
+            34462,
+            36923
+          ],
+          "main_dispatch_103_elementwise_broadcast_2304_f32": [
+            8538,
+            7769
+          ],
+          "main_dispatch_104_conv_2x16x32x32x2x3x3x8_f32": [
+            12614154,
+            12258154
+          ],
+          "main_dispatch_107_elementwise_32768_f32": [
+            123077
+          ],
+          "main_dispatch_116_transpose_2x32x32x6_f32": [
+            34385
+          ],
+          "main_dispatch_117_elementwise_transpose_2x1024x16_f32": [
+            197538
+          ],
+          "main_dispatch_118_conv_2x8x3x3x3x32x32x2_f32": [
+            1104308
+          ],
+          "main_dispatch_119_elementwise_77360_f32": [
+            1128308
+          ]
+        },
+        "samples": [
+          [
+            120,
+            0,
+            0,
+            332963708,
+            0
+          ]
+        ],
+        "wall_ns": 362548692,
+        "dispatches": 120,
+        "copies": 0,
+        "copy_bytes": 0,
+        "compute_ns": 332963708,
+        "copy_ns": 0,
+        "classified_gpu_ns": {
+          "other_kernels": 3577540,
+          "shader_memory_ops": 1545768,
+          "fwd_conv": 82585619,
+          "weight_grad_conv": 50069772,
+          "input_grad_conv": 195185007
+        },
+        "wall_outside_intervals_ns": 29584984
+      }
+    ],
+    "median_kernel_ns": {
+      "main_dispatch_0_elementwise_6144_i8xf32": 9231,
+      "main_dispatch_1_slow_memcpy": 50538,
+      "main_dispatch_2_slow_memcpy": 50154,
+      "main_dispatch_3_slow_memcpy": 28385,
+      "main_dispatch_4_conv_2x8x32x32x2x3x3x3_f32": 1123462,
+      "main_dispatch_5_elementwise_32768_f32": 33846,
+      "main_dispatch_6_slow_memcpy": 147615,
+      "main_dispatch_7_slow_memcpy": 110000,
+      "main_dispatch_8_slow_memcpy": 141077,
+      "main_dispatch_9_conv_2x8x32x32x2x3x3x16_f32": 30468078,
+      "main_dispatch_14_conv_2x8x32x32x2x3x3x16_f32": 10875077,
+      "main_dispatch_15_slow_memcpy": 24231,
+      "main_dispatch_16_matmul_512x32x16_f32": 27077,
+      "main_dispatch_19_slow_memcpy": 73000,
+      "main_dispatch_20_conv_2x16x16x16x2x3x3x16_f32": 13467770,
+      "main_dispatch_21_elementwise_16384_f32": 10692,
+      "main_dispatch_22_slow_memcpy": 52231,
+      "main_dispatch_23_slow_memcpy": 43000,
+      "main_dispatch_24_slow_memcpy": 32615,
+      "main_dispatch_25_conv_2x16x16x16x2x3x3x32_f32": 9170770,
+      "main_dispatch_26_slow_memcpy": 14231,
+      "main_dispatch_27_matmul_128x64x32_f32": 37000,
+      "main_dispatch_30_slow_memcpy": 33538,
+      "main_dispatch_31_conv_2x32x8x8x2x3x3x32_f32": 10473154,
+      "main_dispatch_32_elementwise_8192_f32": 6769,
+      "main_dispatch_33_slow_memcpy": 12385,
+      "main_dispatch_34_slow_memcpy": 12000,
+      "main_dispatch_35_slow_memcpy": 16538,
+      "main_dispatch_36_conv_2x32x8x8x2x3x3x64_f32": 7407077,
+      "main_dispatch_37_reduction_2x64x64_f32": 14231,
+      "main_dispatch_38_matmul_2x10x64_f32": 8692,
+      "main_dispatch_39_reduction_2x10_f32": 16308,
+      "main_dispatch_40_reduction_2x10_f32": 5308,
+      "main_dispatch_41_elementwise_2x10_f32": 5538,
+      "main_dispatch_42_elementwise_broadcast_2x10_i32xf32": 4615,
+      "main_dispatch_43_matvec_like_2x10_f32": 5154,
+      "main_dispatch_44_reduction_2_f32": 5231,
+      "main_dispatch_45_elementwise": 5462,
+      "main_dispatch_46_elementwise_20_f32": 5154,
+      "main_dispatch_47_reduction_2x10_f32": 6462,
+      "main_dispatch_48_matmul_10x64x2_f32": 8000,
+      "main_dispatch_49_matmul_2x64x10_f32": 8538,
+      "main_dispatch_50_elementwise_2x64x64_f32": 8000,
+      "main_dispatch_51_transpose_2x8x8x128_f32": 33923,
+      "main_dispatch_52_conv_2x32x3x3x64x2x8x8_f32": 5604539,
+      "main_dispatch_53_transpose_9x64x2x32_f32": 77769,
+      "main_dispatch_54_slow_memcpy": 12923,
+      "main_dispatch_55_elementwise_broadcast_36864_f32": 84000,
+      "main_dispatch_56_conv_2x64x8x8x2x3x3x32_f32": 18972924,
+      "main_dispatch_57_slow_memcpy": 13538,
+      "main_dispatch_58_slow_memcpy": 12077,
+      "main_dispatch_59_elementwise_8192_f32": 18692,
+      "main_dispatch_60_transpose_2x16x16x64_f32": 74462,
+      "main_dispatch_61_transpose_2x64x64_f32": 13231,
+      "main_dispatch_62_slow_memcpy": 16308,
+      "main_dispatch_63_conv_2x32x3x3x32x15x15x2_f32": 10103077,
+      "main_dispatch_64_transpose_9x32x2x32_f32": 58538,
+      "main_dispatch_65_slow_memcpy": 23308,
+      "main_dispatch_66_elementwise_broadcast_18432_f32": 57538,
+      "main_dispatch_67_conv_2x32x16x16x2x3x3x32_f32": 53694695,
+      "main_dispatch_68_slow_memcpy": 54769,
+      "main_dispatch_69_slow_memcpy": 42461,
+      "main_dispatch_70_transpose_128x64_f32": 24000,
+      "main_dispatch_71_matmul_64x32x128_f32": 53846,
+      "main_dispatch_72_matmul_128x32x64_f32": 55077,
+      "main_dispatch_73_slow_memcpy": 8385,
+      "main_dispatch_74_elementwise_16384_f32": 122154,
+      "main_dispatch_75_transpose_2x16x16x64_f32": 97615,
+      "main_dispatch_76_conv_2x16x3x3x32x2x16x16_f32": 6597231,
+      "main_dispatch_77_transpose_9x32x2x16_f32": 30769,
+      "main_dispatch_78_slow_memcpy": 21154,
+      "main_dispatch_79_elementwise_broadcast_9216_f32": 30385,
+      "main_dispatch_80_conv_2x32x16x16x2x3x3x16_f32": 25451001,
+      "main_dispatch_83_elementwise_16384_f32": 39769,
+      "main_dispatch_84_transpose_2x32x32x32_f32": 216000,
+      "main_dispatch_85_transpose_2x256x32_f32": 39000,
+      "main_dispatch_86_slow_memcpy": 28615,
+      "main_dispatch_87_conv_2x16x3x3x16x31x31x2_f32": 10698847,
+      "main_dispatch_88_transpose_9x16x2x16_f32": 16923,
+      "main_dispatch_89_slow_memcpy": 41538,
+      "main_dispatch_90_elementwise_broadcast_4608_f32": 10538,
+      "main_dispatch_91_conv_2x16x32x32x2x3x3x16_f32": 71593542,
+      "main_dispatch_92_slow_memcpy": 137616,
+      "main_dispatch_93_slow_memcpy": 156462,
+      "main_dispatch_94_transpose_512x32_f32": 36923,
+      "main_dispatch_95_matmul_32x16x512_f32": 228000,
+      "main_dispatch_96_matmul_512x16x32_f32": 47462,
+      "main_dispatch_97_slow_memcpy": 11692,
+      "main_dispatch_98_elementwise_32768_f32": 157000,
+      "main_dispatch_99_transpose_2x32x32x32_f32": 227154,
+      "main_dispatch_100_conv_2x8x3x3x16x2x32x32_f32": 16353001,
+      "main_dispatch_101_transpose_9x16x2x8_f32": 19000,
+      "main_dispatch_102_slow_memcpy": 59308,
+      "main_dispatch_103_elementwise_broadcast_2304_f32": 14770,
+      "main_dispatch_104_conv_2x16x32x32x2x3x3x8_f32": 24521232,
+      "main_dispatch_107_elementwise_32768_f32": 92923,
+      "main_dispatch_116_transpose_2x32x32x6_f32": 33462,
+      "main_dispatch_117_elementwise_transpose_2x1024x16_f32": 197538,
+      "main_dispatch_118_conv_2x8x3x3x3x32x32x2_f32": 1104308,
+      "main_dispatch_119_elementwise_77360_f32": 1071308
+    }
+  },
+  "8": {
+    "median": {
+      "wall_ns": 1581386538,
+      "dispatches": 120,
+      "copies": 0,
+      "copy_bytes": 0,
+      "compute_ns": 1558417841,
+      "copy_ns": 0,
+      "wall_outside_intervals_ns": 22968697,
+      "groups": {
+        "other_kernels": 17185075,
+        "shader_memory_ops": 8719458,
+        "fwd_conv": 386262863,
+        "weight_grad_conv": 299600322,
+        "input_grad_conv": 845383345
+      }
+    },
+    "steps": [
+      {
+        "step": 1,
+        "kernels": {
+          "main_dispatch_0_elementwise_24576_i8xf32": [
+            12385
+          ],
+          "main_dispatch_1_slow_memcpy": [
+            179923
+          ],
+          "main_dispatch_2_slow_memcpy": [
+            183308
+          ],
+          "main_dispatch_3_slow_memcpy": [
+            98077
+          ],
+          "main_dispatch_4_conv_2x8x32x32x8x3x3x3_f32": [
+            7459308
+          ],
+          "main_dispatch_5_elementwise_131072_f32": [
+            246154,
+            286846
+          ],
+          "main_dispatch_6_slow_memcpy": [
+            254231,
+            257000,
+            286462
+          ],
+          "main_dispatch_7_slow_memcpy": [
+            251000,
+            258154,
+            255769
+          ],
+          "main_dispatch_8_slow_memcpy": [
+            333231,
+            339077
+          ],
+          "main_dispatch_9_conv_2x8x32x32x8x3x3x16_f32": [
+            124349544
+          ],
+          "main_dispatch_14_conv_2x8x32x32x8x3x3x16_f32": [
+            41106463
+          ],
+          "main_dispatch_15_slow_memcpy": [
+            67769
+          ],
+          "main_dispatch_16_matmul_2048x32x16_f32": [
+            64308
+          ],
+          "main_dispatch_19_slow_memcpy": [
+            376615
+          ],
+          "main_dispatch_20_conv_2x16x16x16x8x3x3x16_f32": [
+            72687003
+          ],
+          "main_dispatch_21_elementwise_65536_f32": [
+            37154
+          ],
+          "main_dispatch_22_slow_memcpy": [
+            68308,
+            123462
+          ],
+          "main_dispatch_23_slow_memcpy": [
+            65923,
+            108308
+          ],
+          "main_dispatch_24_slow_memcpy": [
+            194769
+          ],
+          "main_dispatch_25_conv_2x16x16x16x8x3x3x32_f32": [
+            42899694
+          ],
+          "main_dispatch_26_slow_memcpy": [
+            35000
+          ],
+          "main_dispatch_27_matmul_512x64x32_f32": [
+            64846
+          ],
+          "main_dispatch_30_slow_memcpy": [
+            190692
+          ],
+          "main_dispatch_31_conv_2x32x8x8x8x3x3x32_f32": [
+            56478772
+          ],
+          "main_dispatch_32_elementwise_32768_f32": [
+            39692
+          ],
+          "main_dispatch_33_slow_memcpy": [
+            40538
+          ],
+          "main_dispatch_34_slow_memcpy": [
+            52538
+          ],
+          "main_dispatch_35_slow_memcpy": [
+            102462
+          ],
+          "main_dispatch_36_conv_2x32x8x8x8x3x3x64_f32": [
+            41282079
+          ],
+          "main_dispatch_37_reduction_8x64x64_f32": [
+            89308
+          ],
+          "main_dispatch_38_matmul_8x10x64_f32": [
+            9846
+          ],
+          "main_dispatch_39_reduction_8x10_f32": [
+            15692
+          ],
+          "main_dispatch_40_reduction_8x10_f32": [
+            4923
+          ],
+          "main_dispatch_41_elementwise_8x10_f32": [
+            5538
+          ],
+          "main_dispatch_42_elementwise_broadcast_8x10_i32xf32": [
+            4846
+          ],
+          "main_dispatch_43_matvec_like_8x10_f32": [
+            5000
+          ],
+          "main_dispatch_44_reduction_8_f32": [
+            5615
+          ],
+          "main_dispatch_45_elementwise": [
+            5231
+          ],
+          "main_dispatch_46_elementwise_80_f32": [
+            5308
+          ],
+          "main_dispatch_47_reduction_8x10_f32": [
+            6385
+          ],
+          "main_dispatch_48_matmul_10x64x8_f32": [
+            24000
+          ],
+          "main_dispatch_49_matmul_8x64x10_f32": [
+            13231
+          ],
+          "main_dispatch_50_elementwise_8x64x64_f32": [
+            27385
+          ],
+          "main_dispatch_51_transpose_8x8x8x128_f32": [
+            289923
+          ],
+          "main_dispatch_52_conv_2x32x3x3x64x8x8x8_f32": [
+            34075386
+          ],
+          "main_dispatch_53_transpose_9x64x2x32_f32": [
+            85769
+          ],
+          "main_dispatch_54_slow_memcpy": [
+            77462
+          ],
+          "main_dispatch_55_elementwise_broadcast_36864_f32": [
+            105615
+          ],
+          "main_dispatch_56_conv_2x64x8x8x8x3x3x32_f32": [
+            110544005
+          ],
+          "main_dispatch_57_slow_memcpy": [
+            61846
+          ],
+          "main_dispatch_58_slow_memcpy": [
+            60000
+          ],
+          "main_dispatch_59_elementwise_32768_f32": [
+            125538
+          ],
+          "main_dispatch_60_transpose_8x16x16x64_f32": [
+            1177769
+          ],
+          "main_dispatch_61_transpose_8x64x64_f32": [
+            98462
+          ],
+          "main_dispatch_62_slow_memcpy": [
+            74692
+          ],
+          "main_dispatch_63_conv_2x32x3x3x32x15x15x8_f32": [
+            61170772
+          ],
+          "main_dispatch_64_transpose_9x32x2x32_f32": [
+            39077
+          ],
+          "main_dispatch_65_slow_memcpy": [
+            111769
+          ],
+          "main_dispatch_66_elementwise_broadcast_18432_f32": [
+            70846
+          ],
+          "main_dispatch_67_conv_2x32x16x16x8x3x3x32_f32": [
+            257539089
+          ],
+          "main_dispatch_68_slow_memcpy": [
+            161615,
+            192615
+          ],
+          "main_dispatch_69_slow_memcpy": [
+            184615,
+            186462
+          ],
+          "main_dispatch_70_transpose_512x64_f32": [
+            104692
+          ],
+          "main_dispatch_71_matmul_64x32x512_f32": [
+            253231
+          ],
+          "main_dispatch_72_matmul_512x32x64_f32": [
+            110077
+          ],
+          "main_dispatch_73_slow_memcpy": [
+            21923
+          ],
+          "main_dispatch_74_elementwise_65536_f32": [
+            524538
+          ],
+          "main_dispatch_75_transpose_8x16x16x64_f32": [
+            1036692
+          ],
+          "main_dispatch_76_conv_2x16x3x3x32x8x16x16_f32": [
+            37956925
+          ],
+          "main_dispatch_77_transpose_9x32x2x16_f32": [
+            21846
+          ],
+          "main_dispatch_78_slow_memcpy": [
+            126154
+          ],
+          "main_dispatch_79_elementwise_broadcast_9216_f32": [
+            28231
+          ],
+          "main_dispatch_80_conv_2x32x16x16x8x3x3x16_f32": [
+            122608313
+          ],
+          "main_dispatch_83_elementwise_65536_f32": [
+            377923
+          ],
+          "main_dispatch_84_transpose_8x32x32x32_f32": [
+            2274462
+          ],
+          "main_dispatch_85_transpose_8x256x32_f32": [
+            158769
+          ],
+          "main_dispatch_86_slow_memcpy": [
+            130538
+          ],
+          "main_dispatch_87_conv_2x16x3x3x16x31x31x8_f32": [
+            62413772
+          ],
+          "main_dispatch_88_transpose_9x16x2x16_f32": [
+            11077
+          ],
+          "main_dispatch_89_slow_memcpy": [
+            185615
+          ],
+          "main_dispatch_90_elementwise_broadcast_4608_f32": [
+            18231
+          ],
+          "main_dispatch_91_conv_2x16x32x32x8x3x3x16_f32": [
+            247100088
+          ],
+          "main_dispatch_92_slow_memcpy": [
+            371692,
+            376538,
+            385538
+          ],
+          "main_dispatch_93_slow_memcpy": [
+            377538,
+            379615,
+            314846
+          ],
+          "main_dispatch_94_transpose_2048x32_f32": [
+            164923
+          ],
+          "main_dispatch_95_matmul_32x16x2048_f32": [
+            1035154
+          ],
+          "main_dispatch_96_matmul_2048x16x32_f32": [
+            176692
+          ],
+          "main_dispatch_97_slow_memcpy": [
+            95385
+          ],
+          "main_dispatch_98_elementwise_131072_f32": [
+            851769
+          ],
+          "main_dispatch_99_transpose_8x32x32x32_f32": [
+            2195077,
+            2397154
+          ],
+          "main_dispatch_100_conv_2x8x3x3x16x8x32x32_f32": [
+            48396925,
+            49778772
+          ],
+          "main_dispatch_101_transpose_9x16x2x8_f32": [
+            9538,
+            8923
+          ],
+          "main_dispatch_102_slow_memcpy": [
+            421846,
+            298538
+          ],
+          "main_dispatch_103_elementwise_broadcast_2304_f32": [
+            12615,
+            11385
+          ],
+          "main_dispatch_104_conv_2x16x32x32x8x3x3x8_f32": [
+            57554464,
+            52652618
+          ],
+          "main_dispatch_107_elementwise_131072_f32": [
+            616692
+          ],
+          "main_dispatch_116_transpose_8x32x32x6_f32": [
+            122462
+          ],
+          "main_dispatch_117_elementwise_transpose_8x1024x16_f32": [
+            669538
+          ],
+          "main_dispatch_118_conv_2x8x3x3x3x32x32x8_f32": [
+            4459308
+          ],
+          "main_dispatch_119_elementwise_77360_f32": [
+            1026692
+          ]
+        },
+        "samples": [
+          [
+            120,
+            0,
+            0,
+            1558417841,
+            0
+          ]
+        ],
+        "wall_ns": 1581386538,
+        "dispatches": 120,
+        "copies": 0,
+        "copy_bytes": 0,
+        "compute_ns": 1558417841,
+        "copy_ns": 0,
+        "classified_gpu_ns": {
+          "other_kernels": 17185075,
+          "shader_memory_ops": 8719458,
+          "fwd_conv": 386262863,
+          "weight_grad_conv": 298251860,
+          "input_grad_conv": 847998577
+        },
+        "wall_outside_intervals_ns": 22968697
+      },
+      {
+        "step": 2,
+        "kernels": {
+          "main_dispatch_0_elementwise_24576_i8xf32": [
+            17462
+          ],
+          "main_dispatch_1_slow_memcpy": [
+            185846
+          ],
+          "main_dispatch_2_slow_memcpy": [
+            182462
+          ],
+          "main_dispatch_3_slow_memcpy": [
+            102385
+          ],
+          "main_dispatch_4_conv_2x8x32x32x8x3x3x3_f32": [
+            8242693
+          ],
+          "main_dispatch_5_elementwise_131072_f32": [
+            251154,
+            178462
+          ],
+          "main_dispatch_6_slow_memcpy": [
+            259615,
+            197154,
+            288231
+          ],
+          "main_dispatch_7_slow_memcpy": [
+            247615,
+            195000,
+            255923
+          ],
+          "main_dispatch_8_slow_memcpy": [
+            332615,
+            386154
+          ],
+          "main_dispatch_9_conv_2x8x32x32x8x3x3x16_f32": [
+            121889313
+          ],
+          "main_dispatch_14_conv_2x8x32x32x8x3x3x16_f32": [
+            40043463
+          ],
+          "main_dispatch_15_slow_memcpy": [
+            69231
+          ],
+          "main_dispatch_16_matmul_2048x32x16_f32": [
+            63692
+          ],
+          "main_dispatch_19_slow_memcpy": [
+            379615
+          ],
+          "main_dispatch_20_conv_2x16x16x16x8x3x3x16_f32": [
+            71060926
+          ],
+          "main_dispatch_21_elementwise_65536_f32": [
+            38385
+          ],
+          "main_dispatch_22_slow_memcpy": [
+            69231,
+            177769
+          ],
+          "main_dispatch_23_slow_memcpy": [
+            92000,
+            149462
+          ],
+          "main_dispatch_24_slow_memcpy": [
+            206769
+          ],
+          "main_dispatch_25_conv_2x16x16x16x8x3x3x32_f32": [
+            42535771
+          ],
+          "main_dispatch_26_slow_memcpy": [
+            48308
+          ],
+          "main_dispatch_27_matmul_512x64x32_f32": [
+            65462
+          ],
+          "main_dispatch_30_slow_memcpy": [
+            292308
+          ],
+          "main_dispatch_31_conv_2x32x8x8x8x3x3x32_f32": [
+            50268541
+          ],
+          "main_dispatch_32_elementwise_32768_f32": [
+            28077
+          ],
+          "main_dispatch_33_slow_memcpy": [
+            38077
+          ],
+          "main_dispatch_34_slow_memcpy": [
+            43462
+          ],
+          "main_dispatch_35_slow_memcpy": [
+            75154
+          ],
+          "main_dispatch_36_conv_2x32x8x8x8x3x3x64_f32": [
+            41169233
+          ],
+          "main_dispatch_37_reduction_8x64x64_f32": [
+            57769
+          ],
+          "main_dispatch_38_matmul_8x10x64_f32": [
+            11385
+          ],
+          "main_dispatch_39_reduction_8x10_f32": [
+            16308
+          ],
+          "main_dispatch_40_reduction_8x10_f32": [
+            5462
+          ],
+          "main_dispatch_41_elementwise_8x10_f32": [
+            5923
+          ],
+          "main_dispatch_42_elementwise_broadcast_8x10_i32xf32": [
+            5154
+          ],
+          "main_dispatch_43_matvec_like_8x10_f32": [
+            5231
+          ],
+          "main_dispatch_44_reduction_8_f32": [
+            5846
+          ],
+          "main_dispatch_45_elementwise": [
+            6462
+          ],
+          "main_dispatch_46_elementwise_80_f32": [
+            5846
+          ],
+          "main_dispatch_47_reduction_8x10_f32": [
+            7077
+          ],
+          "main_dispatch_48_matmul_10x64x8_f32": [
+            24308
+          ],
+          "main_dispatch_49_matmul_8x64x10_f32": [
+            13846
+          ],
+          "main_dispatch_50_elementwise_8x64x64_f32": [
+            28692
+          ],
+          "main_dispatch_51_transpose_8x8x8x128_f32": [
+            309231
+          ],
+          "main_dispatch_52_conv_2x32x3x3x64x8x8x8_f32": [
+            34049232
+          ],
+          "main_dispatch_53_transpose_9x64x2x32_f32": [
+            89154
+          ],
+          "main_dispatch_54_slow_memcpy": [
+            76308
+          ],
+          "main_dispatch_55_elementwise_broadcast_36864_f32": [
+            111000
+          ],
+          "main_dispatch_56_conv_2x64x8x8x8x3x3x32_f32": [
+            111529851
+          ],
+          "main_dispatch_57_slow_memcpy": [
+            76615
+          ],
+          "main_dispatch_58_slow_memcpy": [
+            60615
+          ],
+          "main_dispatch_59_elementwise_32768_f32": [
+            124077
+          ],
+          "main_dispatch_60_transpose_8x16x16x64_f32": [
+            1123923
+          ],
+          "main_dispatch_61_transpose_8x64x64_f32": [
+            101846
+          ],
+          "main_dispatch_62_slow_memcpy": [
+            75615
+          ],
+          "main_dispatch_63_conv_2x32x3x3x32x15x15x8_f32": [
+            61420311
+          ],
+          "main_dispatch_64_transpose_9x32x2x32_f32": [
+            32615
+          ],
+          "main_dispatch_65_slow_memcpy": [
+            77231
+          ],
+          "main_dispatch_66_elementwise_broadcast_18432_f32": [
+            51615
+          ],
+          "main_dispatch_67_conv_2x32x16x16x8x3x3x32_f32": [
+            256289550
+          ],
+          "main_dispatch_68_slow_memcpy": [
+            163385,
+            177923
+          ],
+          "main_dispatch_69_slow_memcpy": [
+            183692,
+            183385
+          ],
+          "main_dispatch_70_transpose_512x64_f32": [
+            106154
+          ],
+          "main_dispatch_71_matmul_64x32x512_f32": [
+            234154
+          ],
+          "main_dispatch_72_matmul_512x32x64_f32": [
+            103462
+          ],
+          "main_dispatch_73_slow_memcpy": [
+            20846
+          ],
+          "main_dispatch_74_elementwise_65536_f32": [
+            369231
+          ],
+          "main_dispatch_75_transpose_8x16x16x64_f32": [
+            912077
+          ],
+          "main_dispatch_76_conv_2x16x3x3x32x8x16x16_f32": [
+            37599386
+          ],
+          "main_dispatch_77_transpose_9x32x2x16_f32": [
+            19385
+          ],
+          "main_dispatch_78_slow_memcpy": [
+            104846
+          ],
+          "main_dispatch_79_elementwise_broadcast_9216_f32": [
+            29231
+          ],
+          "main_dispatch_80_conv_2x32x16x16x8x3x3x16_f32": [
+            122677236
+          ],
+          "main_dispatch_83_elementwise_65536_f32": [
+            404231
+          ],
+          "main_dispatch_84_transpose_8x32x32x32_f32": [
+            2803154
+          ],
+          "main_dispatch_85_transpose_8x256x32_f32": [
+            200615
+          ],
+          "main_dispatch_86_slow_memcpy": [
+            172308
+          ],
+          "main_dispatch_87_conv_2x16x3x3x16x31x31x8_f32": [
+            63673157
+          ],
+          "main_dispatch_88_transpose_9x16x2x16_f32": [
+            11308
+          ],
+          "main_dispatch_89_slow_memcpy": [
+            269846
+          ],
+          "main_dispatch_90_elementwise_broadcast_4608_f32": [
+            22538
+          ],
+          "main_dispatch_91_conv_2x16x32x32x8x3x3x16_f32": [
+            244945165
+          ],
+          "main_dispatch_92_slow_memcpy": [
+            370462,
+            260385,
+            254077
+          ],
+          "main_dispatch_93_slow_memcpy": [
+            315923,
+            260308,
+            254462
+          ],
+          "main_dispatch_94_transpose_2048x32_f32": [
+            130538
+          ],
+          "main_dispatch_95_matmul_32x16x2048_f32": [
+            1038462
+          ],
+          "main_dispatch_96_matmul_2048x16x32_f32": [
+            184692
+          ],
+          "main_dispatch_97_slow_memcpy": [
+            94077
+          ],
+          "main_dispatch_98_elementwise_131072_f32": [
+            787769
+          ],
+          "main_dispatch_99_transpose_8x32x32x32_f32": [
+            2217000,
+            2410846
+          ],
+          "main_dispatch_100_conv_2x8x3x3x16x8x32x32_f32": [
+            49129310,
+            49365541
+          ],
+          "main_dispatch_101_transpose_9x16x2x8_f32": [
+            8923,
+            9231
+          ],
+          "main_dispatch_102_slow_memcpy": [
+            292077,
+            430846
+          ],
+          "main_dispatch_103_elementwise_broadcast_2304_f32": [
+            10692,
+            11923
+          ],
+          "main_dispatch_104_conv_2x16x32x32x8x3x3x8_f32": [
+            55495387,
+            54446156
+          ],
+          "main_dispatch_107_elementwise_131072_f32": [
+            542462
+          ],
+          "main_dispatch_116_transpose_8x32x32x6_f32": [
+            123077
+          ],
+          "main_dispatch_117_elementwise_transpose_8x1024x16_f32": [
+            557846
+          ],
+          "main_dispatch_118_conv_2x8x3x3x3x32x32x8_f32": [
+            4363385
+          ],
+          "main_dispatch_119_elementwise_77360_f32": [
+            1300000
+          ]
+        },
+        "samples": [
+          [
+            120,
+            0,
+            0,
+            1545977686,
+            0
+          ]
+        ],
+        "wall_ns": 1577985231,
+        "dispatches": 120,
+        "copies": 0,
+        "copy_bytes": 0,
+        "compute_ns": 1545977686,
+        "copy_ns": 0,
+        "classified_gpu_ns": {
+          "other_kernels": 17334465,
+          "shader_memory_ops": 8449618,
+          "fwd_conv": 375209940,
+          "weight_grad_conv": 299600322,
+          "input_grad_conv": 845383345
+        },
+        "wall_outside_intervals_ns": 32007545
+      },
+      {
+        "step": 3,
+        "kernels": {
+          "main_dispatch_0_elementwise_24576_i8xf32": [
+            16385
+          ],
+          "main_dispatch_1_slow_memcpy": [
+            182462
+          ],
+          "main_dispatch_2_slow_memcpy": [
+            180231
+          ],
+          "main_dispatch_3_slow_memcpy": [
+            104846
+          ],
+          "main_dispatch_4_conv_2x8x32x32x8x3x3x3_f32": [
+            8658077
+          ],
+          "main_dispatch_5_elementwise_131072_f32": [
+            251077,
+            338846
+          ],
+          "main_dispatch_6_slow_memcpy": [
+            259385,
+            372846,
+            287385
+          ],
+          "main_dispatch_7_slow_memcpy": [
+            247923,
+            299308,
+            256615
+          ],
+          "main_dispatch_8_slow_memcpy": [
+            670846,
+            642154
+          ],
+          "main_dispatch_9_conv_2x8x32x32x8x3x3x16_f32": [
+            124497160
+          ],
+          "main_dispatch_14_conv_2x8x32x32x8x3x3x16_f32": [
+            40493002
+          ],
+          "main_dispatch_15_slow_memcpy": [
+            67692
+          ],
+          "main_dispatch_16_matmul_2048x32x16_f32": [
+            60923
+          ],
+          "main_dispatch_19_slow_memcpy": [
+            462154
+          ],
+          "main_dispatch_20_conv_2x16x16x16x8x3x3x16_f32": [
+            81450465
+          ],
+          "main_dispatch_21_elementwise_65536_f32": [
+            59769
+          ],
+          "main_dispatch_22_slow_memcpy": [
+            71385,
+            183385
+          ],
+          "main_dispatch_23_slow_memcpy": [
+            81846,
+            156308
+          ],
+          "main_dispatch_24_slow_memcpy": [
+            156308
+          ],
+          "main_dispatch_25_conv_2x16x16x16x8x3x3x32_f32": [
+            42572540
+          ],
+          "main_dispatch_26_slow_memcpy": [
+            48231
+          ],
+          "main_dispatch_27_matmul_512x64x32_f32": [
+            64923
+          ],
+          "main_dispatch_30_slow_memcpy": [
+            201923
+          ],
+          "main_dispatch_31_conv_2x32x8x8x8x3x3x32_f32": [
+            56395003
+          ],
+          "main_dispatch_32_elementwise_32768_f32": [
+            23308
+          ],
+          "main_dispatch_33_slow_memcpy": [
+            37154
+          ],
+          "main_dispatch_34_slow_memcpy": [
+            39692
+          ],
+          "main_dispatch_35_slow_memcpy": [
+            53846
+          ],
+          "main_dispatch_36_conv_2x32x8x8x8x3x3x64_f32": [
+            40969310
+          ],
+          "main_dispatch_37_reduction_8x64x64_f32": [
+            64538
+          ],
+          "main_dispatch_38_matmul_8x10x64_f32": [
+            10231
+          ],
+          "main_dispatch_39_reduction_8x10_f32": [
+            16231
+          ],
+          "main_dispatch_40_reduction_8x10_f32": [
+            5231
+          ],
+          "main_dispatch_41_elementwise_8x10_f32": [
+            5846
+          ],
+          "main_dispatch_42_elementwise_broadcast_8x10_i32xf32": [
+            5154
+          ],
+          "main_dispatch_43_matvec_like_8x10_f32": [
+            5000
+          ],
+          "main_dispatch_44_reduction_8_f32": [
+            6077
+          ],
+          "main_dispatch_45_elementwise": [
+            5231
+          ],
+          "main_dispatch_46_elementwise_80_f32": [
+            5846
+          ],
+          "main_dispatch_47_reduction_8x10_f32": [
+            7077
+          ],
+          "main_dispatch_48_matmul_10x64x8_f32": [
+            24077
+          ],
+          "main_dispatch_49_matmul_8x64x10_f32": [
+            13846
+          ],
+          "main_dispatch_50_elementwise_8x64x64_f32": [
+            30462
+          ],
+          "main_dispatch_51_transpose_8x8x8x128_f32": [
+            327154
+          ],
+          "main_dispatch_52_conv_2x32x3x3x64x8x8x8_f32": [
+            34021002
+          ],
+          "main_dispatch_53_transpose_9x64x2x32_f32": [
+            64308
+          ],
+          "main_dispatch_54_slow_memcpy": [
+            60308
+          ],
+          "main_dispatch_55_elementwise_broadcast_36864_f32": [
+            92846
+          ],
+          "main_dispatch_56_conv_2x64x8x8x8x3x3x32_f32": [
+            109256620
+          ],
+          "main_dispatch_57_slow_memcpy": [
+            82154
+          ],
+          "main_dispatch_58_slow_memcpy": [
+            63692
+          ],
+          "main_dispatch_59_elementwise_32768_f32": [
+            138846
+          ],
+          "main_dispatch_60_transpose_8x16x16x64_f32": [
+            1226692
+          ],
+          "main_dispatch_61_transpose_8x64x64_f32": [
+            109538
+          ],
+          "main_dispatch_62_slow_memcpy": [
+            88846
+          ],
+          "main_dispatch_63_conv_2x32x3x3x32x15x15x8_f32": [
+            61919387
+          ],
+          "main_dispatch_64_transpose_9x32x2x32_f32": [
+            36000
+          ],
+          "main_dispatch_65_slow_memcpy": [
+            112231
+          ],
+          "main_dispatch_66_elementwise_broadcast_18432_f32": [
+            74077
+          ],
+          "main_dispatch_67_conv_2x32x16x16x8x3x3x32_f32": [
+            259562550
+          ],
+          "main_dispatch_68_slow_memcpy": [
+            109846,
+            116308
+          ],
+          "main_dispatch_69_slow_memcpy": [
+            127769,
+            125231
+          ],
+          "main_dispatch_70_transpose_512x64_f32": [
+            72231
+          ],
+          "main_dispatch_71_matmul_64x32x512_f32": [
+            230462
+          ],
+          "main_dispatch_72_matmul_512x32x64_f32": [
+            101462
+          ],
+          "main_dispatch_73_slow_memcpy": [
+            21154
+          ],
+          "main_dispatch_74_elementwise_65536_f32": [
+            369231
+          ],
+          "main_dispatch_75_transpose_8x16x16x64_f32": [
+            927923
+          ],
+          "main_dispatch_76_conv_2x16x3x3x32x8x16x16_f32": [
+            37769848
+          ],
+          "main_dispatch_77_transpose_9x32x2x16_f32": [
+            20000
+          ],
+          "main_dispatch_78_slow_memcpy": [
+            104615
+          ],
+          "main_dispatch_79_elementwise_broadcast_9216_f32": [
+            27385
+          ],
+          "main_dispatch_80_conv_2x32x16x16x8x3x3x16_f32": [
+            122824621
+          ],
+          "main_dispatch_83_elementwise_65536_f32": [
+            282462
+          ],
+          "main_dispatch_84_transpose_8x32x32x32_f32": [
+            2197154
+          ],
+          "main_dispatch_85_transpose_8x256x32_f32": [
+            159615
+          ],
+          "main_dispatch_86_slow_memcpy": [
+            132308
+          ],
+          "main_dispatch_87_conv_2x16x3x3x16x31x31x8_f32": [
+            63648695
+          ],
+          "main_dispatch_88_transpose_9x16x2x16_f32": [
+            9538
+          ],
+          "main_dispatch_89_slow_memcpy": [
+            141769
+          ],
+          "main_dispatch_90_elementwise_broadcast_4608_f32": [
+            14538
+          ],
+          "main_dispatch_91_conv_2x16x32x32x8x3x3x16_f32": [
+            244237011
+          ],
+          "main_dispatch_92_slow_memcpy": [
+            371769,
+            376231,
+            368692
+          ],
+          "main_dispatch_93_slow_memcpy": [
+            380615,
+            369846,
+            293846
+          ],
+          "main_dispatch_94_transpose_2048x32_f32": [
+            187077
+          ],
+          "main_dispatch_95_matmul_32x16x2048_f32": [
+            1044308
+          ],
+          "main_dispatch_96_matmul_2048x16x32_f32": [
+            176923
+          ],
+          "main_dispatch_97_slow_memcpy": [
+            92923
+          ],
+          "main_dispatch_98_elementwise_131072_f32": [
+            883154
+          ],
+          "main_dispatch_99_transpose_8x32x32x32_f32": [
+            2209539,
+            2473615
+          ],
+          "main_dispatch_100_conv_2x8x3x3x16x8x32x32_f32": [
+            49338387,
+            49427310
+          ],
+          "main_dispatch_101_transpose_9x16x2x8_f32": [
+            8923,
+            9000
+          ],
+          "main_dispatch_102_slow_memcpy": [
+            296615,
+            430231
+          ],
+          "main_dispatch_103_elementwise_broadcast_2304_f32": [
+            12000,
+            11923
+          ],
+          "main_dispatch_104_conv_2x16x32x32x8x3x3x8_f32": [
+            55084310,
+            53360849
+          ],
+          "main_dispatch_107_elementwise_131072_f32": [
+            576923
+          ],
+          "main_dispatch_116_transpose_8x32x32x6_f32": [
+            120000
+          ],
+          "main_dispatch_117_elementwise_transpose_8x1024x16_f32": [
+            633923
+          ],
+          "main_dispatch_118_conv_2x8x3x3x3x32x32x8_f32": [
+            4479308
+          ],
+          "main_dispatch_119_elementwise_77360_f32": [
+            1019385
+          ]
+        },
+        "samples": [
+          [
+            120,
+            0,
+            0,
+            1566164610,
+            0
+          ]
+        ],
+        "wall_ns": 1586521308,
+        "dispatches": 120,
+        "copies": 0,
+        "copy_bytes": 0,
+        "compute_ns": 1566164610,
+        "copy_ns": 0,
+        "classified_gpu_ns": {
+          "other_kernels": 16868233,
+          "shader_memory_ops": 9330924,
+          "fwd_conv": 395035557,
+          "weight_grad_conv": 300603937,
+          "input_grad_conv": 844325961
+        },
+        "wall_outside_intervals_ns": 20356698
+      }
+    ],
+    "median_kernel_ns": {
+      "main_dispatch_0_elementwise_24576_i8xf32": 16385,
+      "main_dispatch_1_slow_memcpy": 182462,
+      "main_dispatch_2_slow_memcpy": 182462,
+      "main_dispatch_3_slow_memcpy": 102385,
+      "main_dispatch_4_conv_2x8x32x32x8x3x3x3_f32": 8242693,
+      "main_dispatch_5_elementwise_131072_f32": 533000,
+      "main_dispatch_6_slow_memcpy": 797693,
+      "main_dispatch_7_slow_memcpy": 764923,
+      "main_dispatch_8_slow_memcpy": 718769,
+      "main_dispatch_9_conv_2x8x32x32x8x3x3x16_f32": 124349544,
+      "main_dispatch_14_conv_2x8x32x32x8x3x3x16_f32": 40493002,
+      "main_dispatch_15_slow_memcpy": 67769,
+      "main_dispatch_16_matmul_2048x32x16_f32": 63692,
+      "main_dispatch_19_slow_memcpy": 379615,
+      "main_dispatch_20_conv_2x16x16x16x8x3x3x16_f32": 72687003,
+      "main_dispatch_21_elementwise_65536_f32": 38385,
+      "main_dispatch_22_slow_memcpy": 247000,
+      "main_dispatch_23_slow_memcpy": 238154,
+      "main_dispatch_24_slow_memcpy": 194769,
+      "main_dispatch_25_conv_2x16x16x16x8x3x3x32_f32": 42572540,
+      "main_dispatch_26_slow_memcpy": 48231,
+      "main_dispatch_27_matmul_512x64x32_f32": 64923,
+      "main_dispatch_30_slow_memcpy": 201923,
+      "main_dispatch_31_conv_2x32x8x8x8x3x3x32_f32": 56395003,
+      "main_dispatch_32_elementwise_32768_f32": 28077,
+      "main_dispatch_33_slow_memcpy": 38077,
+      "main_dispatch_34_slow_memcpy": 43462,
+      "main_dispatch_35_slow_memcpy": 75154,
+      "main_dispatch_36_conv_2x32x8x8x8x3x3x64_f32": 41169233,
+      "main_dispatch_37_reduction_8x64x64_f32": 64538,
+      "main_dispatch_38_matmul_8x10x64_f32": 10231,
+      "main_dispatch_39_reduction_8x10_f32": 16231,
+      "main_dispatch_40_reduction_8x10_f32": 5231,
+      "main_dispatch_41_elementwise_8x10_f32": 5846,
+      "main_dispatch_42_elementwise_broadcast_8x10_i32xf32": 5154,
+      "main_dispatch_43_matvec_like_8x10_f32": 5000,
+      "main_dispatch_44_reduction_8_f32": 5846,
+      "main_dispatch_45_elementwise": 5231,
+      "main_dispatch_46_elementwise_80_f32": 5846,
+      "main_dispatch_47_reduction_8x10_f32": 7077,
+      "main_dispatch_48_matmul_10x64x8_f32": 24077,
+      "main_dispatch_49_matmul_8x64x10_f32": 13846,
+      "main_dispatch_50_elementwise_8x64x64_f32": 28692,
+      "main_dispatch_51_transpose_8x8x8x128_f32": 309231,
+      "main_dispatch_52_conv_2x32x3x3x64x8x8x8_f32": 34049232,
+      "main_dispatch_53_transpose_9x64x2x32_f32": 85769,
+      "main_dispatch_54_slow_memcpy": 76308,
+      "main_dispatch_55_elementwise_broadcast_36864_f32": 105615,
+      "main_dispatch_56_conv_2x64x8x8x8x3x3x32_f32": 110544005,
+      "main_dispatch_57_slow_memcpy": 76615,
+      "main_dispatch_58_slow_memcpy": 60615,
+      "main_dispatch_59_elementwise_32768_f32": 125538,
+      "main_dispatch_60_transpose_8x16x16x64_f32": 1177769,
+      "main_dispatch_61_transpose_8x64x64_f32": 101846,
+      "main_dispatch_62_slow_memcpy": 75615,
+      "main_dispatch_63_conv_2x32x3x3x32x15x15x8_f32": 61420311,
+      "main_dispatch_64_transpose_9x32x2x32_f32": 36000,
+      "main_dispatch_65_slow_memcpy": 111769,
+      "main_dispatch_66_elementwise_broadcast_18432_f32": 70846,
+      "main_dispatch_67_conv_2x32x16x16x8x3x3x32_f32": 257539089,
+      "main_dispatch_68_slow_memcpy": 341308,
+      "main_dispatch_69_slow_memcpy": 367077,
+      "main_dispatch_70_transpose_512x64_f32": 104692,
+      "main_dispatch_71_matmul_64x32x512_f32": 234154,
+      "main_dispatch_72_matmul_512x32x64_f32": 103462,
+      "main_dispatch_73_slow_memcpy": 21154,
+      "main_dispatch_74_elementwise_65536_f32": 369231,
+      "main_dispatch_75_transpose_8x16x16x64_f32": 927923,
+      "main_dispatch_76_conv_2x16x3x3x32x8x16x16_f32": 37769848,
+      "main_dispatch_77_transpose_9x32x2x16_f32": 20000,
+      "main_dispatch_78_slow_memcpy": 104846,
+      "main_dispatch_79_elementwise_broadcast_9216_f32": 28231,
+      "main_dispatch_80_conv_2x32x16x16x8x3x3x16_f32": 122677236,
+      "main_dispatch_83_elementwise_65536_f32": 377923,
+      "main_dispatch_84_transpose_8x32x32x32_f32": 2274462,
+      "main_dispatch_85_transpose_8x256x32_f32": 159615,
+      "main_dispatch_86_slow_memcpy": 132308,
+      "main_dispatch_87_conv_2x16x3x3x16x31x31x8_f32": 63648695,
+      "main_dispatch_88_transpose_9x16x2x16_f32": 11077,
+      "main_dispatch_89_slow_memcpy": 185615,
+      "main_dispatch_90_elementwise_broadcast_4608_f32": 18231,
+      "main_dispatch_91_conv_2x16x32x32x8x3x3x16_f32": 244945165,
+      "main_dispatch_92_slow_memcpy": 1116692,
+      "main_dispatch_93_slow_memcpy": 1044307,
+      "main_dispatch_94_transpose_2048x32_f32": 164923,
+      "main_dispatch_95_matmul_32x16x2048_f32": 1038462,
+      "main_dispatch_96_matmul_2048x16x32_f32": 176923,
+      "main_dispatch_97_slow_memcpy": 94077,
+      "main_dispatch_98_elementwise_131072_f32": 851769,
+      "main_dispatch_99_transpose_8x32x32x32_f32": 4627846,
+      "main_dispatch_100_conv_2x8x3x3x16x8x32x32_f32": 98494851,
+      "main_dispatch_101_transpose_9x16x2x8_f32": 18154,
+      "main_dispatch_102_slow_memcpy": 722923,
+      "main_dispatch_103_elementwise_broadcast_2304_f32": 23923,
+      "main_dispatch_104_conv_2x16x32x32x8x3x3x8_f32": 109941543,
+      "main_dispatch_107_elementwise_131072_f32": 576923,
+      "main_dispatch_116_transpose_8x32x32x6_f32": 122462,
+      "main_dispatch_117_elementwise_transpose_8x1024x16_f32": 633923,
+      "main_dispatch_118_conv_2x8x3x3x3x32x32x8_f32": 4459308,
+      "main_dispatch_119_elementwise_77360_f32": 1026692
+    }
+  },
+  "16": {
+    "median": {
+      "wall_ns": 3306969231,
+      "dispatches": 120,
+      "copies": 0,
+      "copy_bytes": 0,
+      "compute_ns": 3287899304,
+      "copy_ns": 0,
+      "wall_outside_intervals_ns": 18064388,
+      "groups": {
+        "other_kernels": 27145770,
+        "shader_memory_ops": 15572231,
+        "fwd_conv": 806398807,
+        "weight_grad_conv": 764964113,
+        "input_grad_conv": 1671460690
+      }
+    },
+    "steps": [
+      {
+        "step": 1,
+        "kernels": {
+          "main_dispatch_0_elementwise_49152_i8xf32": [
+            30462
+          ],
+          "main_dispatch_1_slow_memcpy": [
+            366154
+          ],
+          "main_dispatch_2_slow_memcpy": [
+            397615
+          ],
+          "main_dispatch_3_slow_memcpy": [
+            227769
+          ],
+          "main_dispatch_4_conv_2x8x32x32x16x3x3x3_f32": [
+            19949462
+          ],
+          "main_dispatch_5_elementwise_262144_f32": [
+            529538,
+            477231
+          ],
+          "main_dispatch_6_slow_memcpy": [
+            411154,
+            519692,
+            608308
+          ],
+          "main_dispatch_7_slow_memcpy": [
+            374846,
+            387077,
+            447692
+          ],
+          "main_dispatch_8_slow_memcpy": [
+            1156615,
+            551385
+          ],
+          "main_dispatch_9_conv_2x8x32x32x16x3x3x16_f32": [
+            249938704
+          ],
+          "main_dispatch_14_conv_2x8x32x32x16x3x3x16_f32": [
+            89964312
+          ],
+          "main_dispatch_15_slow_memcpy": [
+            163462
+          ],
+          "main_dispatch_16_matmul_4096x32x16_f32": [
+            218769
+          ],
+          "main_dispatch_19_slow_memcpy": [
+            604923
+          ],
+          "main_dispatch_20_conv_2x16x16x16x16x3x3x16_f32": [
+            127698775
+          ],
+          "main_dispatch_21_elementwise_131072_f32": [
+            212000
+          ],
+          "main_dispatch_22_slow_memcpy": [
+            248615,
+            400692
+          ],
+          "main_dispatch_23_slow_memcpy": [
+            249000,
+            357846
+          ],
+          "main_dispatch_24_slow_memcpy": [
+            342538
+          ],
+          "main_dispatch_25_conv_2x16x16x16x16x3x3x32_f32": [
+            97928081
+          ],
+          "main_dispatch_26_slow_memcpy": [
+            77231
+          ],
+          "main_dispatch_27_matmul_1024x64x32_f32": [
+            107000
+          ],
+          "main_dispatch_30_slow_memcpy": [
+            413308
+          ],
+          "main_dispatch_31_conv_2x32x8x8x16x3x3x32_f32": [
+            120788006
+          ],
+          "main_dispatch_32_elementwise_65536_f32": [
+            96846
+          ],
+          "main_dispatch_33_slow_memcpy": [
+            109846
+          ],
+          "main_dispatch_34_slow_memcpy": [
+            139385
+          ],
+          "main_dispatch_35_slow_memcpy": [
+            192846
+          ],
+          "main_dispatch_36_conv_2x32x8x8x16x3x3x64_f32": [
+            102304620
+          ],
+          "main_dispatch_37_reduction_16x64x64_f32": [
+            131615
+          ],
+          "main_dispatch_38_matmul_16x10x64_f32": [
+            13000
+          ],
+          "main_dispatch_39_reduction_16x10_f32": [
+            15385
+          ],
+          "main_dispatch_40_reduction_16x10_f32": [
+            5000
+          ],
+          "main_dispatch_41_elementwise_16x10_f32": [
+            6077
+          ],
+          "main_dispatch_42_elementwise_broadcast_16x10_i32xf32": [
+            4538
+          ],
+          "main_dispatch_43_matvec_like_16x10_f32": [
+            4923
+          ],
+          "main_dispatch_44_reduction_16_f32": [
+            5000
+          ],
+          "main_dispatch_45_elementwise": [
+            4846
+          ],
+          "main_dispatch_46_elementwise_160_f32": [
+            5308
+          ],
+          "main_dispatch_47_reduction_16x10_f32": [
+            6154
+          ],
+          "main_dispatch_48_matmul_10x64x16_f32": [
+            16615
+          ],
+          "main_dispatch_49_matmul_16x64x10_f32": [
+            14385
+          ],
+          "main_dispatch_50_elementwise_16x64x64_f32": [
+            95154
+          ],
+          "main_dispatch_51_transpose_16x8x8x128_f32": [
+            830231
+          ],
+          "main_dispatch_52_conv_2x32x3x3x64x16x8x8_f32": [
+            81624081
+          ],
+          "main_dispatch_53_transpose_9x64x2x32_f32": [
+            69308
+          ],
+          "main_dispatch_54_slow_memcpy": [
+            199385
+          ],
+          "main_dispatch_55_elementwise_broadcast_36864_f32": [
+            129846
+          ],
+          "main_dispatch_56_conv_2x64x8x8x16x3x3x32_f32": [
+            240682088
+          ],
+          "main_dispatch_57_slow_memcpy": [
+            168923
+          ],
+          "main_dispatch_58_slow_memcpy": [
+            174462
+          ],
+          "main_dispatch_59_elementwise_65536_f32": [
+            401615
+          ],
+          "main_dispatch_60_transpose_16x16x16x64_f32": [
+            2575308
+          ],
+          "main_dispatch_61_transpose_16x64x64_f32": [
+            100538
+          ],
+          "main_dispatch_62_slow_memcpy": [
+            84923
+          ],
+          "main_dispatch_63_conv_2x32x3x3x32x15x15x16_f32": [
+            180211470
+          ],
+          "main_dispatch_64_transpose_9x32x2x32_f32": [
+            37154
+          ],
+          "main_dispatch_65_slow_memcpy": [
+            255385
+          ],
+          "main_dispatch_66_elementwise_broadcast_18432_f32": [
+            69846
+          ],
+          "main_dispatch_67_conv_2x32x16x16x16x3x3x32_f32": [
+            498970869
+          ],
+          "main_dispatch_68_slow_memcpy": [
+            223308,
+            188923
+          ],
+          "main_dispatch_69_slow_memcpy": [
+            246385,
+            194538
+          ],
+          "main_dispatch_70_transpose_1024x64_f32": [
+            136923
+          ],
+          "main_dispatch_71_matmul_64x32x1024_f32": [
+            438846
+          ],
+          "main_dispatch_72_matmul_1024x32x64_f32": [
+            186077
+          ],
+          "main_dispatch_73_slow_memcpy": [
+            46154
+          ],
+          "main_dispatch_74_elementwise_131072_f32": [
+            702769
+          ],
+          "main_dispatch_75_transpose_16x16x16x64_f32": [
+            2189154
+          ],
+          "main_dispatch_76_conv_2x16x3x3x32x16x16x16_f32": [
+            94498235
+          ],
+          "main_dispatch_77_transpose_9x32x2x16_f32": [
+            21000
+          ],
+          "main_dispatch_78_slow_memcpy": [
+            414769
+          ],
+          "main_dispatch_79_elementwise_broadcast_9216_f32": [
+            33538
+          ],
+          "main_dispatch_80_conv_2x32x16x16x16x3x3x16_f32": [
+            245593242
+          ],
+          "main_dispatch_83_elementwise_131072_f32": [
+            424385
+          ],
+          "main_dispatch_84_transpose_16x32x32x32_f32": [
+            3371308
+          ],
+          "main_dispatch_85_transpose_16x256x32_f32": [
+            119308
+          ],
+          "main_dispatch_86_slow_memcpy": [
+            115692
+          ],
+          "main_dispatch_87_conv_2x16x3x3x16x31x31x16_f32": [
+            178437624
+          ],
+          "main_dispatch_88_transpose_9x16x2x16_f32": [
+            14077
+          ],
+          "main_dispatch_89_slow_memcpy": [
+            434154
+          ],
+          "main_dispatch_90_elementwise_broadcast_4608_f32": [
+            17462
+          ],
+          "main_dispatch_91_conv_2x16x32x32x16x3x3x16_f32": [
+            485034791
+          ],
+          "main_dispatch_92_slow_memcpy": [
+            501000,
+            722462,
+            725231
+          ],
+          "main_dispatch_93_slow_memcpy": [
+            439692,
+            603154,
+            603077
+          ],
+          "main_dispatch_94_transpose_4096x32_f32": [
+            208615
+          ],
+          "main_dispatch_95_matmul_32x16x4096_f32": [
+            1979154
+          ],
+          "main_dispatch_96_matmul_4096x16x32_f32": [
+            229538
+          ],
+          "main_dispatch_97_slow_memcpy": [
+            175000
+          ],
+          "main_dispatch_98_elementwise_262144_f32": [
+            991077
+          ],
+          "main_dispatch_99_transpose_16x32x32x32_f32": [
+            3101000,
+            3307462
+          ],
+          "main_dispatch_100_conv_2x8x3x3x16x16x32x32_f32": [
+            111879313,
+            106613928
+          ],
+          "main_dispatch_101_transpose_9x16x2x8_f32": [
+            10154,
+            5154
+          ],
+          "main_dispatch_102_slow_memcpy": [
+            808846,
+            185769
+          ],
+          "main_dispatch_103_elementwise_broadcast_2304_f32": [
+            12923,
+            6692
+          ],
+          "main_dispatch_104_conv_2x16x32x32x16x3x3x8_f32": [
+            100989543,
+            98934158
+          ],
+          "main_dispatch_107_elementwise_262144_f32": [
+            888385
+          ],
+          "main_dispatch_116_transpose_16x32x32x6_f32": [
+            493538
+          ],
+          "main_dispatch_117_elementwise_transpose_16x1024x16_f32": [
+            888308
+          ],
+          "main_dispatch_118_conv_2x8x3x3x3x32x32x16_f32": [
+            16989155
+          ],
+          "main_dispatch_119_elementwise_77360_f32": [
+            1213769
+          ]
+        },
+        "samples": [
+          [
+            120,
+            0,
+            0,
+            3292493997,
+            0
+          ]
+        ],
+        "wall_ns": 3310558385,
+        "dispatches": 120,
+        "copies": 0,
+        "copy_bytes": 0,
+        "compute_ns": 3292493997,
+        "copy_ns": 0,
+        "classified_gpu_ns": {
+          "other_kernels": 27204308,
+          "shader_memory_ops": 16259231,
+          "fwd_conv": 808571960,
+          "weight_grad_conv": 770253806,
+          "input_grad_conv": 1670204691
+        },
+        "wall_outside_intervals_ns": 18064388
+      },
+      {
+        "step": 2,
+        "kernels": {
+          "main_dispatch_0_elementwise_49152_i8xf32": [
+            19077
+          ],
+          "main_dispatch_1_slow_memcpy": [
+            348923
+          ],
+          "main_dispatch_2_slow_memcpy": [
+            356231
+          ],
+          "main_dispatch_3_slow_memcpy": [
+            190769
+          ],
+          "main_dispatch_4_conv_2x8x32x32x16x3x3x3_f32": [
+            19298078
+          ],
+          "main_dispatch_5_elementwise_262144_f32": [
+            447769,
+            477846
+          ],
+          "main_dispatch_6_slow_memcpy": [
+            391154,
+            496615,
+            665846
+          ],
+          "main_dispatch_7_slow_memcpy": [
+            321846,
+            384000,
+            473308
+          ],
+          "main_dispatch_8_slow_memcpy": [
+            474769,
+            531769
+          ],
+          "main_dispatch_9_conv_2x8x32x32x16x3x3x16_f32": [
+            245548627
+          ],
+          "main_dispatch_14_conv_2x8x32x32x16x3x3x16_f32": [
+            90375081
+          ],
+          "main_dispatch_15_slow_memcpy": [
+            164615
+          ],
+          "main_dispatch_16_matmul_4096x32x16_f32": [
+            216308
+          ],
+          "main_dispatch_19_slow_memcpy": [
+            615077
+          ],
+          "main_dispatch_20_conv_2x16x16x16x16x3x3x16_f32": [
+            126736390
+          ],
+          "main_dispatch_21_elementwise_131072_f32": [
+            311308
+          ],
+          "main_dispatch_22_slow_memcpy": [
+            339462,
+            399000
+          ],
+          "main_dispatch_23_slow_memcpy": [
+            248231,
+            248615
+          ],
+          "main_dispatch_24_slow_memcpy": [
+            338154
+          ],
+          "main_dispatch_25_conv_2x16x16x16x16x3x3x32_f32": [
+            98532235
+          ],
+          "main_dispatch_26_slow_memcpy": [
+            80385
+          ],
+          "main_dispatch_27_matmul_1024x64x32_f32": [
+            111769
+          ],
+          "main_dispatch_30_slow_memcpy": [
+            341231
+          ],
+          "main_dispatch_31_conv_2x32x8x8x16x3x3x32_f32": [
+            120082467
+          ],
+          "main_dispatch_32_elementwise_65536_f32": [
+            97846
+          ],
+          "main_dispatch_33_slow_memcpy": [
+            112308
+          ],
+          "main_dispatch_34_slow_memcpy": [
+            141538
+          ],
+          "main_dispatch_35_slow_memcpy": [
+            189231
+          ],
+          "main_dispatch_36_conv_2x32x8x8x16x3x3x64_f32": [
+            102322159
+          ],
+          "main_dispatch_37_reduction_16x64x64_f32": [
+            83615
+          ],
+          "main_dispatch_38_matmul_16x10x64_f32": [
+            12077
+          ],
+          "main_dispatch_39_reduction_16x10_f32": [
+            13846
+          ],
+          "main_dispatch_40_reduction_16x10_f32": [
+            4615
+          ],
+          "main_dispatch_41_elementwise_16x10_f32": [
+            5769
+          ],
+          "main_dispatch_42_elementwise_broadcast_16x10_i32xf32": [
+            4308
+          ],
+          "main_dispatch_43_matvec_like_16x10_f32": [
+            4615
+          ],
+          "main_dispatch_44_reduction_16_f32": [
+            4846
+          ],
+          "main_dispatch_45_elementwise": [
+            5231
+          ],
+          "main_dispatch_46_elementwise_160_f32": [
+            4923
+          ],
+          "main_dispatch_47_reduction_16x10_f32": [
+            5231
+          ],
+          "main_dispatch_48_matmul_10x64x16_f32": [
+            15385
+          ],
+          "main_dispatch_49_matmul_16x64x10_f32": [
+            13154
+          ],
+          "main_dispatch_50_elementwise_16x64x64_f32": [
+            49462
+          ],
+          "main_dispatch_51_transpose_16x8x8x128_f32": [
+            677846
+          ],
+          "main_dispatch_52_conv_2x32x3x3x64x16x8x8_f32": [
+            82238081
+          ],
+          "main_dispatch_53_transpose_9x64x2x32_f32": [
+            30154
+          ],
+          "main_dispatch_54_slow_memcpy": [
+            69000
+          ],
+          "main_dispatch_55_elementwise_broadcast_36864_f32": [
+            64077
+          ],
+          "main_dispatch_56_conv_2x64x8x8x16x3x3x32_f32": [
+            239970549
+          ],
+          "main_dispatch_57_slow_memcpy": [
+            169462
+          ],
+          "main_dispatch_58_slow_memcpy": [
+            176000
+          ],
+          "main_dispatch_59_elementwise_65536_f32": [
+            399154
+          ],
+          "main_dispatch_60_transpose_16x16x16x64_f32": [
+            2396308
+          ],
+          "main_dispatch_61_transpose_16x64x64_f32": [
+            87769
+          ],
+          "main_dispatch_62_slow_memcpy": [
+            70154
+          ],
+          "main_dispatch_63_conv_2x32x3x3x32x15x15x16_f32": [
+            173025546
+          ],
+          "main_dispatch_64_transpose_9x32x2x32_f32": [
+            35923
+          ],
+          "main_dispatch_65_slow_memcpy": [
+            254154
+          ],
+          "main_dispatch_66_elementwise_broadcast_18432_f32": [
+            64308
+          ],
+          "main_dispatch_67_conv_2x32x16x16x16x3x3x32_f32": [
+            498511484
+          ],
+          "main_dispatch_68_slow_memcpy": [
+            174077,
+            262077
+          ],
+          "main_dispatch_69_slow_memcpy": [
+            190462,
+            262385
+          ],
+          "main_dispatch_70_transpose_1024x64_f32": [
+            112231
+          ],
+          "main_dispatch_71_matmul_64x32x1024_f32": [
+            410769
+          ],
+          "main_dispatch_72_matmul_1024x32x64_f32": [
+            186462
+          ],
+          "main_dispatch_73_slow_memcpy": [
+            46462
+          ],
+          "main_dispatch_74_elementwise_131072_f32": [
+            551308
+          ],
+          "main_dispatch_75_transpose_16x16x16x64_f32": [
+            1832539
+          ],
+          "main_dispatch_76_conv_2x16x3x3x32x16x16x16_f32": [
+            95117235
+          ],
+          "main_dispatch_77_transpose_9x32x2x16_f32": [
+            18692
+          ],
+          "main_dispatch_78_slow_memcpy": [
+            233154
+          ],
+          "main_dispatch_79_elementwise_broadcast_9216_f32": [
+            21538
+          ],
+          "main_dispatch_80_conv_2x32x16x16x16x3x3x16_f32": [
+            246358857
+          ],
+          "main_dispatch_83_elementwise_131072_f32": [
+            561231
+          ],
+          "main_dispatch_84_transpose_16x32x32x32_f32": [
+            3382539
+          ],
+          "main_dispatch_85_transpose_16x256x32_f32": [
+            122154
+          ],
+          "main_dispatch_86_slow_memcpy": [
+            115923
+          ],
+          "main_dispatch_87_conv_2x16x3x3x16x31x31x16_f32": [
+            178411777
+          ],
+          "main_dispatch_88_transpose_9x16x2x16_f32": [
+            13923
+          ],
+          "main_dispatch_89_slow_memcpy": [
+            312923
+          ],
+          "main_dispatch_90_elementwise_broadcast_4608_f32": [
+            17615
+          ],
+          "main_dispatch_91_conv_2x16x32x32x16x3x3x16_f32": [
+            485284945
+          ],
+          "main_dispatch_92_slow_memcpy": [
+            729538,
+            722846,
+            722846
+          ],
+          "main_dispatch_93_slow_memcpy": [
+            525462,
+            519385,
+            581308
+          ],
+          "main_dispatch_94_transpose_4096x32_f32": [
+            255385
+          ],
+          "main_dispatch_95_matmul_32x16x4096_f32": [
+            2043385
+          ],
+          "main_dispatch_96_matmul_4096x16x32_f32": [
+            279769
+          ],
+          "main_dispatch_97_slow_memcpy": [
+            254846
+          ],
+          "main_dispatch_98_elementwise_262144_f32": [
+            1292000
+          ],
+          "main_dispatch_99_transpose_16x32x32x32_f32": [
+            3224616,
+            3270769
+          ],
+          "main_dispatch_100_conv_2x8x3x3x16x16x32x32_f32": [
+            109827005,
+            100922774
+          ],
+          "main_dispatch_101_transpose_9x16x2x8_f32": [
+            9923,
+            5231
+          ],
+          "main_dispatch_102_slow_memcpy": [
+            748231,
+            185538
+          ],
+          "main_dispatch_103_elementwise_broadcast_2304_f32": [
+            12308,
+            7308
+          ],
+          "main_dispatch_104_conv_2x16x32x32x16x3x3x8_f32": [
+            103014543,
+            98320312
+          ],
+          "main_dispatch_107_elementwise_262144_f32": [
+            837769
+          ],
+          "main_dispatch_116_transpose_16x32x32x6_f32": [
+            488923
+          ],
+          "main_dispatch_117_elementwise_transpose_16x1024x16_f32": [
+            877539
+          ],
+          "main_dispatch_118_conv_2x8x3x3x3x32x32x16_f32": [
+            16623462
+          ],
+          "main_dispatch_119_elementwise_77360_f32": [
+            1375692
+          ]
+        },
+        "samples": [
+          [
+            120,
+            0,
+            0,
+            3272577073,
+            0
+          ]
+        ],
+        "wall_ns": 3290337154,
+        "dispatches": 120,
+        "copies": 0,
+        "copy_bytes": 0,
+        "compute_ns": 3272577073,
+        "copy_ns": 0,
+        "classified_gpu_ns": {
+          "other_kernels": 26876157,
+          "shader_memory_ops": 15179310,
+          "fwd_conv": 802895037,
+          "weight_grad_conv": 756165880,
+          "input_grad_conv": 1671460690
+        },
+        "wall_outside_intervals_ns": 17760081
+      },
+      {
+        "step": 3,
+        "kernels": {
+          "main_dispatch_0_elementwise_49152_i8xf32": [
+            35385
+          ],
+          "main_dispatch_1_slow_memcpy": [
+            366385
+          ],
+          "main_dispatch_2_slow_memcpy": [
+            376308
+          ],
+          "main_dispatch_3_slow_memcpy": [
+            224923
+          ],
+          "main_dispatch_4_conv_2x8x32x32x16x3x3x3_f32": [
+            19553001
+          ],
+          "main_dispatch_5_elementwise_262144_f32": [
+            404077,
+            481231
+          ],
+          "main_dispatch_6_slow_memcpy": [
+            393846,
+            453538,
+            643462
+          ],
+          "main_dispatch_7_slow_memcpy": [
+            340231,
+            381154,
+            464846
+          ],
+          "main_dispatch_8_slow_memcpy": [
+            475385,
+            512615
+          ],
+          "main_dispatch_9_conv_2x8x32x32x16x3x3x16_f32": [
+            248319781
+          ],
+          "main_dispatch_14_conv_2x8x32x32x16x3x3x16_f32": [
+            89062389
+          ],
+          "main_dispatch_15_slow_memcpy": [
+            162462
+          ],
+          "main_dispatch_16_matmul_4096x32x16_f32": [
+            219462
+          ],
+          "main_dispatch_19_slow_memcpy": [
+            616615
+          ],
+          "main_dispatch_20_conv_2x16x16x16x16x3x3x16_f32": [
+            126574390
+          ],
+          "main_dispatch_21_elementwise_131072_f32": [
+            307769
+          ],
+          "main_dispatch_22_slow_memcpy": [
+            382846,
+            440000
+          ],
+          "main_dispatch_23_slow_memcpy": [
+            266462,
+            376231
+          ],
+          "main_dispatch_24_slow_memcpy": [
+            342769
+          ],
+          "main_dispatch_25_conv_2x16x16x16x16x3x3x32_f32": [
+            98670466
+          ],
+          "main_dispatch_26_slow_memcpy": [
+            85154
+          ],
+          "main_dispatch_27_matmul_1024x64x32_f32": [
+            113846
+          ],
+          "main_dispatch_30_slow_memcpy": [
+            430769
+          ],
+          "main_dispatch_31_conv_2x32x8x8x16x3x3x32_f32": [
+            121499006
+          ],
+          "main_dispatch_32_elementwise_65536_f32": [
+            100000
+          ],
+          "main_dispatch_33_slow_memcpy": [
+            110385
+          ],
+          "main_dispatch_34_slow_memcpy": [
+            137231
+          ],
+          "main_dispatch_35_slow_memcpy": [
+            189769
+          ],
+          "main_dispatch_36_conv_2x32x8x8x16x3x3x64_f32": [
+            102719774
+          ],
+          "main_dispatch_37_reduction_16x64x64_f32": [
+            130692
+          ],
+          "main_dispatch_38_matmul_16x10x64_f32": [
+            12615
+          ],
+          "main_dispatch_39_reduction_16x10_f32": [
+            15615
+          ],
+          "main_dispatch_40_reduction_16x10_f32": [
+            5154
+          ],
+          "main_dispatch_41_elementwise_16x10_f32": [
+            6154
+          ],
+          "main_dispatch_42_elementwise_broadcast_16x10_i32xf32": [
+            4923
+          ],
+          "main_dispatch_43_matvec_like_16x10_f32": [
+            4923
+          ],
+          "main_dispatch_44_reduction_16_f32": [
+            5231
+          ],
+          "main_dispatch_45_elementwise": [
+            5154
+          ],
+          "main_dispatch_46_elementwise_160_f32": [
+            4923
+          ],
+          "main_dispatch_47_reduction_16x10_f32": [
+            5769
+          ],
+          "main_dispatch_48_matmul_10x64x16_f32": [
+            16385
+          ],
+          "main_dispatch_49_matmul_16x64x10_f32": [
+            14154
+          ],
+          "main_dispatch_50_elementwise_16x64x64_f32": [
+            93846
+          ],
+          "main_dispatch_51_transpose_16x8x8x128_f32": [
+            880615
+          ],
+          "main_dispatch_52_conv_2x32x3x3x64x16x8x8_f32": [
+            81425158
+          ],
+          "main_dispatch_53_transpose_9x64x2x32_f32": [
+            32000
+          ],
+          "main_dispatch_54_slow_memcpy": [
+            67923
+          ],
+          "main_dispatch_55_elementwise_broadcast_36864_f32": [
+            67923
+          ],
+          "main_dispatch_56_conv_2x64x8x8x16x3x3x32_f32": [
+            240800934
+          ],
+          "main_dispatch_57_slow_memcpy": [
+            168000
+          ],
+          "main_dispatch_58_slow_memcpy": [
+            175692
+          ],
+          "main_dispatch_59_elementwise_65536_f32": [
+            368308
+          ],
+          "main_dispatch_60_transpose_16x16x16x64_f32": [
+            2507308
+          ],
+          "main_dispatch_61_transpose_16x64x64_f32": [
+            97846
+          ],
+          "main_dispatch_62_slow_memcpy": [
+            83769
+          ],
+          "main_dispatch_63_conv_2x32x3x3x32x15x15x16_f32": [
+            175898162
+          ],
+          "main_dispatch_64_transpose_9x32x2x32_f32": [
+            34462
+          ],
+          "main_dispatch_65_slow_memcpy": [
+            249538
+          ],
+          "main_dispatch_66_elementwise_broadcast_18432_f32": [
+            51000
+          ],
+          "main_dispatch_67_conv_2x32x16x16x16x3x3x32_f32": [
+            500195100
+          ],
+          "main_dispatch_68_slow_memcpy": [
+            225231,
+            360385
+          ],
+          "main_dispatch_69_slow_memcpy": [
+            260615,
+            314538
+          ],
+          "main_dispatch_70_transpose_1024x64_f32": [
+            151692
+          ],
+          "main_dispatch_71_matmul_64x32x1024_f32": [
+            422154
+          ],
+          "main_dispatch_72_matmul_1024x32x64_f32": [
+            186231
+          ],
+          "main_dispatch_73_slow_memcpy": [
+            58154
+          ],
+          "main_dispatch_74_elementwise_131072_f32": [
+            671077
+          ],
+          "main_dispatch_75_transpose_16x16x16x64_f32": [
+            1883923
+          ],
+          "main_dispatch_76_conv_2x16x3x3x32x16x16x16_f32": [
+            93731697
+          ],
+          "main_dispatch_77_transpose_9x32x2x16_f32": [
+            17769
+          ],
+          "main_dispatch_78_slow_memcpy": [
+            217538
+          ],
+          "main_dispatch_79_elementwise_broadcast_9216_f32": [
+            21231
+          ],
+          "main_dispatch_80_conv_2x32x16x16x16x3x3x16_f32": [
+            245981165
+          ],
+          "main_dispatch_83_elementwise_131072_f32": [
+            543385
+          ],
+          "main_dispatch_84_transpose_16x32x32x32_f32": [
+            3407769
+          ],
+          "main_dispatch_85_transpose_16x256x32_f32": [
+            114462
+          ],
+          "main_dispatch_86_slow_memcpy": [
+            113538
+          ],
+          "main_dispatch_87_conv_2x16x3x3x16x31x31x16_f32": [
+            178424700
+          ],
+          "main_dispatch_88_transpose_9x16x2x16_f32": [
+            13769
+          ],
+          "main_dispatch_89_slow_memcpy": [
+            340846
+          ],
+          "main_dispatch_90_elementwise_broadcast_4608_f32": [
+            16308
+          ],
+          "main_dispatch_91_conv_2x16x32x32x16x3x3x16_f32": [
+            485665868
+          ],
+          "main_dispatch_92_slow_memcpy": [
+            673923,
+            721231,
+            679462
+          ],
+          "main_dispatch_93_slow_memcpy": [
+            502462,
+            511077,
+            500231
+          ],
+          "main_dispatch_94_transpose_4096x32_f32": [
+            213846
+          ],
+          "main_dispatch_95_matmul_32x16x4096_f32": [
+            2060615
+          ],
+          "main_dispatch_96_matmul_4096x16x32_f32": [
+            280000
+          ],
+          "main_dispatch_97_slow_memcpy": [
+            254769
+          ],
+          "main_dispatch_98_elementwise_262144_f32": [
+            1209000
+          ],
+          "main_dispatch_99_transpose_16x32x32x32_f32": [
+            3202231,
+            3255000
+          ],
+          "main_dispatch_100_conv_2x8x3x3x16x16x32x32_f32": [
+            117989852,
+            100856697
+          ],
+          "main_dispatch_101_transpose_9x16x2x8_f32": [
+            9538,
+            4923
+          ],
+          "main_dispatch_102_slow_memcpy": [
+            736231,
+            183692
+          ],
+          "main_dispatch_103_elementwise_broadcast_2304_f32": [
+            13231,
+            6692
+          ],
+          "main_dispatch_104_conv_2x16x32x32x16x3x3x8_f32": [
+            102389159,
+            98786158
+          ],
+          "main_dispatch_107_elementwise_262144_f32": [
+            837154
+          ],
+          "main_dispatch_116_transpose_16x32x32x6_f32": [
+            428923
+          ],
+          "main_dispatch_117_elementwise_transpose_16x1024x16_f32": [
+            818846
+          ],
+          "main_dispatch_118_conv_2x8x3x3x3x32x32x16_f32": [
+            16637847
+          ],
+          "main_dispatch_119_elementwise_77360_f32": [
+            1329231
+          ]
+        },
+        "samples": [
+          [
+            120,
+            0,
+            0,
+            3287899304,
+            0
+          ]
+        ],
+        "wall_ns": 3306969231,
+        "dispatches": 120,
+        "copies": 0,
+        "copy_bytes": 0,
+        "compute_ns": 3287899304,
+        "copy_ns": 0,
+        "classified_gpu_ns": {
+          "other_kernels": 27145770,
+          "shader_memory_ops": 15572231,
+          "fwd_conv": 806398807,
+          "weight_grad_conv": 764964113,
+          "input_grad_conv": 1673818384
+        },
+        "wall_outside_intervals_ns": 19069927
+      }
+    ],
+    "median_kernel_ns": {
+      "main_dispatch_0_elementwise_49152_i8xf32": 30462,
+      "main_dispatch_1_slow_memcpy": 366154,
+      "main_dispatch_2_slow_memcpy": 376308,
+      "main_dispatch_3_slow_memcpy": 224923,
+      "main_dispatch_4_conv_2x8x32x32x16x3x3x3_f32": 19553001,
+      "main_dispatch_5_elementwise_262144_f32": 925615,
+      "main_dispatch_6_slow_memcpy": 1539154,
+      "main_dispatch_7_slow_memcpy": 1186231,
+      "main_dispatch_8_slow_memcpy": 1006538,
+      "main_dispatch_9_conv_2x8x32x32x16x3x3x16_f32": 248319781,
+      "main_dispatch_14_conv_2x8x32x32x16x3x3x16_f32": 89964312,
+      "main_dispatch_15_slow_memcpy": 163462,
+      "main_dispatch_16_matmul_4096x32x16_f32": 218769,
+      "main_dispatch_19_slow_memcpy": 615077,
+      "main_dispatch_20_conv_2x16x16x16x16x3x3x16_f32": 126736390,
+      "main_dispatch_21_elementwise_131072_f32": 307769,
+      "main_dispatch_22_slow_memcpy": 738462,
+      "main_dispatch_23_slow_memcpy": 606846,
+      "main_dispatch_24_slow_memcpy": 342538,
+      "main_dispatch_25_conv_2x16x16x16x16x3x3x32_f32": 98532235,
+      "main_dispatch_26_slow_memcpy": 80385,
+      "main_dispatch_27_matmul_1024x64x32_f32": 111769,
+      "main_dispatch_30_slow_memcpy": 413308,
+      "main_dispatch_31_conv_2x32x8x8x16x3x3x32_f32": 120788006,
+      "main_dispatch_32_elementwise_65536_f32": 97846,
+      "main_dispatch_33_slow_memcpy": 110385,
+      "main_dispatch_34_slow_memcpy": 139385,
+      "main_dispatch_35_slow_memcpy": 189769,
+      "main_dispatch_36_conv_2x32x8x8x16x3x3x64_f32": 102322159,
+      "main_dispatch_37_reduction_16x64x64_f32": 130692,
+      "main_dispatch_38_matmul_16x10x64_f32": 12615,
+      "main_dispatch_39_reduction_16x10_f32": 15385,
+      "main_dispatch_40_reduction_16x10_f32": 5000,
+      "main_dispatch_41_elementwise_16x10_f32": 6077,
+      "main_dispatch_42_elementwise_broadcast_16x10_i32xf32": 4538,
+      "main_dispatch_43_matvec_like_16x10_f32": 4923,
+      "main_dispatch_44_reduction_16_f32": 5000,
+      "main_dispatch_45_elementwise": 5154,
+      "main_dispatch_46_elementwise_160_f32": 4923,
+      "main_dispatch_47_reduction_16x10_f32": 5769,
+      "main_dispatch_48_matmul_10x64x16_f32": 16385,
+      "main_dispatch_49_matmul_16x64x10_f32": 14154,
+      "main_dispatch_50_elementwise_16x64x64_f32": 93846,
+      "main_dispatch_51_transpose_16x8x8x128_f32": 830231,
+      "main_dispatch_52_conv_2x32x3x3x64x16x8x8_f32": 81624081,
+      "main_dispatch_53_transpose_9x64x2x32_f32": 32000,
+      "main_dispatch_54_slow_memcpy": 69000,
+      "main_dispatch_55_elementwise_broadcast_36864_f32": 67923,
+      "main_dispatch_56_conv_2x64x8x8x16x3x3x32_f32": 240682088,
+      "main_dispatch_57_slow_memcpy": 168923,
+      "main_dispatch_58_slow_memcpy": 175692,
+      "main_dispatch_59_elementwise_65536_f32": 399154,
+      "main_dispatch_60_transpose_16x16x16x64_f32": 2507308,
+      "main_dispatch_61_transpose_16x64x64_f32": 97846,
+      "main_dispatch_62_slow_memcpy": 83769,
+      "main_dispatch_63_conv_2x32x3x3x32x15x15x16_f32": 175898162,
+      "main_dispatch_64_transpose_9x32x2x32_f32": 35923,
+      "main_dispatch_65_slow_memcpy": 254154,
+      "main_dispatch_66_elementwise_broadcast_18432_f32": 64308,
+      "main_dispatch_67_conv_2x32x16x16x16x3x3x32_f32": 498970869,
+      "main_dispatch_68_slow_memcpy": 436154,
+      "main_dispatch_69_slow_memcpy": 452847,
+      "main_dispatch_70_transpose_1024x64_f32": 136923,
+      "main_dispatch_71_matmul_64x32x1024_f32": 422154,
+      "main_dispatch_72_matmul_1024x32x64_f32": 186231,
+      "main_dispatch_73_slow_memcpy": 46462,
+      "main_dispatch_74_elementwise_131072_f32": 671077,
+      "main_dispatch_75_transpose_16x16x16x64_f32": 1883923,
+      "main_dispatch_76_conv_2x16x3x3x32x16x16x16_f32": 94498235,
+      "main_dispatch_77_transpose_9x32x2x16_f32": 18692,
+      "main_dispatch_78_slow_memcpy": 233154,
+      "main_dispatch_79_elementwise_broadcast_9216_f32": 21538,
+      "main_dispatch_80_conv_2x32x16x16x16x3x3x16_f32": 245981165,
+      "main_dispatch_83_elementwise_131072_f32": 543385,
+      "main_dispatch_84_transpose_16x32x32x32_f32": 3382539,
+      "main_dispatch_85_transpose_16x256x32_f32": 119308,
+      "main_dispatch_86_slow_memcpy": 115692,
+      "main_dispatch_87_conv_2x16x3x3x16x31x31x16_f32": 178424700,
+      "main_dispatch_88_transpose_9x16x2x16_f32": 13923,
+      "main_dispatch_89_slow_memcpy": 340846,
+      "main_dispatch_90_elementwise_broadcast_4608_f32": 17462,
+      "main_dispatch_91_conv_2x16x32x32x16x3x3x16_f32": 485284945,
+      "main_dispatch_92_slow_memcpy": 2074616,
+      "main_dispatch_93_slow_memcpy": 1626155,
+      "main_dispatch_94_transpose_4096x32_f32": 213846,
+      "main_dispatch_95_matmul_32x16x4096_f32": 2043385,
+      "main_dispatch_96_matmul_4096x16x32_f32": 279769,
+      "main_dispatch_97_slow_memcpy": 254769,
+      "main_dispatch_98_elementwise_262144_f32": 1209000,
+      "main_dispatch_99_transpose_16x32x32x32_f32": 6457231,
+      "main_dispatch_100_conv_2x8x3x3x16x16x32x32_f32": 218493241,
+      "main_dispatch_101_transpose_9x16x2x8_f32": 15154,
+      "main_dispatch_102_slow_memcpy": 933769,
+      "main_dispatch_103_elementwise_broadcast_2304_f32": 19616,
+      "main_dispatch_104_conv_2x16x32x32x16x3x3x8_f32": 201175317,
+      "main_dispatch_107_elementwise_262144_f32": 837769,
+      "main_dispatch_116_transpose_16x32x32x6_f32": 488923,
+      "main_dispatch_117_elementwise_transpose_16x1024x16_f32": 877539,
+      "main_dispatch_118_conv_2x8x3x3x3x32x32x16_f32": 16637847,
+      "main_dispatch_119_elementwise_77360_f32": 1329231
+    }
+  }
+}

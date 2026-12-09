@@ -1,0 +1,959 @@
+[
+  {
+    "batch": 2,
+    "cpu_native": {
+      "jax_version": "0.6.1",
+      "device": "cpu",
+      "model": "resnet-8",
+      "platform": "cpu",
+      "precision": "fp32",
+      "batch": 2,
+      "steps": 24,
+      "seed": 47,
+      "learning_rate": 0.01,
+      "parameters": 77360,
+      "standard_conv": "native",
+      "training_indices_sha256": "9ff41c5ce04dc4ffe5148dd9061d32c6a9212d7a17fb40247da58d012bfba2db",
+      "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+      "training_compile": {
+        "trace_and_lower_s": 0.3278639240015764,
+        "compile_and_load_s": 0.9341427689978445
+      },
+      "evaluation_compile": {
+        "trace_and_lower_s": 0.13274284599901875,
+        "compile_and_load_s": 0.4813603080001485
+      },
+      "train_s": 0.5547243850014638,
+      "examples_per_s": 86.5294573265845,
+      "training_loss": [
+        2.495967388153076,
+        1.9758470058441162,
+        2.566373825073242,
+        2.157805919647217,
+        1.9761199951171875,
+        2.3137710094451904,
+        2.4471099376678467,
+        2.7434847354888916,
+        2.4661998748779297,
+        2.5223305225372314,
+        2.406003713607788,
+        2.1776068210601807,
+        2.0753705501556396,
+        2.0732932090759277,
+        2.236398935317993,
+        2.490419387817383,
+        2.393820285797119,
+        2.7321691513061523,
+        2.3094003200531006,
+        2.7325425148010254,
+        2.053886890411377,
+        2.187166690826416,
+        2.298579454421997,
+        2.3539462089538574
+      ],
+      "validation": {
+        "examples": 128,
+        "loss": 2.3068398237228394,
+        "correct": 13,
+        "accuracy": 0.1015625
+      },
+      "at_training_end": {
+        "python_bytes": {
+          "VmHWM": 210259968,
+          "VmRSS": 210259968
+        },
+        "worker_bytes": null
+      },
+      "at_evaluation_end": {
+        "python_bytes": {
+          "VmHWM": 229408768,
+          "VmRSS": 229408768
+        },
+        "worker_bytes": null
+      },
+      "label": "resnet-8-b2-cpu-fp32-r1",
+      "round": 1,
+      "thermal_before": {
+        "status": 0,
+        "celsius": {
+          "CPU": 27.554,
+          "GPU": 27.554,
+          "BATTERY": 24.275,
+          "SKIN": 26.949,
+          "POWER_AMPLIFIER": 26.851,
+          "NPU": 27.554
+        }
+      },
+      "thermal_after": {
+        "status": 0,
+        "celsius": {
+          "CPU": 31.941,
+          "GPU": 31.941,
+          "BATTERY": 24.3,
+          "SKIN": 27.048,
+          "POWER_AMPLIFIER": 26.9,
+          "NPU": 31.941
+        }
+      },
+      "iree_allocator": null
+    },
+    "im2col": [
+      {
+        "jax_version": "0.6.1",
+        "device": "cpu",
+        "model": "resnet-8",
+        "platform": "cpu",
+        "precision": "fp32",
+        "batch": 2,
+        "steps": 24,
+        "seed": 47,
+        "learning_rate": 0.01,
+        "parameters": 77360,
+        "standard_conv": "im2col",
+        "training_indices_sha256": "9ff41c5ce04dc4ffe5148dd9061d32c6a9212d7a17fb40247da58d012bfba2db",
+        "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+        "training_compile": {
+          "trace_and_lower_s": 0.4392618459969526,
+          "compile_and_load_s": 2.1457331540004816
+        },
+        "evaluation_compile": {
+          "trace_and_lower_s": 0.1526073850109242,
+          "compile_and_load_s": 1.6965387689997442
+        },
+        "train_s": 1.0073479999991832,
+        "examples_per_s": 47.649868764358416,
+        "training_loss": [
+          2.495967388153076,
+          1.9758470058441162,
+          2.5663740634918213,
+          2.157805919647217,
+          1.9761202335357666,
+          2.3137712478637695,
+          2.4471096992492676,
+          2.7434849739074707,
+          2.466200113296509,
+          2.5223305225372314,
+          2.406003952026367,
+          2.1776065826416016,
+          2.0753705501556396,
+          2.0732929706573486,
+          2.236398935317993,
+          2.490419387817383,
+          2.393820285797119,
+          2.7321691513061523,
+          2.3094003200531006,
+          2.7325425148010254,
+          2.053886890411377,
+          2.187166690826416,
+          2.298579692840576,
+          2.3539462089538574
+        ],
+        "validation": {
+          "examples": 128,
+          "loss": 2.306839808821678,
+          "correct": 13,
+          "accuracy": 0.1015625
+        },
+        "at_training_end": {
+          "python_bytes": {
+            "VmHWM": 234983424,
+            "VmRSS": 234983424
+          },
+          "worker_bytes": null
+        },
+        "at_evaluation_end": {
+          "python_bytes": {
+            "VmHWM": 269991936,
+            "VmRSS": 269991936
+          },
+          "worker_bytes": null
+        },
+        "case": "cpu-im2col",
+        "label": "cpu-im2col-b2-s24-r1",
+        "repeat": 1,
+        "thermal_before": {
+          "status": 0,
+          "celsius": {
+            "CPU": 33.5,
+            "GPU": 33.5,
+            "BATTERY": 26.175,
+            "SKIN": 31.81,
+            "POWER_AMPLIFIER": 31.443,
+            "NPU": 33.5
+          }
+        },
+        "thermal_after": {
+          "status": 0,
+          "celsius": {
+            "CPU": 36.772,
+            "GPU": 36.772,
+            "BATTERY": 26.175,
+            "SKIN": 31.705,
+            "POWER_AMPLIFIER": 31.39,
+            "NPU": 36.772
+          }
+        },
+        "quality_vs_cpu_native": {
+          "reference": "resnet-8-b2-cpu-fp32-r1",
+          "weight_delta_squared_sum": 1.710487762483705e-13,
+          "reference_weight_squared_sum": 343.18042033321774,
+          "relative_l2": 2.2325373576609122e-08,
+          "max_absolute_loss_error": 2.384185791015625e-07,
+          "loss_pass": true,
+          "first_loss_violation_update": null,
+          "weights_pass": true
+        }
+      },
+      {
+        "jax_version": "0.6.1",
+        "device": "Mali-G57 MC2",
+        "model": "resnet-8",
+        "platform": "mali",
+        "precision": "fp32",
+        "batch": 2,
+        "steps": 24,
+        "seed": 47,
+        "learning_rate": 0.01,
+        "parameters": 77360,
+        "standard_conv": "im2col",
+        "training_indices_sha256": "9ff41c5ce04dc4ffe5148dd9061d32c6a9212d7a17fb40247da58d012bfba2db",
+        "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+        "training_compile": {
+          "trace_and_lower_s": 0.44848861600621603,
+          "compile_and_load_s": 25.18324915600533
+        },
+        "evaluation_compile": {
+          "trace_and_lower_s": 0.16069146199151874,
+          "compile_and_load_s": 11.700009154999861
+        },
+        "train_s": 1.2454169230040861,
+        "examples_per_s": 38.541310233860145,
+        "training_loss": [
+          2.495967388153076,
+          1.9758470058441162,
+          2.566373825073242,
+          2.157805919647217,
+          1.9761199951171875,
+          2.3137712478637695,
+          2.4471096992492676,
+          2.7434849739074707,
+          2.466200113296509,
+          2.5223305225372314,
+          2.406003952026367,
+          2.1776065826416016,
+          2.0753705501556396,
+          2.0732929706573486,
+          2.236398935317993,
+          2.490419387817383,
+          2.393820285797119,
+          2.7321691513061523,
+          2.3094003200531006,
+          2.7325427532196045,
+          2.053886890411377,
+          2.187166690826416,
+          2.298579454421997,
+          2.3539462089538574
+        ],
+        "validation": {
+          "examples": 128,
+          "loss": 2.3068398386240005,
+          "correct": 13,
+          "accuracy": 0.1015625
+        },
+        "at_training_end": {
+          "python_bytes": {
+            "VmHWM": 136900608,
+            "VmRSS": 136867840
+          },
+          "worker_bytes": {
+            "VmHWM": 73928704,
+            "VmRSS": 73662464
+          }
+        },
+        "at_evaluation_end": {
+          "python_bytes": {
+            "VmHWM": 144596992,
+            "VmRSS": 140320768
+          },
+          "worker_bytes": {
+            "VmHWM": 74526720,
+            "VmRSS": 74264576
+          }
+        },
+        "case": "mali-im2col",
+        "label": "mali-im2col-b2-s24-r1",
+        "repeat": 1,
+        "thermal_before": {
+          "status": 0,
+          "celsius": {
+            "CPU": 36.772,
+            "GPU": 36.772,
+            "BATTERY": 26.15,
+            "SKIN": 31.705,
+            "POWER_AMPLIFIER": 31.39,
+            "NPU": 36.772
+          }
+        },
+        "thermal_after": {
+          "status": 0,
+          "celsius": {
+            "CPU": 34.937,
+            "GPU": 34.937,
+            "BATTERY": 26.2,
+            "SKIN": 31.284,
+            "POWER_AMPLIFIER": 31.018,
+            "NPU": 34.937
+          }
+        },
+        "quality_vs_cpu_native": {
+          "reference": "resnet-8-b2-cpu-fp32-r1",
+          "weight_delta_squared_sum": 3.277659659761518e-13,
+          "reference_weight_squared_sum": 343.18042033321774,
+          "relative_l2": 3.090442567342714e-08,
+          "max_absolute_loss_error": 2.384185791015625e-07,
+          "loss_pass": true,
+          "first_loss_violation_update": null,
+          "weights_pass": true
+        }
+      }
+    ]
+  },
+  {
+    "batch": 8,
+    "cpu_native": {
+      "jax_version": "0.6.1",
+      "device": "cpu",
+      "model": "resnet-8",
+      "platform": "cpu",
+      "precision": "fp32",
+      "batch": 8,
+      "steps": 24,
+      "seed": 47,
+      "learning_rate": 0.01,
+      "parameters": 77360,
+      "standard_conv": "native",
+      "training_indices_sha256": "fbfe9925b6dd61aa27f6f4ea6d875ad96d0490b6af87a954b24eac2014296f7b",
+      "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+      "training_compile": {
+        "trace_and_lower_s": 0.32367076900118263,
+        "compile_and_load_s": 1.036615000000893
+      },
+      "evaluation_compile": {
+        "trace_and_lower_s": 0.0685954610016779,
+        "compile_and_load_s": 0.4717784620006569
+      },
+      "train_s": 1.1751676929998212,
+      "examples_per_s": 163.380938008844,
+      "training_loss": [
+        2.28324031829834,
+        2.3283824920654297,
+        2.370305061340332,
+        2.363574981689453,
+        2.3343007564544678,
+        2.254011631011963,
+        2.350637912750244,
+        2.35479474067688,
+        2.3269734382629395,
+        2.3290634155273438,
+        2.370297431945801,
+        2.338397264480591,
+        2.33864164352417,
+        2.2724170684814453,
+        2.2728099822998047,
+        2.283357620239258,
+        2.295684337615967,
+        2.2765583992004395,
+        2.2469725608825684,
+        2.2865841388702393,
+        2.325380563735962,
+        2.3253297805786133,
+        2.2905797958374023,
+        2.246610164642334
+      ],
+      "validation": {
+        "examples": 128,
+        "loss": 2.284032955765724,
+        "correct": 22,
+        "accuracy": 0.171875
+      },
+      "at_training_end": {
+        "python_bytes": {
+          "VmHWM": 243113984,
+          "VmRSS": 243113984
+        },
+        "worker_bytes": null
+      },
+      "at_evaluation_end": {
+        "python_bytes": {
+          "VmHWM": 250765312,
+          "VmRSS": 248344576
+        },
+        "worker_bytes": null
+      },
+      "label": "resnet-8-b8-cpu-fp32-r1",
+      "round": 1,
+      "thermal_before": {
+        "status": 0,
+        "celsius": {
+          "CPU": 27.982,
+          "GPU": 27.982,
+          "BATTERY": 24.6,
+          "SKIN": 27.485,
+          "POWER_AMPLIFIER": 27.388,
+          "NPU": 27.982
+        }
+      },
+      "thermal_after": {
+        "status": 0,
+        "celsius": {
+          "CPU": 33.194,
+          "GPU": 33.194,
+          "BATTERY": 24.6,
+          "SKIN": 27.628,
+          "POWER_AMPLIFIER": 27.485,
+          "NPU": 33.194
+        }
+      },
+      "iree_allocator": null
+    },
+    "im2col": [
+      {
+        "jax_version": "0.6.1",
+        "device": "cpu",
+        "model": "resnet-8",
+        "platform": "cpu",
+        "precision": "fp32",
+        "batch": 8,
+        "steps": 24,
+        "seed": 47,
+        "learning_rate": 0.01,
+        "parameters": 77360,
+        "standard_conv": "im2col",
+        "training_indices_sha256": "fbfe9925b6dd61aa27f6f4ea6d875ad96d0490b6af87a954b24eac2014296f7b",
+        "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+        "training_compile": {
+          "trace_and_lower_s": 0.43500207699253224,
+          "compile_and_load_s": 2.289178154009278
+        },
+        "evaluation_compile": {
+          "trace_and_lower_s": 0.10521669300214853,
+          "compile_and_load_s": 1.7424585380067583
+        },
+        "train_s": 2.0010544620017754,
+        "examples_per_s": 95.94941249521555,
+        "training_loss": [
+          2.28324031829834,
+          2.3283824920654297,
+          2.370305061340332,
+          2.363574981689453,
+          2.3343007564544678,
+          2.254011631011963,
+          2.350637912750244,
+          2.35479474067688,
+          2.3269734382629395,
+          2.3290634155273438,
+          2.370297431945801,
+          2.338397264480591,
+          2.338641881942749,
+          2.2724170684814453,
+          2.2728099822998047,
+          2.283357620239258,
+          2.295684337615967,
+          2.2765583992004395,
+          2.2469725608825684,
+          2.2865841388702393,
+          2.325380563735962,
+          2.3253297805786133,
+          2.2905797958374023,
+          2.246610164642334
+        ],
+        "validation": {
+          "examples": 128,
+          "loss": 2.284032940864563,
+          "correct": 22,
+          "accuracy": 0.171875
+        },
+        "at_training_end": {
+          "python_bytes": {
+            "VmHWM": 283242496,
+            "VmRSS": 283242496
+          },
+          "worker_bytes": null
+        },
+        "at_evaluation_end": {
+          "python_bytes": {
+            "VmHWM": 295276544,
+            "VmRSS": 295276544
+          },
+          "worker_bytes": null
+        },
+        "case": "cpu-im2col",
+        "label": "cpu-im2col-b8-s24-r1",
+        "repeat": 1,
+        "thermal_before": {
+          "status": 0,
+          "celsius": {
+            "CPU": 34.937,
+            "GPU": 34.937,
+            "BATTERY": 26.2,
+            "SKIN": 31.231,
+            "POWER_AMPLIFIER": 31.018,
+            "NPU": 34.937
+          }
+        },
+        "thermal_after": {
+          "status": 0,
+          "celsius": {
+            "CPU": 37.001,
+            "GPU": 37.001,
+            "BATTERY": 26.2,
+            "SKIN": 31.496,
+            "POWER_AMPLIFIER": 31.178,
+            "NPU": 37.001
+          }
+        },
+        "quality_vs_cpu_native": {
+          "reference": "resnet-8-b8-cpu-fp32-r1",
+          "weight_delta_squared_sum": 7.245831458803864e-14,
+          "reference_weight_squared_sum": 343.4641135619074,
+          "relative_l2": 1.4524574899373797e-08,
+          "max_absolute_loss_error": 2.384185791015625e-07,
+          "loss_pass": true,
+          "first_loss_violation_update": null,
+          "weights_pass": true
+        }
+      },
+      {
+        "jax_version": "0.6.1",
+        "device": "Mali-G57 MC2",
+        "model": "resnet-8",
+        "platform": "mali",
+        "precision": "fp32",
+        "batch": 8,
+        "steps": 24,
+        "seed": 47,
+        "learning_rate": 0.01,
+        "parameters": 77360,
+        "standard_conv": "im2col",
+        "training_indices_sha256": "fbfe9925b6dd61aa27f6f4ea6d875ad96d0490b6af87a954b24eac2014296f7b",
+        "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+        "training_compile": {
+          "trace_and_lower_s": 0.43221207699389197,
+          "compile_and_load_s": 24.77645907799888
+        },
+        "evaluation_compile": {
+          "trace_and_lower_s": 0.12400792300468311,
+          "compile_and_load_s": 14.845311077995575
+        },
+        "train_s": 2.1209590770013165,
+        "examples_per_s": 90.52508465719956,
+        "training_loss": [
+          2.2832398414611816,
+          2.3283824920654297,
+          2.370305299758911,
+          2.3635752201080322,
+          2.3343007564544678,
+          2.254011631011963,
+          2.350637912750244,
+          2.354794502258301,
+          2.3269734382629395,
+          2.3290634155273438,
+          2.3702971935272217,
+          2.338397264480591,
+          2.33864164352417,
+          2.2724170684814453,
+          2.2728097438812256,
+          2.283357620239258,
+          2.295684576034546,
+          2.2765583992004395,
+          2.2469725608825684,
+          2.28658390045166,
+          2.325380563735962,
+          2.3253297805786133,
+          2.2905797958374023,
+          2.246610403060913
+        ],
+        "validation": {
+          "examples": 128,
+          "loss": 2.284032925963402,
+          "correct": 22,
+          "accuracy": 0.171875
+        },
+        "at_training_end": {
+          "python_bytes": {
+            "VmHWM": 136867840,
+            "VmRSS": 136839168
+          },
+          "worker_bytes": {
+            "VmHWM": 91635712,
+            "VmRSS": 91348992
+          }
+        },
+        "at_evaluation_end": {
+          "python_bytes": {
+            "VmHWM": 144572416,
+            "VmRSS": 140185600
+          },
+          "worker_bytes": {
+            "VmHWM": 91635712,
+            "VmRSS": 75730944
+          }
+        },
+        "case": "mali-im2col",
+        "label": "mali-im2col-b8-s24-r1",
+        "repeat": 1,
+        "thermal_before": {
+          "status": 0,
+          "celsius": {
+            "CPU": 35.243,
+            "GPU": 35.243,
+            "BATTERY": 26.2,
+            "SKIN": 31.496,
+            "POWER_AMPLIFIER": 31.178,
+            "NPU": 35.243
+          }
+        },
+        "thermal_after": {
+          "status": 0,
+          "celsius": {
+            "CPU": 34.876,
+            "GPU": 34.876,
+            "BATTERY": 26.3,
+            "SKIN": 31.231,
+            "POWER_AMPLIFIER": 30.964,
+            "NPU": 34.876
+          }
+        },
+        "quality_vs_cpu_native": {
+          "reference": "resnet-8-b8-cpu-fp32-r1",
+          "weight_delta_squared_sum": 1.8360286169729713e-13,
+          "reference_weight_squared_sum": 343.4641135619074,
+          "relative_l2": 2.31205967662484e-08,
+          "max_absolute_loss_error": 4.76837158203125e-07,
+          "loss_pass": true,
+          "first_loss_violation_update": null,
+          "weights_pass": true
+        }
+      }
+    ]
+  },
+  {
+    "batch": 16,
+    "cpu_native": {
+      "jax_version": "0.6.1",
+      "device": "cpu",
+      "model": "resnet-8",
+      "platform": "cpu",
+      "precision": "fp32",
+      "batch": 16,
+      "steps": 24,
+      "seed": 47,
+      "learning_rate": 0.01,
+      "parameters": 77360,
+      "standard_conv": "native",
+      "training_indices_sha256": "e4f5b8e9eaef9a27840238081638769372b3af7241acb45ff5321bb7081635f1",
+      "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+      "training_compile": {
+        "trace_and_lower_s": 0.3357902300012938,
+        "compile_and_load_s": 1.4160295389992825
+      },
+      "evaluation_compile": {
+        "trace_and_lower_s": 0.12665315400226973,
+        "compile_and_load_s": 0.47155299999940326
+      },
+      "train_s": 1.9807854620012222,
+      "examples_per_s": 193.86248908149705,
+      "training_loss": [
+        2.3063971996307373,
+        2.375143051147461,
+        2.2937190532684326,
+        2.3494415283203125,
+        2.3299243450164795,
+        2.3756461143493652,
+        2.3302817344665527,
+        2.2421977519989014,
+        2.301939010620117,
+        2.26320219039917,
+        2.3560500144958496,
+        2.2340922355651855,
+        2.3157029151916504,
+        2.3093788623809814,
+        2.2596487998962402,
+        2.3027031421661377,
+        2.3176586627960205,
+        2.342102289199829,
+        2.3295111656188965,
+        2.2998239994049072,
+        2.315688133239746,
+        2.299307346343994,
+        2.2854080200195312,
+        2.2710702419281006
+      ],
+      "validation": {
+        "examples": 128,
+        "loss": 2.2888875752687454,
+        "correct": 19,
+        "accuracy": 0.1484375
+      },
+      "at_training_end": {
+        "python_bytes": {
+          "VmHWM": 261206016,
+          "VmRSS": 261206016
+        },
+        "worker_bytes": null
+      },
+      "at_evaluation_end": {
+        "python_bytes": {
+          "VmHWM": 270585856,
+          "VmRSS": 270585856
+        },
+        "worker_bytes": null
+      },
+      "label": "resnet-8-b16-cpu-fp32-r1",
+      "round": 1,
+      "thermal_before": {
+        "status": 0,
+        "celsius": {
+          "CPU": 29.021,
+          "GPU": 29.021,
+          "BATTERY": 24.7,
+          "SKIN": 27.676,
+          "POWER_AMPLIFIER": 27.628,
+          "NPU": 29.021
+        }
+      },
+      "thermal_after": {
+        "status": 0,
+        "celsius": {
+          "CPU": 33.913,
+          "GPU": 33.913,
+          "BATTERY": 24.7,
+          "SKIN": 28.007,
+          "POWER_AMPLIFIER": 27.819,
+          "NPU": 33.913
+        }
+      },
+      "iree_allocator": null
+    },
+    "im2col": [
+      {
+        "jax_version": "0.6.1",
+        "device": "cpu",
+        "model": "resnet-8",
+        "platform": "cpu",
+        "precision": "fp32",
+        "batch": 16,
+        "steps": 24,
+        "seed": 47,
+        "learning_rate": 0.01,
+        "parameters": 77360,
+        "standard_conv": "im2col",
+        "training_indices_sha256": "e4f5b8e9eaef9a27840238081638769372b3af7241acb45ff5321bb7081635f1",
+        "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+        "training_compile": {
+          "trace_and_lower_s": 0.456881923993933,
+          "compile_and_load_s": 2.3376613080035895
+        },
+        "evaluation_compile": {
+          "trace_and_lower_s": 0.17249969199474435,
+          "compile_and_load_s": 1.7482350000063889
+        },
+        "train_s": 3.811913308003568,
+        "examples_per_s": 100.73681350353536,
+        "training_loss": [
+          2.3063971996307373,
+          2.375143051147461,
+          2.2937190532684326,
+          2.3494415283203125,
+          2.3299243450164795,
+          2.3756461143493652,
+          2.3302812576293945,
+          2.2421977519989014,
+          2.301939010620117,
+          2.26320219039917,
+          2.3560500144958496,
+          2.2340924739837646,
+          2.3157029151916504,
+          2.3093788623809814,
+          2.2596487998962402,
+          2.3027031421661377,
+          2.3176589012145996,
+          2.342102527618408,
+          2.3295109272003174,
+          2.2998242378234863,
+          2.315688133239746,
+          2.299307346343994,
+          2.2854080200195312,
+          2.2710702419281006
+        ],
+        "validation": {
+          "examples": 128,
+          "loss": 2.2888875603675842,
+          "correct": 19,
+          "accuracy": 0.1484375
+        },
+        "at_training_end": {
+          "python_bytes": {
+            "VmHWM": 286826496,
+            "VmRSS": 273575936
+          },
+          "worker_bytes": null
+        },
+        "at_evaluation_end": {
+          "python_bytes": {
+            "VmHWM": 286826496,
+            "VmRSS": 271646720
+          },
+          "worker_bytes": null
+        },
+        "case": "cpu-im2col",
+        "label": "cpu-im2col-b16-s24-r1",
+        "repeat": 1,
+        "thermal_before": {
+          "status": 0,
+          "celsius": {
+            "CPU": 33.424,
+            "GPU": 33.424,
+            "BATTERY": 26.3,
+            "SKIN": 31.231,
+            "POWER_AMPLIFIER": 30.964,
+            "NPU": 33.424
+          }
+        },
+        "thermal_after": {
+          "status": 0,
+          "celsius": {
+            "CPU": 37.093,
+            "GPU": 37.093,
+            "BATTERY": 26.35,
+            "SKIN": 31.548,
+            "POWER_AMPLIFIER": 31.231,
+            "NPU": 37.093
+          }
+        },
+        "quality_vs_cpu_native": {
+          "reference": "resnet-8-b16-cpu-fp32-r1",
+          "weight_delta_squared_sum": 5.479124973192313e-14,
+          "reference_weight_squared_sum": 343.53728365875475,
+          "relative_l2": 1.2628991312324778e-08,
+          "max_absolute_loss_error": 4.76837158203125e-07,
+          "loss_pass": true,
+          "first_loss_violation_update": null,
+          "weights_pass": true
+        }
+      },
+      {
+        "jax_version": "0.6.1",
+        "device": "Mali-G57 MC2",
+        "model": "resnet-8",
+        "platform": "mali",
+        "precision": "fp32",
+        "batch": 16,
+        "steps": 24,
+        "seed": 47,
+        "learning_rate": 0.01,
+        "parameters": 77360,
+        "standard_conv": "im2col",
+        "training_indices_sha256": "e4f5b8e9eaef9a27840238081638769372b3af7241acb45ff5321bb7081635f1",
+        "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+        "training_compile": {
+          "trace_and_lower_s": 0.4521005389979109,
+          "compile_and_load_s": 25.339930693997303
+        },
+        "evaluation_compile": {
+          "trace_and_lower_s": 0.17267138398892712,
+          "compile_and_load_s": 12.29409469300299
+        },
+        "train_s": 6.164848924003309,
+        "examples_per_s": 62.28863103276818,
+        "training_loss": [
+          2.306396961212158,
+          2.375142812728882,
+          2.2937190532684326,
+          2.3494415283203125,
+          2.3299243450164795,
+          2.3756463527679443,
+          2.3302814960479736,
+          2.2421977519989014,
+          2.301939010620117,
+          2.26320219039917,
+          2.3560500144958496,
+          2.2340924739837646,
+          2.3157033920288086,
+          2.3093788623809814,
+          2.2596490383148193,
+          2.3027031421661377,
+          2.3176589012145996,
+          2.342102289199829,
+          2.3295109272003174,
+          2.2998242378234863,
+          2.315688133239746,
+          2.2993075847625732,
+          2.2854082584381104,
+          2.2710702419281006
+        ],
+        "validation": {
+          "examples": 128,
+          "loss": 2.2888875603675842,
+          "correct": 19,
+          "accuracy": 0.1484375
+        },
+        "at_training_end": {
+          "python_bytes": {
+            "VmHWM": 136962048,
+            "VmRSS": 136929280
+          },
+          "worker_bytes": {
+            "VmHWM": 112738304,
+            "VmRSS": 112508928
+          }
+        },
+        "at_evaluation_end": {
+          "python_bytes": {
+            "VmHWM": 144658432,
+            "VmRSS": 140341248
+          },
+          "worker_bytes": {
+            "VmHWM": 112738304,
+            "VmRSS": 75378688
+          }
+        },
+        "case": "mali-im2col",
+        "label": "mali-im2col-b16-s24-r1",
+        "repeat": 1,
+        "thermal_before": {
+          "status": 0,
+          "celsius": {
+            "CPU": 37.093,
+            "GPU": 37.093,
+            "BATTERY": 26.375,
+            "SKIN": 31.548,
+            "POWER_AMPLIFIER": 31.231,
+            "NPU": 37.093
+          }
+        },
+        "thermal_after": {
+          "status": 0,
+          "celsius": {
+            "CPU": 34.815,
+            "GPU": 34.815,
+            "BATTERY": 26.375,
+            "SKIN": 31.231,
+            "POWER_AMPLIFIER": 30.964,
+            "NPU": 34.815
+          }
+        },
+        "quality_vs_cpu_native": {
+          "reference": "resnet-8-b16-cpu-fp32-r1",
+          "weight_delta_squared_sum": 2.2244324858392522e-13,
+          "reference_weight_squared_sum": 343.53728365875475,
+          "relative_l2": 2.54461847361583e-08,
+          "max_absolute_loss_error": 4.76837158203125e-07,
+          "loss_pass": true,
+          "first_loss_violation_update": null,
+          "weights_pass": true
+        }
+      }
+    ]
+  }
+]

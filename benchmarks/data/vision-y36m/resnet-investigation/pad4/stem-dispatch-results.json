@@ -1,0 +1,127 @@
+{
+  "source": "stem-probe.txt",
+  "checks": [
+    {
+      "width": 27,
+      "max_abs_error": 3.24249267578125e-05,
+      "shape_mnk": [
+        16,
+        27,
+        16384
+      ]
+    },
+    {
+      "width": 36,
+      "max_abs_error": 3.24249267578125e-05,
+      "shape_mnk": [
+        16,
+        36,
+        16384
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "n": 27,
+      "repeat": 1,
+      "dispatch": "main_dispatch_0_matmul_16x27x16384_f32",
+      "gpu_ns": 125601544,
+      "wall_ns": 130823693
+    },
+    {
+      "n": 36,
+      "repeat": 1,
+      "dispatch": "main_dispatch_0_matmul_16x36x16384_f32",
+      "gpu_ns": 4449616,
+      "wall_ns": 9482461
+    },
+    {
+      "n": 36,
+      "repeat": 2,
+      "dispatch": "main_dispatch_0_matmul_16x36x16384_f32",
+      "gpu_ns": 4398693,
+      "wall_ns": 10014231
+    },
+    {
+      "n": 27,
+      "repeat": 2,
+      "dispatch": "main_dispatch_0_matmul_16x27x16384_f32",
+      "gpu_ns": 123896083,
+      "wall_ns": 129186077
+    },
+    {
+      "n": 27,
+      "repeat": 3,
+      "dispatch": "main_dispatch_0_matmul_16x27x16384_f32",
+      "gpu_ns": 123810698,
+      "wall_ns": 130256308
+    },
+    {
+      "n": 36,
+      "repeat": 3,
+      "dispatch": "main_dispatch_0_matmul_16x36x16384_f32",
+      "gpu_ns": 4476923,
+      "wall_ns": 11978769
+    },
+    {
+      "n": 36,
+      "repeat": 4,
+      "dispatch": "main_dispatch_0_matmul_16x36x16384_f32",
+      "gpu_ns": 4399077,
+      "wall_ns": 10490770
+    },
+    {
+      "n": 27,
+      "repeat": 4,
+      "dispatch": "main_dispatch_0_matmul_16x27x16384_f32",
+      "gpu_ns": 123768236,
+      "wall_ns": 131914154
+    },
+    {
+      "n": 27,
+      "repeat": 5,
+      "dispatch": "main_dispatch_0_matmul_16x27x16384_f32",
+      "gpu_ns": 123722083,
+      "wall_ns": 131300923
+    },
+    {
+      "n": 36,
+      "repeat": 5,
+      "dispatch": "main_dispatch_0_matmul_16x36x16384_f32",
+      "gpu_ns": 4444923,
+      "wall_ns": 10679692
+    },
+    {
+      "n": 36,
+      "repeat": 6,
+      "dispatch": "main_dispatch_0_matmul_16x36x16384_f32",
+      "gpu_ns": 4403077,
+      "wall_ns": 11796615
+    },
+    {
+      "n": 27,
+      "repeat": 6,
+      "dispatch": "main_dispatch_0_matmul_16x27x16384_f32",
+      "gpu_ns": 123803083,
+      "wall_ns": 131690692
+    },
+    {
+      "n": 27,
+      "repeat": 7,
+      "dispatch": "main_dispatch_0_matmul_16x27x16384_f32",
+      "gpu_ns": 122460006,
+      "wall_ns": 130608846
+    },
+    {
+      "n": 36,
+      "repeat": 7,
+      "dispatch": "main_dispatch_0_matmul_16x36x16384_f32",
+      "gpu_ns": 4441154,
+      "wall_ns": 11803307
+    }
+  ],
+  "median_gpu_ns": {
+    "27": 123803083,
+    "36": 4441154
+  }
+}

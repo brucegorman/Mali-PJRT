@@ -1,0 +1,82 @@
+{
+  "compile_phase": "executable-configurations",
+  "target": "mali-g57",
+  "iree_revision": "e4a3b0405d7d23554da26403658d0e8c3c5ecf25",
+  "input_sha256": "531027b93a81595ddcc6fc0254e93759046f4c522e3bc58d972dee3eb2fbf2d8",
+  "phase_output_sha256": "80e76478d0cc1108d569575e34549f8bb029d06572cba342805d8c9433bf45e8",
+  "dispatches": {
+    "11": {
+      "dispatch": "main_dispatch_11_matmul_16384x16x27_f32",
+      "pipeline": "SPIRVBaseVectorize",
+      "workgroup_size": [
+        4,
+        4,
+        1
+      ],
+      "tile_sizes": [
+        [
+          4,
+          16
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "translation_ir": "func.func @main_dispatch_11_matmul_16384x16x27_f32() attributes {translation_info = #iree_codegen.translation_info<pipeline = SPIRVBaseVectorize workgroup_size = [4, 4, 1]>} {",
+      "contraction_ir": "%7 = linalg.generic {indexing_maps = [affine_map<(d0, d1, d2) -> (d0, d2)>, affine_map<(d0, d1, d2) -> (d2, d1)>, affine_map<(d0, d1, d2) -> (d0, d1)>], iterator_types = [\"parallel\", \"parallel\", \"reduction\"]} ins(%3, %4 : tensor<16384x27xf32>, tensor<27x16xf32>) outs(%6 : tensor<16384x16xf32>) attrs =  {lowering_config = #iree_codegen.lowering_config<tile_sizes = [[4, 16], [1, 4], [0, 0, 3]]>} {"
+    },
+    "164": {
+      "dispatch": "main_dispatch_164_matmul_16x144x16384_f32",
+      "pipeline": "SPIRVBaseVectorize",
+      "workgroup_size": [
+        4,
+        4,
+        1
+      ],
+      "tile_sizes": [
+        [
+          16,
+          16
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      "translation_ir": "func.func @main_dispatch_164_matmul_16x144x16384_f32() attributes {translation_info = #iree_codegen.translation_info<pipeline = SPIRVBaseVectorize workgroup_size = [4, 4, 1]>} {",
+      "contraction_ir": "%15 = linalg.generic {indexing_maps = [affine_map<(d0, d1, d2) -> (d2, d0)>, affine_map<(d0, d1, d2) -> (d2, d1)>, affine_map<(d0, d1, d2) -> (d0, d1)>], iterator_types = [\"parallel\", \"parallel\", \"reduction\"]} ins(%10, %11 : tensor<16384x16xf32>, tensor<16384x144xf32>) outs(%14 : tensor<16x144xf32>) attrs =  {lowering_config = #iree_codegen.lowering_config<tile_sizes = [[16, 16], [4, 4], [0, 0, 4]]>} {"
+    },
+    "192": {
+      "dispatch": "main_dispatch_192_matmul_16x27x16384_f32",
+      "pipeline": "SPIRVBaseDistribute",
+      "workgroup_size": [
+        1,
+        16,
+        1
+      ],
+      "tile_sizes": [
+        [
+          16,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "translation_ir": "func.func @main_dispatch_192_matmul_16x27x16384_f32() attributes {translation_info = #iree_codegen.translation_info<pipeline = SPIRVBaseDistribute workgroup_size = [1, 16, 1]>} {",
+      "contraction_ir": "%8 = linalg.generic {indexing_maps = [affine_map<(d0, d1, d2) -> (d2, d0)>, affine_map<(d0, d1, d2) -> (d2, d1)>, affine_map<(d0, d1, d2) -> (d0, d1)>], iterator_types = [\"parallel\", \"parallel\", \"reduction\"]} ins(%3, %4 : tensor<16384x16xf32>, tensor<16384x27xf32>) outs(%7 : tensor<16x27xf32>) attrs =  {lowering_config = #iree_codegen.lowering_config<tile_sizes = [[16, 1], [1, 1]]>} {"
+    }
+  }
+}
