@@ -2,6 +2,12 @@
 
 The default test device is the vivo Y36m with Mali-G57 MC2, Android 13, and Vulkan 1.1.177. Record the trigger, observed behavior, and verification for each issue alongside the relevant changes.
 
+## Vulkan allocator statistics missed native buffer frees
+
+- Repeated native Vulkan allocations in the pinned IREE build increase `device_bytes_peak` even when prior buffers have been freed. At fixed batch 16 FP32, 24 updates gave 647.82 MiB and 225 updates gave 5,625.83 MiB in the old counter. The approximately 24.77 MiB per extra update follows from subtracting the one-update counter and dividing by the update difference. The compiler schedules a similarly sized transient arena once per training step. [Original update-budget measurements](../benchmarks/data/vision-y36m/vit-sweep/memory-steps.json) · [Transient allocation records](../benchmarks/data/vision-y36m/vit-sweep/allocation-plan.json)
+- `iree_hal_buffer_recycle` enters allocator deallocation only when `pooling_allocator` is set. An ordinary native buffer uses its release callback, which calls `vkFreeMemory` without calling `iree_hal_allocator_statistics_record_free`. The allocator's high-water mark subtracts recorded frees, so missing records make the counter accumulate released allocations. [Pinned-source audit](../benchmarks/data/vision-y36m/vit-sweep/ALLOCATOR.md)
+- Reports label the original counter as accounting data. Actual live device-memory peaks have yet to be measured. A useful regression will hold the graph fixed, vary the update budget and cross-check corrected HAL counts against a Vulkan allocation/free ledger. [Measurement status](../benchmarks/data/vision-y36m/vit-sweep/followup/README.md#live-memory)
+
 ## The bundled IREE linker could not start on Android
 
 - The vision training graph contains constant expressions that IREE evaluates at compile time using its embedded LLVM CPU backend. `iree-compile` invoked `iree-lld` and failed with `No such file or directory` even though the binary was present. The ELF interpreter named by the wheel is absent on Android.

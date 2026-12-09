@@ -15,6 +15,6 @@ At batch 8 the unchanged native CPU convolution fell from 180.89 images/s in rou
 
 - dX accounts for 42.7% of the pad4 GPU time, including the col2im folding work. The effect of reading the transposed weights (`Wᵀ`) in ResNet dX remains unverified. [Pad4 dispatch table](pad4/dispatch16-im2col-pad4.md)
 - dW still has long reductions, including length 16,384 at batch 16. Split-K remains to be evaluated as a way to parallelize those reductions. [Pad4 dispatch table](pad4/dispatch16-im2col-pad4.md)
-- The gap between synchronized wall time and summed GPU timestamps was 13.9 ms over 78 dispatches in round 1 and 34.1 ms over 194 dispatches with pad4. Dividing each gap by its dispatch count gives about 0.18 ms per dispatch in both profiles. That quotient averages the unaccounted wall time, which includes synchronization and other overhead. A fixed per-dispatch cost remains to be isolated. [Round 1 timestamps](dispatch16.md) · [Pad4 timestamps](pad4/dispatch16-im2col-pad4.md)
+- The per-dispatch profiles left 13.9 ms outside the summed intervals for the ungrouped graph and 34.1 ms with pad4, computed as median synchronized wall time minus median summed GPU intervals. Those gaps combine host work, GPU work outside the measured intervals and instrumentation. The whole-pair calibration and measured microbenchmark slopes are reported separately. [Round 1 timestamps](dispatch16.md) · [Pad4 timestamps](pad4/dispatch16-im2col-pad4.md) · [Timestamp calibration](../vit-sweep/followup/README.md#timestamp-calibration)
 
 [Reproduction commands](REPRODUCE.md)

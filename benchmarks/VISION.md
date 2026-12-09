@@ -21,11 +21,11 @@ These are small CIFAR variants. The CNNs use no batch normalization and lower 1�
 
 ## Memory accounting on unified memory
 
-`device_bytes_peak` and `host_bytes_peak` are the separate byte high-water marks reported by the IREE Vulkan HAL allocator from worker creation through disposal of the trial's client. This includes the preparation, warm-up, resident inputs, training and validation allocations seen by that allocator. Each category can peak at a different time. The counters describe the allocator's accounting and exclude allocations outside it. CPU trials have no Vulkan allocator counter.
+`device_bytes_peak` and `host_bytes_peak` are fields from the IREE Vulkan HAL allocator accounting from worker creation through disposal of the trial's client. The pinned native Vulkan release path frees buffers without decrementing those statistics. In the original runs `device_bytes_peak` can therefore accumulate bytes from already-released buffers and cannot represent live peak memory. Actual live peaks have yet to be measured. [Allocator accounting bug](../pjrt/BUGS.md#vulkan-allocator-statistics-missed-native-buffer-frees)
 
 The trial also records `VmHWM` and `VmRSS` from `/proc/<pid>/status` for the Python process and for the GPU worker. `VmHWM` is the process's lifetime peak resident set through the sample. `VmRSS` is the resident set at the sample. Training and validation end samples are recorded separately. The Python process's values exclude the separate IREE compiler process. GPU allocations can be missing from RSS or shared with another process, so the worker's RSS, Python's RSS and allocator counters should be read independently.
 
-The three-step MLP probe reported IREE device and host allocation peaks of **136.82 MiB** and **4.38 MiB**. The worker's `/proc` RSS peak was **92.99 MiB**. `dumpsys meminfo` reported **9.10 MiB** of worker `Graphics` at the final sample. Its graphics entry is a driver-attributed snapshot. The three measurements account for different things and have different timing scopes. [MLP probe source](vision_memory_probe.py) · [Raw measurements](data/vision-y36m/memory-pilot.json)
+The three-step MLP probe reported IREE accounting values of **136.82 MiB** for device and **4.38 MiB** for host allocations. Released native buffers can remain in those totals. The worker's `/proc` RSS peak was **92.99 MiB**. `dumpsys meminfo` reported **9.10 MiB** of worker `Graphics` at the final sample. Its graphics entry is a driver-attributed snapshot. [MLP probe source](vision_memory_probe.py) · [Raw measurements](data/vision-y36m/memory-pilot.json) · [Allocator accounting bug](../pjrt/BUGS.md#vulkan-allocator-statistics-missed-native-buffer-frees)
 
 ## First sweep results
 
@@ -44,7 +44,7 @@ The two throughput columns show each device's fastest eligible configuration in 
 
 Tiny ViT's fastest CPU configuration at batch 16 was mixed at 4.718 s compared with 5.239 s in FP32. The fastest Mali configuration was mixed at 1.446 s. The best-to-best ratio was 3.26.
 
-Across the measured shapes, on-device training compile and load ranged from 0.93 to 3.58 s on CPU and 14.02 to 31.55 s on Mali. The Mali IREE device allocation high-water mark ranged from 97.9 to 647.8 MiB. At training end the Mali worker's process RSS high-water mark ranged from 56.7 to 88.0 MiB. The CPU Python process's corresponding range was 200.2 to 272.3 MiB. Compile, evaluation and raw memory values for each run are in the [trial records](data/vision-y36m/sweep-results.json).
+Across the measured shapes, on-device training compile and load ranged from 0.93 to 3.58 s on CPU and 14.02 to 31.55 s on Mali. The Mali IREE device counter ranged from 97.9 to 647.8 MiB and includes allocations that may already have been released. At training end the Mali worker's process RSS high-water mark ranged from 56.7 to 88.0 MiB. The CPU Python process's corresponding range was 200.2 to 272.3 MiB. [Trial records](data/vision-y36m/sweep-results.json) · [Allocator accounting bug](../pjrt/BUGS.md#vulkan-allocator-statistics-missed-native-buffer-frees)
 
 All loss and parameter checks passed. The largest per-update loss error against the CPU FP32 reference was 0.007753. The maximum against the CPU at matching precision was 3.695e-05 for Mali FP32 and 0.003213 for Mali mixed. The largest relative L2 error in final parameters against CPU FP32 was 0.0007274. The table gives the held-out top-1 count and mean cross-entropy after 24 updates for the fastest eligible configurations.
 
