@@ -26,10 +26,16 @@ def losses(logits, labels):
     return -jnp.sum(jax.nn.log_softmax(logits) * jax.nn.one_hot(labels, 10), axis=-1)
 
 
-def compile_function(function, *operands):
+def compile_function(function, *operands, stablehlo=None, conv_free=False):
     start = time.perf_counter()
     lowered = jax.jit(function).lower(*operands)
     lower_s = time.perf_counter() - start
+    if stablehlo is not None or conv_free:
+        text = lowered.as_text()
+        if conv_free and "stablehlo.convolution" in text:
+            raise RuntimeError("The im2col graph contains a StableHLO convolution")
+        if stablehlo is not None:
+            stablehlo.write_text(text, encoding="utf-8")
     start = time.perf_counter()
     compiled = lowered.compile()
     return compiled, {"trace_and_lower_s": lower_s, "compile_and_load_s": time.perf_counter() - start}
@@ -52,7 +58,7 @@ def run(args):
     device, = jax.devices(args.platform)
     dtype = jnp.float32 if args.precision == "fp32" else jnp.float16
     split_standard = args.platform == "mali" and args.model != "tiny-vit"
-    initial = parameters(args.model, args.seed)
+    initial = parameters(args.model, args.seed, resnet_pad_stem=args.resnet_pad_stem)
     offsets = np.cumsum([0, *(p.size for p in initial)]).tolist()
     flat = np.concatenate([p.ravel() for p in initial])
     state = jax.device_put((flat, np.zeros_like(flat)), device)
@@ -67,7 +73,7 @@ def run(args):
     def forward(p, x):
         weights = tuple(p[start:stop].reshape(w.shape)
                         for w, start, stop in zip(initial, offsets[:-1], offsets[1:], strict=True))
-        return predict(args.model, weights, x, dtype, split_standard)
+        return predict(args.model, weights, x, dtype, split_standard, im2col=args.resnet_im2col)
 
     def step(current, x, y):
         p, momentum = current
@@ -76,14 +82,20 @@ def run(args):
         return (p - args.learning_rate * momentum, momentum), value
 
     print(f"Compiling {args.model} {args.platform} {args.precision} batch={args.batch}", flush=True)
-    train, train_compile = compile_function(step, state, *batches[0])
+    train, train_compile = compile_function(step, state, *batches[0], stablehlo=args.stablehlo,
+                                            conv_free=args.resnet_im2col)
     print(f"Training compilation: {json.dumps(train_compile)}", flush=True)
     jax.block_until_ready(train(state, *batches[0]))
 
     trajectory = []
     start = time.perf_counter()
-    for x, y in batches:
+    for index, (x, y) in enumerate(batches, 1):
+        if args.profile_dispatches:
+            print(f"RESNET_BEGIN {index}", flush=True)
+            step_start = time.perf_counter_ns()
         state, loss = jax.block_until_ready(train(state, x, y))
+        if args.profile_dispatches:
+            print(f"RESNET_END {index} {time.perf_counter_ns() - step_start}", flush=True)
         trajectory.append(loss)
     train_s = time.perf_counter() - start
     train_memory = memory()
@@ -115,7 +127,8 @@ def run(args):
         "jax_version": jax.__version__, "device": device.device_kind, "model": args.model,
         "platform": args.platform, "precision": args.precision, "batch": args.batch, "steps": args.steps,
         "seed": args.seed, "learning_rate": args.learning_rate, "parameters": int(weights.size),
-        "standard_conv": ("output-channel-split" if split_standard else "native") if args.model != "tiny-vit" else None,
+        "standard_conv": ("im2col-pad4" if args.resnet_pad_stem else "im2col") if args.resnet_im2col else (
+            ("output-channel-split" if split_standard else "native") if args.model != "tiny-vit" else None),
         "training_indices_sha256": hashlib.sha256(training_indices.astype("<i4").tobytes()).hexdigest(),
         "validation_indices_sha256": hashlib.sha256(eval_indices.astype("<i4").tobytes()).hexdigest(),
         "training_compile": train_compile, "evaluation_compile": eval_compile,
@@ -141,9 +154,17 @@ def main():
     parser.add_argument("--eval-batch", type=int, default=8)
     parser.add_argument("--seed", type=int, default=47)
     parser.add_argument("--learning-rate", type=float, default=0.01)
+    parser.add_argument("--resnet-im2col", action="store_true", help="Lower the ResNet-8 spatial convolutions to matmul")
+    parser.add_argument("--resnet-pad-stem", action="store_true", help="Append an all-zero fourth stem channel to ResNet im2col")
+    parser.add_argument("--stablehlo", type=Path, help="Export the training StableHLO before compilation")
+    parser.add_argument("--profile-dispatches", action="store_true", help="Mark updates for the Vulkan timestamp worker")
     args = parser.parse_args()
     if min(args.steps, args.batch, args.eval_examples, args.eval_batch) < 1 or args.eval_examples % args.eval_batch:
         parser.error("Batch and step counts must be positive; evaluation examples must be a multiple of eval batch")
+    if args.resnet_im2col and args.model != "resnet-8":
+        parser.error("--resnet-im2col requires resnet-8")
+    if args.resnet_pad_stem and not args.resnet_im2col:
+        parser.error("--resnet-pad-stem requires --resnet-im2col")
     run(args)
 
 

@@ -31,6 +31,23 @@ def conv(x, w, dtype, *, stride=1, groups=1, split_standard=False):
     return y.astype(jnp.float32)
 
 
+def im2col_conv(x, w, dtype, *, stride=1):
+    batch, height, width, channels = x.shape
+    out_h = (height + stride - 1) // stride
+    out_w = (width + stride - 1) // stride
+    pad_h = max((out_h - 1) * stride + 3 - height, 0)
+    pad_w = max((out_w - 1) * stride + 3 - width, 0)
+    padded = jax.lax.pad(x, jnp.zeros((), x.dtype), ((0, 0, 0),
+                         (pad_h // 2, pad_h - pad_h // 2, 0),
+                         (pad_w // 2, pad_w - pad_w // 2, 0), (0, 0, 0)))
+    patches = [jax.lax.slice(padded, (0, h, v, 0),
+                             (batch, h + (out_h - 1) * stride + 1, v + (out_w - 1) * stride + 1, channels),
+                             (1, stride, stride, 1))
+               for h in range(3) for v in range(3)]
+    columns = jnp.concatenate(patches, axis=-1).reshape(batch * out_h * out_w, 9 * channels)
+    return dot(columns, w.reshape(9 * channels, w.shape[-1]), dtype).reshape(batch, out_h, out_w, w.shape[-1])
+
+
 def normalize(x):
     centered = x - x.mean(axis=-1, keepdims=True)
     return centered * jax.lax.rsqrt(jnp.mean(jnp.square(centered), axis=-1, keepdims=True) + 1e-5)
@@ -72,14 +89,21 @@ def mobile_net(weights, images, dtype, split_standard):
     return dot(x.mean(axis=(1, 2)), weights[-1], dtype)
 
 
-def resnet(weights, images, dtype, split_standard):
-    x = jax.nn.relu(conv(images, weights[0], dtype, split_standard=split_standard))
+def resnet(weights, images, dtype, split_standard, *, im2col=False):
+    def spatial(x, w, stride=1):
+        if im2col:
+            return im2col_conv(x, w, dtype, stride=stride)
+        return conv(x, w, dtype, stride=stride, split_standard=split_standard)
+
+    if im2col and weights[0].shape[2] == 4:
+        images = jax.lax.pad(images, jnp.zeros((), images.dtype), ((0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 1, 0)))
+    x = jax.nn.relu(spatial(images, weights[0]))
     i = 1
     for stage, _ in enumerate(RESNET_WIDTHS):
         stride = 1 if stage == 0 else 2
         shortcut = x if stride == 1 else conv(x, weights[i + 2], dtype, stride=stride)
-        y = jax.nn.relu(conv(x, weights[i], dtype, stride=stride, split_standard=split_standard))
-        y = conv(y, weights[i + 1], dtype, split_standard=split_standard)
+        y = jax.nn.relu(spatial(x, weights[i], stride))
+        y = spatial(y, weights[i + 1])
         x = jax.nn.relu(shortcut + y)
         i += 2 if stride == 1 else 3
     return dot(x.mean(axis=(1, 2)), weights[-1], dtype)
@@ -110,20 +134,24 @@ def parameter_shapes(model):
     raise ValueError(f"Unknown model: {model}")
 
 
-def parameters(model, seed):
+def parameters(model, seed, *, resnet_pad_stem=False):
     rng = np.random.default_rng(seed)
     params = []
     for i, shape in enumerate(parameter_shapes(model)):
         fan_in = math.prod(shape[:-1])
         scale = 0.02 if model == "tiny-vit" and i == 1 else math.sqrt(1 / fan_in)
         params.append(rng.standard_normal(shape, dtype=np.float32) * np.float32(scale))
+    if resnet_pad_stem:
+        if model != "resnet-8":
+            raise ValueError("Stem channel padding applies only to ResNet-8")
+        params[0] = np.pad(params[0], ((0, 0), (0, 0), (0, 1), (0, 0)))
     return tuple(params)
 
 
-def predict(model, weights, pixels, dtype, split_standard):
+def predict(model, weights, pixels, dtype, split_standard, *, im2col=False):
     images = pixels.astype(jnp.float32) * (2 / 255) - 1
     if model == "tiny-vit":
         return tiny_vit(weights, images, dtype)
     if model == "mobilenet-v2-small":
         return mobile_net(weights, images, dtype, split_standard)
-    return resnet(weights, images, dtype, split_standard)
+    return resnet(weights, images, dtype, split_standard, im2col=im2col)
