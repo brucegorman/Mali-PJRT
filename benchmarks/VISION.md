@@ -64,13 +64,15 @@ All loss and parameter checks passed. The largest per-update loss error against 
 
 ## ResNet-8 compiler fallback
 
-The original sweep ran ResNet-8 on Mali with the split-convolution workaround at every 3×3 layer. Its throughput fell from 5.88 to 4.59 images/s as batch grew from 2 to 16. These timings characterize that implementation. Ordinary ungrouped ResNet-8 training on Mali still needs an end-to-end measurement with a repaired input conversion.
+The original sweep ran ResNet-8 on Mali with the split-convolution workaround at every 3×3 layer. Its throughput fell from 5.88 to 4.59 images/s as batch grew from 2 to 16.
 
 | Batch | CPU native convolution, images/s | Mali split convolution, images/s |
 |---|---:|---:|
 | 2 | 86.53 | 5.88 |
 | 8 | 163.38 | 5.15 |
 | 16 | 193.86 | 4.59 |
+
+The ResNet-8 Mali results from the first sweep use split convolution. At batch 16, FP32 training went from **4.59 images/s** with split convolution to **44.47** with an explicit ungrouped import, **62.30** with im2col, and **137.22** with im2col-pad4. The first two figures come from 24-update measurements. The im2col figures are medians of three rotating trials with timing windows of at least 10 seconds. Pad4 reached **0.719×** the native-convolution CPU baseline in the same campaign. [ResNet investigation](data/vision-y36m/resnet-investigation/README.md)
 
 ### Convolution path isolation
 
@@ -82,7 +84,7 @@ On the same Y36m, the probe measures one FP32 ResNet-8 layer with NHWC input `ba
 | 8 | 131.90 | 11.21 | 11.77× | 10.66× |
 | 16 | 252.55 | 16.25 | 15.54× | 17.41× |
 
-At batch 16 the Flow IR shows two extra copy dispatches in the split graph to construct the duplicated input. The split contraction also has an explicit group iteration and loads a `16 × 34 × 34 × 2 × 16` activation tensor, with eight output channels per group. The ungrouped contraction reads a `16 × 34 × 34 × 16` activation tensor and produces all 16 output channels. With padding and duplication prepared outside the timed graph, both modules execute a single convolution dispatch. In that comparison the split path takes **252.33 ms** and the ungrouped path takes **14.50 ms** at batch 16. The persistent gap isolates the grouped contraction path and its input representation from the copy dispatches. The split forward probe processes more images per second at batch 16 than at batch 2. The decrease in whole-model training throughput calls for separate measurements of the backward and combined graphs.
+At batch 16 the Flow IR shows two extra copy dispatches in the split graph to construct the duplicated input. The split contraction also has an explicit group iteration and loads a `16 × 34 × 34 × 2 × 16` activation tensor, with eight output channels per group. The ungrouped contraction reads a `16 × 34 × 34 × 16` activation tensor and produces all 16 output channels. With padding and duplication prepared outside the timed graph, both modules execute a single convolution dispatch. In that comparison the split path takes **252.33 ms** and the ungrouped path takes **14.50 ms** at batch 16. The persistent gap isolates the grouped contraction path and its input representation from the copy dispatches. Separate profiling identifies structural-zero work in dX and long reductions in dW. [Full training dispatch profile](data/vision-y36m/resnet-investigation/dispatch16.md)
 
 ## Reproduce on Android
 
