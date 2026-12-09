@@ -73,7 +73,8 @@ def run(args):
     def forward(p, x):
         weights = tuple(p[start:stop].reshape(w.shape)
                         for w, start, stop in zip(initial, offsets[:-1], offsets[1:], strict=True))
-        return predict(args.model, weights, x, dtype, split_standard, im2col=args.resnet_im2col)
+        return predict(args.model, weights, x, dtype, split_standard,
+                       im2col=args.resnet_im2col, vit_pack_dx=args.vit_pack_dx)
 
     def step(current, x, y):
         p, momentum = current
@@ -129,6 +130,7 @@ def run(args):
         "seed": args.seed, "learning_rate": args.learning_rate, "parameters": int(weights.size),
         "standard_conv": ("im2col-pad4" if args.resnet_pad_stem else "im2col") if args.resnet_im2col else (
             ("output-channel-split" if split_standard else "native") if args.model != "tiny-vit" else None),
+        "vit_pack_dx": args.vit_pack_dx,
         "training_indices_sha256": hashlib.sha256(training_indices.astype("<i4").tobytes()).hexdigest(),
         "validation_indices_sha256": hashlib.sha256(eval_indices.astype("<i4").tobytes()).hexdigest(),
         "training_compile": train_compile, "evaluation_compile": eval_compile,
@@ -156,6 +158,7 @@ def main():
     parser.add_argument("--learning-rate", type=float, default=0.01)
     parser.add_argument("--resnet-im2col", action="store_true", help="Lower the ResNet-8 spatial convolutions to matmul")
     parser.add_argument("--resnet-pad-stem", action="store_true", help="Append an all-zero fourth stem channel to ResNet im2col")
+    parser.add_argument("--vit-pack-dx", action="store_true", help="Materialize the transposed linear weights for Tiny ViT dX")
     parser.add_argument("--stablehlo", type=Path, help="Export the training StableHLO before compilation")
     parser.add_argument("--profile-dispatches", action="store_true", help="Mark updates for the Vulkan timestamp worker")
     args = parser.parse_args()
@@ -165,6 +168,8 @@ def main():
         parser.error("--resnet-im2col requires resnet-8")
     if args.resnet_pad_stem and not args.resnet_im2col:
         parser.error("--resnet-pad-stem requires --resnet-im2col")
+    if args.vit_pack_dx and args.model != "tiny-vit":
+        parser.error("--vit-pack-dx requires tiny-vit")
     run(args)
 
 

@@ -53,21 +53,49 @@ def normalize(x):
     return centered * jax.lax.rsqrt(jnp.mean(jnp.square(centered), axis=-1, keepdims=True) + 1e-5)
 
 
-def tiny_vit(weights, images, dtype):
+def tiny_vit(weights, images, dtype, *, pack_dx=False):
     batch = images.shape[0]
     patches = images.reshape(batch, 8, 4, 8, 4, 3).transpose(0, 1, 3, 2, 4, 5)
     x = dot(patches.reshape(batch, 64, 48), weights[0], dtype) + weights[1]
     width = x.shape[-1]
     heads = 4
     head_width = width // heads
+    linear = packed_vit_dot if pack_dx else dot
     for i in range(2, len(weights) - 1, 4):
         qkv, projection, expand, contract = weights[i:i + 4]
-        q, k, v = dot(normalize(x), qkv, dtype).reshape(batch, 64, 3, heads, head_width).transpose(2, 0, 3, 1, 4)
+        q, k, v = linear(normalize(x), qkv, dtype).reshape(batch, 64, 3, heads, head_width).transpose(2, 0, 3, 1, 4)
         attention = jax.nn.softmax(dot(q, k.swapaxes(-2, -1), dtype) / math.sqrt(head_width), axis=-1)
         context = dot(attention, v, dtype).transpose(0, 2, 1, 3).reshape(batch, 64, width)
-        x = x + dot(context, projection, dtype)
-        x = x + dot(jax.nn.gelu(dot(normalize(x), expand, dtype)), contract, dtype)
-    return dot(normalize(x).mean(axis=1), weights[-1], dtype)
+        x = x + linear(context, projection, dtype)
+        x = x + linear(jax.nn.gelu(linear(normalize(x), expand, dtype)), contract, dtype)
+    return linear(normalize(x).mean(axis=1), weights[-1], dtype)
+
+
+def packed_vit_dot(x, weights, dtype):
+    return _packed_vit_dot(x.astype(dtype), weights.astype(dtype))
+
+
+@jax.custom_vjp
+def _packed_vit_dot(x, weights):
+    return jnp.matmul(x, weights, preferred_element_type=jnp.float32)
+
+
+def _packed_vit_dot_forward(x, weights):
+    return _packed_vit_dot(x, weights), (x, weights)
+
+
+def _packed_vit_dot_backward(saved, cotangent):
+    x, weights = saved
+    # Preserve the original operand rounding and FP32 backward contraction.
+    # The barrier materializes Wᵀ before the cast and dX contraction.
+    transposed = jax.lax.optimization_barrier(weights.T)
+    dx = jnp.matmul(cotangent, transposed.astype(jnp.float32), preferred_element_type=jnp.float32)
+    batch_axes = tuple(range(x.ndim - 1))
+    dw = jax.lax.dot_general(cotangent, x.astype(jnp.float32), ((batch_axes, batch_axes), ((), ())))
+    return dx.astype(x.dtype), dw.T.astype(weights.dtype)
+
+
+_packed_vit_dot.defvjp(_packed_vit_dot_forward, _packed_vit_dot_backward)
 
 
 VIT_WIDTH = 64
@@ -148,10 +176,10 @@ def parameters(model, seed, *, resnet_pad_stem=False):
     return tuple(params)
 
 
-def predict(model, weights, pixels, dtype, split_standard, *, im2col=False):
+def predict(model, weights, pixels, dtype, split_standard, *, im2col=False, vit_pack_dx=False):
     images = pixels.astype(jnp.float32) * (2 / 255) - 1
     if model == "tiny-vit":
-        return tiny_vit(weights, images, dtype)
+        return tiny_vit(weights, images, dtype, pack_dx=vit_pack_dx)
     if model == "mobilenet-v2-small":
         return mobile_net(weights, images, dtype, split_standard)
     return resnet(weights, images, dtype, split_standard, im2col=im2col)
