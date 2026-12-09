@@ -1,0 +1,110 @@
+[
+  {
+    "batch": 8,
+    "precision": "fp32",
+    "compiler_phase": "executable-configurations",
+    "stablehlo_sha256": "c1d3665b503c525ddebe756929494b21d56cee97c4e726156f090195c070842f",
+    "compiler_dump_sha256": "ba048d65c7f92e380006fde9899867a42bccc7e4bf96c38199211220f16c7f97",
+    "functions": [
+      {
+        "function": "  util.func public @main(%arg0: !hal.buffer_view, %arg1: !hal.buffer_view, %arg2: !hal.buffer_view, %arg3: !hal.buffer_view) -> (!hal.buffer_view, !hal.buffer_view, !hal.buffer_view) attributes {iree.abi.stub, iree.reflection = {iree.abi.declaration = \"sync func @main(%input0: tensor<106112xf32>, %input1: tensor<106112xf32>, %input2: tensor<8x32x32x3xi8> {iree.abi.encoding = tensor<8x32x32x3xui8>}, %input3: tensor<8xi32>) -> (%output0: tensor<106112xf32>, %output1: tensor<106112xf32>, %output2: tensor<f32>)\"}} {",
+        "allocations": [
+          {
+            "ir": "%result_0, %result_timepoint_1 = stream.resource.alloca uninitialized on(#hal.device.affinity<@__device_0>) : !stream.resource<transient>{%c13172224} => !stream.timepoint",
+            "bytes": 13172224
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "batch": 8,
+    "precision": "mixed",
+    "compiler_phase": "executable-configurations",
+    "stablehlo_sha256": "5244f2f1b1db91d28c9300689ad77951d1c4f080514fec3e7640750e24adb23f",
+    "compiler_dump_sha256": "e907a560aaa02e70b78ce609c0a1d074ab04a84ac5e0f386cc6b9438151581ed",
+    "functions": [
+      {
+        "function": "  util.func public @main(%arg0: !hal.buffer_view, %arg1: !hal.buffer_view, %arg2: !hal.buffer_view, %arg3: !hal.buffer_view) -> (!hal.buffer_view, !hal.buffer_view, !hal.buffer_view) attributes {iree.abi.stub, iree.reflection = {iree.abi.declaration = \"sync func @main(%input0: tensor<106112xf32>, %input1: tensor<106112xf32>, %input2: tensor<8x32x32x3xi8> {iree.abi.encoding = tensor<8x32x32x3xui8>}, %input3: tensor<8xi32>) -> (%output0: tensor<106112xf32>, %output1: tensor<106112xf32>, %output2: tensor<f32>)\"}} {",
+        "allocations": [
+          {
+            "ir": "%result_0, %result_timepoint_1 = stream.resource.alloca uninitialized on(#hal.device.affinity<@__device_0>) : !stream.resource<transient>{%c11063552} => !stream.timepoint",
+            "bytes": 11063552
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "batch": 16,
+    "precision": "fp32",
+    "compiler_phase": "executable-configurations",
+    "stablehlo_sha256": "4b5a04378ae2e20adebcc7c723c04f6acc549f56803353074555443a8a427675",
+    "compiler_dump_sha256": "c225a33d301432459b609a1139f423abf51b8ecb73d236f18a389b2e543da191",
+    "functions": [
+      {
+        "function": "  util.func public @main(%arg0: !hal.buffer_view, %arg1: !hal.buffer_view, %arg2: !hal.buffer_view, %arg3: !hal.buffer_view) -> (!hal.buffer_view, !hal.buffer_view, !hal.buffer_view) attributes {iree.abi.stub, iree.reflection = {iree.abi.declaration = \"sync func @main(%input0: tensor<106112xf32>, %input1: tensor<106112xf32>, %input2: tensor<16x32x32x3xi8> {iree.abi.encoding = tensor<16x32x32x3xui8>}, %input3: tensor<16xi32>) -> (%output0: tensor<106112xf32>, %output1: tensor<106112xf32>, %output2: tensor<f32>)\"}} {",
+        "allocations": [
+          {
+            "ir": "%result_0, %result_timepoint_1 = stream.resource.alloca uninitialized on(#hal.device.affinity<@__device_0>) : !stream.resource<transient>{%c25071104} => !stream.timepoint",
+            "bytes": 25071104
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "batch": 16,
+    "precision": "mixed",
+    "compiler_phase": "executable-configurations",
+    "stablehlo_sha256": "24a3fa4acadd8a5f4d210cd22e424e4b84b6a8a866d1fbffa1ede57710c078ae",
+    "compiler_dump_sha256": "e841d95b40b1190632401ca8cf253b858f3c0c7f6197dd358a19e09455291167",
+    "functions": [
+      {
+        "function": "  util.func public @main(%arg0: !hal.buffer_view, %arg1: !hal.buffer_view, %arg2: !hal.buffer_view, %arg3: !hal.buffer_view) -> (!hal.buffer_view, !hal.buffer_view, !hal.buffer_view) attributes {iree.abi.stub, iree.reflection = {iree.abi.declaration = \"sync func @main(%input0: tensor<106112xf32>, %input1: tensor<106112xf32>, %input2: tensor<16x32x32x3xi8> {iree.abi.encoding = tensor<16x32x32x3xui8>}, %input3: tensor<16xi32>) -> (%output0: tensor<106112xf32>, %output1: tensor<106112xf32>, %output2: tensor<f32>)\"}} {",
+        "allocations": [
+          {
+            "ir": "%result_0, %result_timepoint_1 = stream.resource.alloca uninitialized on(#hal.device.affinity<@__device_0>) : !stream.resource<transient>{%c21078272} => !stream.timepoint",
+            "bytes": 21078272
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "batch": 64,
+    "precision": "fp32",
+    "compiler_phase": "executable-configurations",
+    "stablehlo_sha256": "63bd91a6875394e92fcff95b8e3a44b67779d4177c3b6c7c1faac022ba77ce29",
+    "compiler_dump_sha256": "74b0210f0d70b0fe236f0e8f8f6a6ccb32fff66e293107ecd6f47b2dfd2c6ee7",
+    "functions": [
+      {
+        "function": "  util.func public @main(%arg0: !hal.buffer_view, %arg1: !hal.buffer_view, %arg2: !hal.buffer_view, %arg3: !hal.buffer_view) -> (!hal.buffer_view, !hal.buffer_view, !hal.buffer_view) attributes {iree.abi.stub, iree.reflection = {iree.abi.declaration = \"sync func @main(%input0: tensor<106112xf32>, %input1: tensor<106112xf32>, %input2: tensor<64x32x32x3xi8> {iree.abi.encoding = tensor<64x32x32x3xui8>}, %input3: tensor<64xi32>) -> (%output0: tensor<106112xf32>, %output1: tensor<106112xf32>, %output2: tensor<f32>)\"}} {",
+        "allocations": [
+          {
+            "ir": "%result_0, %result_timepoint_1 = stream.resource.alloca uninitialized on(#hal.device.affinity<@__device_0>) : !stream.resource<transient>{%c91421184} => !stream.timepoint",
+            "bytes": 91421184
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "batch": 64,
+    "precision": "mixed",
+    "compiler_phase": "executable-configurations",
+    "stablehlo_sha256": "a99fe3362bc56fcf2f7895bc5779221fc2c317dbcb7dc9023ab36715af19d6c0",
+    "compiler_dump_sha256": "6602b84cac24ca9d9702519fd2c56d6b9190166b0d38c86c4f489bc5bcdca2d4",
+    "functions": [
+      {
+        "function": "  util.func public @main(%arg0: !hal.buffer_view, %arg1: !hal.buffer_view, %arg2: !hal.buffer_view, %arg3: !hal.buffer_view) -> (!hal.buffer_view, !hal.buffer_view, !hal.buffer_view) attributes {iree.abi.stub, iree.reflection = {iree.abi.declaration = \"sync func @main(%input0: tensor<106112xf32>, %input1: tensor<106112xf32>, %input2: tensor<64x32x32x3xi8> {iree.abi.encoding = tensor<64x32x32x3xui8>}, %input3: tensor<64xi32>) -> (%output0: tensor<106112xf32>, %output1: tensor<106112xf32>, %output2: tensor<f32>)\"}} {",
+        "allocations": [
+          {
+            "ir": "%result_0, %result_timepoint_1 = stream.resource.alloca uninitialized on(#hal.device.affinity<@__device_0>) : !stream.resource<transient>{%c74454784} => !stream.timepoint",
+            "bytes": 74454784
+          }
+        ]
+      }
+    ]
+  }
+]

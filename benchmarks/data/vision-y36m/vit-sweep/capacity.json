@@ -1,0 +1,228 @@
+[
+  {
+    "error": null,
+    "meminfo_before": "MemTotal:        5741464 kB\nMemFree:          679636 kB\nMemAvailable:    3068408 kB\nBuffers:            2964 kB\nCached:          2496756 kB\nSwapCached:        21452 kB\nActive:          2047184 kB\nInactive:        1389676 kB\nActive(anon):     488316 kB\nInactive(anon):   550048 kB\nActive(file):    1558868 kB\nInactive(file):   839628 kB\nUnevictable:       89412 kB\nVital:                 0 kB\nStaple:                0 kB\nMlocked:           89384 kB\nSwapTotal:       6291452 kB\nSwapFree:        4770300 kB\nDirty:               136 kB\nWriteback:             0 kB\nAnonPages:       1020248 kB\nMapped:           829840 kB\nShmem:             13560 kB\nKReclaimable:     135444 kB\nSlab:             466560 kB\nSReclaimable:     135444 kB\nSUnreclaim:       331116 kB\nKernelStack:       86240 kB\nShadowCallStack:   21592 kB\nPageTables:       142264 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     9162184 kB\nCommitted_AS:   131317568 kB\nVmallocTotal:   263061440 kB\nVmallocUsed:      245700 kB\nVmallocChunk:          0 kB\nPercpu:            10016 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nCmaTotal:         212992 kB\nCmaFree:             172 kB\n",
+    "meminfo_after": "MemTotal:        5741464 kB\nMemFree:          278568 kB\nMemAvailable:    3025636 kB\nBuffers:            2964 kB\nCached:          2853760 kB\nSwapCached:        19952 kB\nActive:          2161548 kB\nInactive:        1594872 kB\nActive(anon):     513656 kB\nInactive(anon):   487108 kB\nActive(file):    1647892 kB\nInactive(file):  1107764 kB\nUnevictable:       89412 kB\nVital:                 0 kB\nStaple:                0 kB\nMlocked:           89384 kB\nSwapTotal:       6291452 kB\nSwapFree:        4731656 kB\nDirty:               100 kB\nWriteback:             0 kB\nAnonPages:        982996 kB\nMapped:           829796 kB\nShmem:             13416 kB\nKReclaimable:     136580 kB\nSlab:             467820 kB\nSReclaimable:     136580 kB\nSUnreclaim:       331240 kB\nKernelStack:       86352 kB\nShadowCallStack:   21624 kB\nPageTables:       142408 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     9162184 kB\nCommitted_AS:   131317792 kB\nVmallocTotal:   263061440 kB\nVmallocUsed:      245884 kB\nVmallocChunk:          0 kB\nPercpu:            10016 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nCmaTotal:         212992 kB\nCmaFree:            1016 kB\n",
+    "diagnostic": [
+      "Training compilation: {\"trace_and_lower_s\": 0.6617969229992013, \"compile_and_load_s\": 15.4502802319912}",
+      "MALI_ALLOCATOR_STATS {\"device_bytes_peak\":2341583460,\"host_bytes_peak\":5992160}"
+    ],
+    "jax_version": "0.6.1",
+    "device": "Mali-G57 MC2",
+    "model": "tiny-vit",
+    "platform": "mali",
+    "precision": "fp32",
+    "batch": 64,
+    "steps": 24,
+    "seed": 47,
+    "learning_rate": 0.01,
+    "parameters": 106112,
+    "standard_conv": null,
+    "training_indices_sha256": "db5074d90c8f4088512e882459b585320cf2003d8b1b0984947fb2ff81e4e05d",
+    "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+    "training_compile": {
+      "trace_and_lower_s": 0.6617969229992013,
+      "compile_and_load_s": 15.4502802319912
+    },
+    "evaluation_compile": {
+      "trace_and_lower_s": 0.18192053900565952,
+      "compile_and_load_s": 5.5557655390002765
+    },
+    "train_s": 4.115767078008503,
+    "examples_per_s": 373.19896167283224,
+    "training_loss": [
+      2.627518653869629,
+      2.475780487060547,
+      2.4223995208740234,
+      2.3284926414489746,
+      2.348047971725464,
+      2.198291778564453,
+      2.0850653648376465,
+      2.3274343013763428,
+      2.3874800205230713,
+      2.0303478240966797,
+      2.385664939880371,
+      2.126141309738159,
+      1.9899756908416748,
+      1.9939689636230469,
+      1.9559537172317505,
+      2.0017900466918945,
+      1.9693758487701416,
+      2.0665135383605957,
+      2.1089184284210205,
+      2.100712537765503,
+      1.9853333234786987,
+      1.9232596158981323,
+      2.063987970352173,
+      2.0924525260925293
+    ],
+    "validation": {
+      "examples": 128,
+      "loss": 1.9859803691506386,
+      "correct": 36,
+      "accuracy": 0.28125
+    },
+    "at_training_end": {
+      "python_bytes": {
+        "VmHWM": 185708544,
+        "VmRSS": 134733824
+      },
+      "worker_bytes": {
+        "VmHWM": 159686656,
+        "VmRSS": 159477760
+      }
+    },
+    "at_evaluation_end": {
+      "python_bytes": {
+        "VmHWM": 185708544,
+        "VmRSS": 138686464
+      },
+      "worker_bytes": {
+        "VmHWM": 159686656,
+        "VmRSS": 70586368
+      }
+    },
+    "label": "tiny-vit-b64-mali-fp32-r0",
+    "round": 0,
+    "thermal_before": {
+      "status": 0,
+      "celsius": {
+        "CPU": 25.184,
+        "GPU": 25.184,
+        "BATTERY": 22.9,
+        "SKIN": 24.203,
+        "POWER_AMPLIFIER": 24.16,
+        "NPU": 25.184
+      }
+    },
+    "thermal_after": {
+      "status": 0,
+      "celsius": {
+        "CPU": 30.03,
+        "GPU": 30.03,
+        "BATTERY": 22.8,
+        "SKIN": 25.318,
+        "POWER_AMPLIFIER": 25.053,
+        "NPU": 30.03
+      }
+    },
+    "iree_allocator": {
+      "device_bytes_peak": 2341583460,
+      "host_bytes_peak": 5992160
+    },
+    "case": "mali-fp32"
+  },
+  {
+    "error": null,
+    "meminfo_before": "MemTotal:        5741464 kB\nMemFree:          278716 kB\nMemAvailable:    3025784 kB\nBuffers:            2964 kB\nCached:          2853760 kB\nSwapCached:        19952 kB\nActive:          2161572 kB\nInactive:        1594852 kB\nActive(anon):     513656 kB\nInactive(anon):   487112 kB\nActive(file):    1647916 kB\nInactive(file):  1107740 kB\nUnevictable:       89412 kB\nVital:                 0 kB\nStaple:                0 kB\nMlocked:           89384 kB\nSwapTotal:       6291452 kB\nSwapFree:        4731656 kB\nDirty:               100 kB\nWriteback:             0 kB\nAnonPages:        982996 kB\nMapped:           829764 kB\nShmem:             13416 kB\nKReclaimable:     136580 kB\nSlab:             467820 kB\nSReclaimable:     136580 kB\nSUnreclaim:       331240 kB\nKernelStack:       86336 kB\nShadowCallStack:   21628 kB\nPageTables:       142332 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     9162184 kB\nCommitted_AS:   131317792 kB\nVmallocTotal:   263061440 kB\nVmallocUsed:      245884 kB\nVmallocChunk:          0 kB\nPercpu:            10016 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nCmaTotal:         212992 kB\nCmaFree:            1152 kB\n",
+    "meminfo_after": "MemTotal:        5741464 kB\nMemFree:          429952 kB\nMemAvailable:    3066180 kB\nBuffers:            2964 kB\nCached:          2745056 kB\nSwapCached:        20012 kB\nActive:          2216972 kB\nInactive:        1423192 kB\nActive(anon):     505140 kB\nInactive(anon):   488240 kB\nActive(file):    1711832 kB\nInactive(file):   934952 kB\nUnevictable:       89412 kB\nVital:                 0 kB\nStaple:                0 kB\nMlocked:           89384 kB\nSwapTotal:       6291452 kB\nSwapFree:        4731476 kB\nDirty:               484 kB\nWriteback:             0 kB\nAnonPages:        975644 kB\nMapped:           829804 kB\nShmem:             13388 kB\nKReclaimable:     134612 kB\nSlab:             465772 kB\nSReclaimable:     134612 kB\nSUnreclaim:       331160 kB\nKernelStack:       86432 kB\nShadowCallStack:   21644 kB\nPageTables:       142404 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     9162184 kB\nCommitted_AS:   131317660 kB\nVmallocTotal:   263061440 kB\nVmallocUsed:      245880 kB\nVmallocChunk:          0 kB\nPercpu:            10016 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nCmaTotal:         212992 kB\nCmaFree:            5588 kB\n",
+    "diagnostic": [
+      "Training compilation: {\"trace_and_lower_s\": 0.6445778460038127, \"compile_and_load_s\": 18.841099308992852}",
+      "MALI_ALLOCATOR_STATS {\"device_bytes_peak\":1910726500,\"host_bytes_peak\":5992160}"
+    ],
+    "jax_version": "0.6.1",
+    "device": "Mali-G57 MC2",
+    "model": "tiny-vit",
+    "platform": "mali",
+    "precision": "mixed",
+    "batch": 64,
+    "steps": 24,
+    "seed": 47,
+    "learning_rate": 0.01,
+    "parameters": 106112,
+    "standard_conv": null,
+    "training_indices_sha256": "db5074d90c8f4088512e882459b585320cf2003d8b1b0984947fb2ff81e4e05d",
+    "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+    "training_compile": {
+      "trace_and_lower_s": 0.6445778460038127,
+      "compile_and_load_s": 18.841099308992852
+    },
+    "evaluation_compile": {
+      "trace_and_lower_s": 0.20748853900295217,
+      "compile_and_load_s": 6.875473230989883
+    },
+    "train_s": 3.22450884700811,
+    "examples_per_s": 476.3516159756211,
+    "training_loss": [
+      2.6275887489318848,
+      2.475762367248535,
+      2.4224183559417725,
+      2.3285043239593506,
+      2.3479366302490234,
+      2.198302984237671,
+      2.085071325302124,
+      2.3273441791534424,
+      2.387519598007202,
+      2.030432939529419,
+      2.3857996463775635,
+      2.1261534690856934,
+      1.9899159669876099,
+      1.9939489364624023,
+      1.956057071685791,
+      2.001800298690796,
+      1.9693739414215088,
+      2.0665745735168457,
+      2.1088099479675293,
+      2.1007964611053467,
+      1.9853672981262207,
+      1.9232887029647827,
+      2.064033031463623,
+      2.092409372329712
+    ],
+    "validation": {
+      "examples": 128,
+      "loss": 1.985900491476059,
+      "correct": 36,
+      "accuracy": 0.28125
+    },
+    "at_training_end": {
+      "python_bytes": {
+        "VmHWM": 186757120,
+        "VmRSS": 136200192
+      },
+      "worker_bytes": {
+        "VmHWM": 144576512,
+        "VmRSS": 144277504
+      }
+    },
+    "at_evaluation_end": {
+      "python_bytes": {
+        "VmHWM": 186757120,
+        "VmRSS": 140234752
+      },
+      "worker_bytes": {
+        "VmHWM": 144576512,
+        "VmRSS": 72777728
+      }
+    },
+    "label": "tiny-vit-b64-mali-mixed-r0",
+    "round": 0,
+    "thermal_before": {
+      "status": 0,
+      "celsius": {
+        "CPU": 25.796,
+        "GPU": 25.796,
+        "BATTERY": 22.85,
+        "SKIN": 24.835,
+        "POWER_AMPLIFIER": 24.793,
+        "NPU": 25.796
+      }
+    },
+    "thermal_after": {
+      "status": 0,
+      "celsius": {
+        "CPU": 31.085,
+        "GPU": 31.085,
+        "BATTERY": 22.9,
+        "SKIN": 25.685,
+        "POWER_AMPLIFIER": 25.476,
+        "NPU": 31.085
+      }
+    },
+    "iree_allocator": {
+      "device_bytes_peak": 1910726500,
+      "host_bytes_peak": 5992160
+    },
+    "case": "mali-mixed"
+  }
+]

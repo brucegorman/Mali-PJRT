@@ -1,0 +1,4858 @@
+[
+  {
+    "signature": "matmul_192x64x4096_f32xf16xf32",
+    "base": [
+      {
+        "slot": 184,
+        "dispatch": "main_dispatch_125_matmul_192x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 2080077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[12, 32], [6, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 126,
+        "dispatch": "main_dispatch_125_matmul_192x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 2037846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[12, 32], [6, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 155,
+        "dispatch": "main_dispatch_125_matmul_192x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 1961539,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[12, 32], [6, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 210,
+        "dispatch": "main_dispatch_135_matmul_192x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 5535385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[12, 32], [6, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 173,
+        "dispatch": "main_dispatch_135_matmul_192x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 5105539,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[12, 32], [6, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 136,
+        "dispatch": "main_dispatch_135_matmul_192x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 4546769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[12, 32], [6, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 9108231
+  },
+  {
+    "signature": "transpose_4096x128_f32",
+    "base": [],
+    "packed": [
+      {
+        "slot": 184,
+        "dispatch": "main_dispatch_109_transpose_4096x128_f32",
+        "category": "Copy",
+        "median_ns": 2626462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 147,
+        "dispatch": "main_dispatch_109_transpose_4096x128_f32",
+        "category": "Copy",
+        "median_ns": 2367462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 110,
+        "dispatch": "main_dispatch_109_transpose_4096x128_f32",
+        "category": "Copy",
+        "median_ns": 2203385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 7197309
+  },
+  {
+    "signature": "matmul_128x64x4096_f32xf16xf32",
+    "base": [
+      {
+        "slot": 134,
+        "dispatch": "main_dispatch_104_matmul_128x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 1672692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 163,
+        "dispatch": "main_dispatch_104_matmul_128x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 1672308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 105,
+        "dispatch": "main_dispatch_104_matmul_128x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 1658462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 185,
+        "dispatch": "main_dispatch_110_matmul_128x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 3869539,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 148,
+        "dispatch": "main_dispatch_110_matmul_128x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 3660385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 111,
+        "dispatch": "main_dispatch_110_matmul_128x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 3445846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 5972308
+  },
+  {
+    "signature": "matmul_64x64x4096_f32xf16xf32",
+    "base": [
+      {
+        "slot": 168,
+        "dispatch": "main_dispatch_109_matmul_64x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 1751462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 110,
+        "dispatch": "main_dispatch_109_matmul_64x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 1703769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 139,
+        "dispatch": "main_dispatch_109_matmul_64x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 1683692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 192,
+        "dispatch": "main_dispatch_117_matmul_64x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 3969539,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 155,
+        "dispatch": "main_dispatch_117_matmul_64x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 3672616,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 118,
+        "dispatch": "main_dispatch_117_matmul_64x64x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 3373769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 5877001
+  },
+  {
+    "signature": "transpose_3x64x4x64x16_f32",
+    "base": [],
+    "packed": [
+      {
+        "slot": 209,
+        "dispatch": "main_dispatch_134_transpose_3x64x4x64x16_f32",
+        "category": "Copy",
+        "median_ns": 1944077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 1, 4, 16], [0, 0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 172,
+        "dispatch": "main_dispatch_134_transpose_3x64x4x64x16_f32",
+        "category": "Copy",
+        "median_ns": 1854846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 1, 4, 16], [0, 0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 135,
+        "dispatch": "main_dispatch_134_transpose_3x64x4x64x16_f32",
+        "category": "Copy",
+        "median_ns": 1652923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 1, 4, 16], [0, 0, 1, 1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 5451846
+  },
+  {
+    "signature": "transpose_4096x64_f32",
+    "base": [
+      {
+        "slot": 190,
+        "dispatch": "main_dispatch_189_transpose_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 439308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 191,
+        "dispatch": "main_dispatch_104_transpose_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 917462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 179,
+        "dispatch": "main_dispatch_104_transpose_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 903462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 215,
+        "dispatch": "main_dispatch_104_transpose_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 894769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 154,
+        "dispatch": "main_dispatch_104_transpose_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 874077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 142,
+        "dispatch": "main_dispatch_104_transpose_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 789154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 117,
+        "dispatch": "main_dispatch_104_transpose_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 746769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 105,
+        "dispatch": "main_dispatch_104_transpose_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 741846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 5428231
+  },
+  {
+    "signature": "reduction_4096x64_f32",
+    "base": [
+      {
+        "slot": 188,
+        "dispatch": "main_dispatch_187_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 462769,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 189,
+        "dispatch": "main_dispatch_188_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 373538,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 18,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 198231,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 40,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 194154,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 78,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 188538,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 56,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 187692,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 62,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 187154,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 84,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 184692,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 41,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 170692,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 34,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 159154,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 63,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 156615,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 57,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 149538,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 19,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 149462,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 79,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 149231,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 85,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 149154,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 35,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 146846,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 214,
+        "dispatch": "main_dispatch_213_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 862385,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 114,
+        "dispatch": "main_dispatch_113_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 567692,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 213,
+        "dispatch": "main_dispatch_113_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 491923,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 188,
+        "dispatch": "main_dispatch_113_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 480615,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 139,
+        "dispatch": "main_dispatch_113_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 477308,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 176,
+        "dispatch": "main_dispatch_113_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 477308,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 151,
+        "dispatch": "main_dispatch_113_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 475077,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 56,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 392923,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 40,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 388000,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 57,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 329538,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 34,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 326385,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 41,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 323308,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 35,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 321462,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 19,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 316923,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 63,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 312846,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 102,
+        "dispatch": "main_dispatch_101_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 310385,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 18,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 275154,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 62,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 273308,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 78,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 264615,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 79,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 263615,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 85,
+        "dispatch": "main_dispatch_18_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 257846,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 84,
+        "dispatch": "main_dispatch_17_reduction_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 249538,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      }
+    ],
+    "delta_ns": 5230694
+  },
+  {
+    "signature": "batch_matmul_256x64x16x64_f32xf16xf32",
+    "base": [
+      {
+        "slot": 123,
+        "dispatch": "main_dispatch_120_batch_matmul_256x64x16x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 682692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 181,
+        "dispatch": "main_dispatch_120_batch_matmul_256x64x16x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 682692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 121,
+        "dispatch": "main_dispatch_120_batch_matmul_256x64x16x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 680308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 150,
+        "dispatch": "main_dispatch_120_batch_matmul_256x64x16x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 680308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 179,
+        "dispatch": "main_dispatch_120_batch_matmul_256x64x16x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 680308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 152,
+        "dispatch": "main_dispatch_120_batch_matmul_256x64x16x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 679923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 204,
+        "dispatch": "main_dispatch_127_batch_matmul_256x64x16x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1660000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 202,
+        "dispatch": "main_dispatch_127_batch_matmul_256x64x16x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1637539,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 167,
+        "dispatch": "main_dispatch_127_batch_matmul_256x64x16x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1575077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 165,
+        "dispatch": "main_dispatch_127_batch_matmul_256x64x16x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1544308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 130,
+        "dispatch": "main_dispatch_127_batch_matmul_256x64x16x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1447923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 128,
+        "dispatch": "main_dispatch_127_batch_matmul_256x64x16x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1441846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 5220462
+  },
+  {
+    "signature": "matmul_4096x192x64_f16xf16xf32",
+    "base": [
+      {
+        "slot": 43,
+        "dispatch": "main_dispatch_20_matmul_4096x192x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1333231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 65,
+        "dispatch": "main_dispatch_20_matmul_4096x192x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1332385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 21,
+        "dispatch": "main_dispatch_20_matmul_4096x192x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1321846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 21,
+        "dispatch": "main_dispatch_20_matmul_4096x192x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 3237769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 43,
+        "dispatch": "main_dispatch_20_matmul_4096x192x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 3227616,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 65,
+        "dispatch": "main_dispatch_20_matmul_4096x192x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 2556923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      }
+    ],
+    "delta_ns": 5034846
+  },
+  {
+    "signature": "matvec_like_256x64x64_f32",
+    "base": [
+      {
+        "slot": 120,
+        "dispatch": "main_dispatch_119_matvec_like_256x64x64_f32",
+        "category": "Softmax",
+        "median_ns": 1588692,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 149,
+        "dispatch": "main_dispatch_119_matvec_like_256x64x64_f32",
+        "category": "Softmax",
+        "median_ns": 1555077,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 178,
+        "dispatch": "main_dispatch_119_matvec_like_256x64x64_f32",
+        "category": "Softmax",
+        "median_ns": 1540923,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 201,
+        "dispatch": "main_dispatch_126_matvec_like_256x64x64_f32",
+        "category": "Softmax",
+        "median_ns": 3493308,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 164,
+        "dispatch": "main_dispatch_126_matvec_like_256x64x64_f32",
+        "category": "Softmax",
+        "median_ns": 3187769,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 127,
+        "dispatch": "main_dispatch_126_matvec_like_256x64x64_f32",
+        "category": "Softmax",
+        "median_ns": 2952846,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      }
+    ],
+    "delta_ns": 4949231
+  },
+  {
+    "signature": "matmul_64x128x4096_f32xf16xf32",
+    "base": [
+      {
+        "slot": 131,
+        "dispatch": "main_dispatch_101_matmul_64x128x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 1697539,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 160,
+        "dispatch": "main_dispatch_101_matmul_64x128x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 1684000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 102,
+        "dispatch": "main_dispatch_101_matmul_64x128x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 1628692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 180,
+        "dispatch": "main_dispatch_105_matmul_64x128x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 3461231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 143,
+        "dispatch": "main_dispatch_105_matmul_64x128x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 3038539,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 106,
+        "dispatch": "main_dispatch_105_matmul_64x128x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 2909231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 4398770
+  },
+  {
+    "signature": "reduction_16384x64_f32",
+    "base": [
+      {
+        "slot": 72,
+        "dispatch": "main_dispatch_27_reduction_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 651923,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 50,
+        "dispatch": "main_dispatch_27_reduction_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 646846,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 28,
+        "dispatch": "main_dispatch_27_reduction_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 637000,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 29,
+        "dispatch": "main_dispatch_28_reduction_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 480615,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 73,
+        "dispatch": "main_dispatch_28_reduction_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 480308,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 51,
+        "dispatch": "main_dispatch_28_reduction_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 479385,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 28,
+        "dispatch": "main_dispatch_27_reduction_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 1562769,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 50,
+        "dispatch": "main_dispatch_27_reduction_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 1509000,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 72,
+        "dispatch": "main_dispatch_27_reduction_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 1180846,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 51,
+        "dispatch": "main_dispatch_28_reduction_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 1120077,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 29,
+        "dispatch": "main_dispatch_28_reduction_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 1118846,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 73,
+        "dispatch": "main_dispatch_28_reduction_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 889462,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      }
+    ],
+    "delta_ns": 4004923
+  },
+  {
+    "signature": "transpose_64x64x3x4x16_f32",
+    "base": [
+      {
+        "slot": 66,
+        "dispatch": "main_dispatch_21_transpose_64x64x3x4x16_f32",
+        "category": "Copy",
+        "median_ns": 929769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 1, 4, 16], [0, 0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 44,
+        "dispatch": "main_dispatch_21_transpose_64x64x3x4x16_f32",
+        "category": "Copy",
+        "median_ns": 882846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 1, 4, 16], [0, 0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 22,
+        "dispatch": "main_dispatch_21_transpose_64x64x3x4x16_f32",
+        "category": "Copy",
+        "median_ns": 867692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 1, 4, 16], [0, 0, 1, 1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 44,
+        "dispatch": "main_dispatch_21_transpose_64x64x3x4x16_f32",
+        "category": "Copy",
+        "median_ns": 2138231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 1, 4, 16], [0, 0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 22,
+        "dispatch": "main_dispatch_21_transpose_64x64x3x4x16_f32",
+        "category": "Copy",
+        "median_ns": 2133154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 1, 4, 16], [0, 0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 66,
+        "dispatch": "main_dispatch_21_transpose_64x64x3x4x16_f32",
+        "category": "Copy",
+        "median_ns": 1695077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 1, 4, 16], [0, 0, 1, 1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 3286155
+  },
+  {
+    "signature": "matmul_4096x64x128_f16xf16xf32",
+    "base": [
+      {
+        "slot": 61,
+        "dispatch": "main_dispatch_38_matmul_4096x64x128_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 883077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 83,
+        "dispatch": "main_dispatch_38_matmul_4096x64x128_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 881769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 39,
+        "dispatch": "main_dispatch_38_matmul_4096x64x128_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 881154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 39,
+        "dispatch": "main_dispatch_38_matmul_4096x64x128_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 2125846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 61,
+        "dispatch": "main_dispatch_38_matmul_4096x64x128_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 2075077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 83,
+        "dispatch": "main_dispatch_38_matmul_4096x64x128_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1679692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      }
+    ],
+    "delta_ns": 3234615
+  },
+  {
+    "signature": "softmax_64x4x64x64xf32_generic",
+    "base": [
+      {
+        "slot": 52,
+        "dispatch": "main_dispatch_29_softmax_64x4x64x64xf32_generic",
+        "category": "Softmax",
+        "median_ns": 843000,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 74,
+        "dispatch": "main_dispatch_29_softmax_64x4x64x64xf32_generic",
+        "category": "Softmax",
+        "median_ns": 840923,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 30,
+        "dispatch": "main_dispatch_29_softmax_64x4x64x64xf32_generic",
+        "category": "Softmax",
+        "median_ns": 835615,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 52,
+        "dispatch": "main_dispatch_29_softmax_64x4x64x64xf32_generic",
+        "category": "Softmax",
+        "median_ns": 2031769,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 30,
+        "dispatch": "main_dispatch_29_softmax_64x4x64x64xf32_generic",
+        "category": "Softmax",
+        "median_ns": 2030769,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 74,
+        "dispatch": "main_dispatch_29_softmax_64x4x64x64xf32_generic",
+        "category": "Softmax",
+        "median_ns": 1607154,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]",
+          "[[1, 1, 1], [0, 0, 0, 64]]"
+        ]
+      }
+    ],
+    "delta_ns": 3150154
+  },
+  {
+    "signature": "matmul_4096x128x64_f16xf16xf32",
+    "base": [
+      {
+        "slot": 59,
+        "dispatch": "main_dispatch_36_matmul_4096x128x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 835692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 81,
+        "dispatch": "main_dispatch_36_matmul_4096x128x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 829923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 37,
+        "dispatch": "main_dispatch_36_matmul_4096x128x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 828308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 37,
+        "dispatch": "main_dispatch_36_matmul_4096x128x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 2018769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 59,
+        "dispatch": "main_dispatch_36_matmul_4096x128x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1897000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 81,
+        "dispatch": "main_dispatch_36_matmul_4096x128x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1599615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      }
+    ],
+    "delta_ns": 3021461
+  },
+  {
+    "signature": "elementwise_transpose_3x64x4x64x16_f32",
+    "base": [
+      {
+        "slot": 183,
+        "dispatch": "main_dispatch_124_elementwise_transpose_3x64x4x64x16_f32",
+        "category": "Copy",
+        "median_ns": 2500077,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[0, 0, 1, 1, 16], [0, 0, 1, 1, 1]]"
+        ]
+      },
+      {
+        "slot": 154,
+        "dispatch": "main_dispatch_124_elementwise_transpose_3x64x4x64x16_f32",
+        "category": "Copy",
+        "median_ns": 2486462,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[0, 0, 1, 1, 16], [0, 0, 1, 1, 1]]"
+        ]
+      },
+      {
+        "slot": 125,
+        "dispatch": "main_dispatch_124_elementwise_transpose_3x64x4x64x16_f32",
+        "category": "Copy",
+        "median_ns": 2479385,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[0, 0, 1, 1, 16], [0, 0, 1, 1, 1]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 206,
+        "dispatch": "main_dispatch_131_elementwise_transpose_3x64x4x64x16_f32",
+        "category": "Copy",
+        "median_ns": 3566077,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[0, 0, 1, 1, 16], [0, 0, 1, 1, 1]]"
+        ]
+      },
+      {
+        "slot": 169,
+        "dispatch": "main_dispatch_131_elementwise_transpose_3x64x4x64x16_f32",
+        "category": "Copy",
+        "median_ns": 3433462,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[0, 0, 1, 1, 16], [0, 0, 1, 1, 1]]"
+        ]
+      },
+      {
+        "slot": 132,
+        "dispatch": "main_dispatch_131_elementwise_transpose_3x64x4x64x16_f32",
+        "category": "Copy",
+        "median_ns": 3125769,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[0, 0, 1, 1, 16], [0, 0, 1, 1, 1]]"
+        ]
+      }
+    ],
+    "delta_ns": 2659384
+  },
+  {
+    "signature": "batch_matmul_256x64x64x16_f32xf16xf32",
+    "base": [
+      {
+        "slot": 117,
+        "dispatch": "main_dispatch_116_batch_matmul_256x64x64x16_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 542769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 8, 32], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 146,
+        "dispatch": "main_dispatch_116_batch_matmul_256x64x64x16_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 509846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 8, 32], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 175,
+        "dispatch": "main_dispatch_116_batch_matmul_256x64x64x16_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 505846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 8, 32], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 198,
+        "dispatch": "main_dispatch_123_batch_matmul_256x64x64x16_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1310462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 8, 32], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 161,
+        "dispatch": "main_dispatch_123_batch_matmul_256x64x64x16_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1210077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 8, 32], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 124,
+        "dispatch": "main_dispatch_123_batch_matmul_256x64x64x16_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1099692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 8, 32], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 2061770
+  },
+  {
+    "signature": "matmul_64x48x4096_f32xf16xf32",
+    "base": [
+      {
+        "slot": 191,
+        "dispatch": "main_dispatch_190_matmul_64x48x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 1861769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[16, 16], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 216,
+        "dispatch": "main_dispatch_215_matmul_64x48x4096_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 3909769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[16, 16], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 2048000
+  },
+  {
+    "signature": "batch_matmul_256x16x64x64_f32xf16xf32",
+    "base": [
+      {
+        "slot": 115,
+        "dispatch": "main_dispatch_114_batch_matmul_256x16x64x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 553154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 8, 32], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 173,
+        "dispatch": "main_dispatch_114_batch_matmul_256x16x64x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 512077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 8, 32], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 144,
+        "dispatch": "main_dispatch_114_batch_matmul_256x16x64x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 510231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 8, 32], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 196,
+        "dispatch": "main_dispatch_121_batch_matmul_256x16x64x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1289539,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 8, 32], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 159,
+        "dispatch": "main_dispatch_121_batch_matmul_256x16x64x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1181308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 8, 32], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 122,
+        "dispatch": "main_dispatch_121_batch_matmul_256x16x64x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1082077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 8, 32], [1, 4, 4], [0, 0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 1977462
+  },
+  {
+    "signature": "elementwise_524288_f32xf32xf32xf32xf16",
+    "base": [
+      {
+        "slot": 38,
+        "dispatch": "main_dispatch_37_elementwise_524288_f32xf32xf32xf32xf16",
+        "category": "Elementwise",
+        "median_ns": 1061308,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[16], [1]]"
+        ]
+      },
+      {
+        "slot": 60,
+        "dispatch": "main_dispatch_37_elementwise_524288_f32xf32xf32xf32xf16",
+        "category": "Elementwise",
+        "median_ns": 905539,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[16], [1]]"
+        ]
+      },
+      {
+        "slot": 82,
+        "dispatch": "main_dispatch_37_elementwise_524288_f32xf32xf32xf32xf16",
+        "category": "Elementwise",
+        "median_ns": 902462,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[16], [1]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 38,
+        "dispatch": "main_dispatch_37_elementwise_524288_f32xf32xf32xf32xf16",
+        "category": "Elementwise",
+        "median_ns": 1772923,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[16], [1]]"
+        ]
+      },
+      {
+        "slot": 60,
+        "dispatch": "main_dispatch_37_elementwise_524288_f32xf32xf32xf32xf16",
+        "category": "Elementwise",
+        "median_ns": 1674231,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[16], [1]]"
+        ]
+      },
+      {
+        "slot": 82,
+        "dispatch": "main_dispatch_37_elementwise_524288_f32xf32xf32xf32xf16",
+        "category": "Elementwise",
+        "median_ns": 1380923,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[16], [1]]"
+        ]
+      }
+    ],
+    "delta_ns": 1958768
+  },
+  {
+    "signature": "batch_matmul_256x64x16x64_f16xf16xf32",
+    "base": [
+      {
+        "slot": 53,
+        "dispatch": "main_dispatch_30_batch_matmul_256x64x16x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 515077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 2, 8], [0, 0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 75,
+        "dispatch": "main_dispatch_30_batch_matmul_256x64x16x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 514462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 2, 8], [0, 0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 31,
+        "dispatch": "main_dispatch_30_batch_matmul_256x64x16x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 510846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 2, 8], [0, 0, 0, 8]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 53,
+        "dispatch": "main_dispatch_30_batch_matmul_256x64x16x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1247769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 2, 8], [0, 0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 31,
+        "dispatch": "main_dispatch_30_batch_matmul_256x64x16x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1202846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 2, 8], [0, 0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 75,
+        "dispatch": "main_dispatch_30_batch_matmul_256x64x16x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1002462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 16, 16], [1, 2, 8], [0, 0, 0, 8]]"
+        ]
+      }
+    ],
+    "delta_ns": 1912692
+  },
+  {
+    "signature": "batch_matmul_256x64x64x16_f16xf16xf32",
+    "base": [
+      {
+        "slot": 71,
+        "dispatch": "main_dispatch_26_batch_matmul_256x64x64x16_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 490846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 64], [1, 2, 8], [0, 0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 27,
+        "dispatch": "main_dispatch_26_batch_matmul_256x64x64x16_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 487385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 64], [1, 2, 8], [0, 0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 49,
+        "dispatch": "main_dispatch_26_batch_matmul_256x64x64x16_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 480615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 64], [1, 2, 8], [0, 0, 0, 8]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 27,
+        "dispatch": "main_dispatch_26_batch_matmul_256x64x64x16_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1168000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 64], [1, 2, 8], [0, 0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 49,
+        "dispatch": "main_dispatch_26_batch_matmul_256x64x64x16_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1132923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 64], [1, 2, 8], [0, 0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 71,
+        "dispatch": "main_dispatch_26_batch_matmul_256x64x64x16_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 897846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 64], [1, 2, 8], [0, 0, 0, 8]]"
+        ]
+      }
+    ],
+    "delta_ns": 1739923
+  },
+  {
+    "signature": "matmul_4096x64x64_f16xf16xf32",
+    "base": [
+      {
+        "slot": 77,
+        "dispatch": "main_dispatch_32_matmul_4096x64x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 475462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 55,
+        "dispatch": "main_dispatch_32_matmul_4096x64x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 470692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 33,
+        "dispatch": "main_dispatch_32_matmul_4096x64x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 453538,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 55,
+        "dispatch": "main_dispatch_32_matmul_4096x64x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1107615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 33,
+        "dispatch": "main_dispatch_32_matmul_4096x64x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 1091000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      },
+      {
+        "slot": 77,
+        "dispatch": "main_dispatch_32_matmul_4096x64x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 896846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      }
+    ],
+    "delta_ns": 1695769
+  },
+  {
+    "signature": "matmul_4096x64x128_f32xf16xf32",
+    "base": [
+      {
+        "slot": 136,
+        "dispatch": "main_dispatch_106_matmul_4096x64x128_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1899385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 107,
+        "dispatch": "main_dispatch_106_matmul_4096x64x128_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1897539,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 165,
+        "dispatch": "main_dispatch_106_matmul_4096x64x128_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1895692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 183,
+        "dispatch": "main_dispatch_108_matmul_4096x64x128_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2653231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 146,
+        "dispatch": "main_dispatch_108_matmul_4096x64x128_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2388692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 109,
+        "dispatch": "main_dispatch_108_matmul_4096x64x128_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2206462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 1555769
+  },
+  {
+    "signature": "transpose_256x64x16_f16",
+    "base": [
+      {
+        "slot": 116,
+        "dispatch": "main_dispatch_25_transpose_256x64x16_f16",
+        "category": "Softmax",
+        "median_ns": 196308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 16], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 174,
+        "dispatch": "main_dispatch_25_transpose_256x64x16_f16",
+        "category": "Softmax",
+        "median_ns": 191692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 16], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 70,
+        "dispatch": "main_dispatch_25_transpose_256x64x16_f16",
+        "category": "Softmax",
+        "median_ns": 191385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 16], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 145,
+        "dispatch": "main_dispatch_25_transpose_256x64x16_f16",
+        "category": "Softmax",
+        "median_ns": 190462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 16], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 48,
+        "dispatch": "main_dispatch_25_transpose_256x64x16_f16",
+        "category": "Softmax",
+        "median_ns": 190077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 16], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 26,
+        "dispatch": "main_dispatch_25_transpose_256x64x16_f16",
+        "category": "Softmax",
+        "median_ns": 189923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 16], [1, 1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 197,
+        "dispatch": "main_dispatch_25_transpose_256x64x16_f16",
+        "category": "Softmax",
+        "median_ns": 459692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 16], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 26,
+        "dispatch": "main_dispatch_25_transpose_256x64x16_f16",
+        "category": "Softmax",
+        "median_ns": 451615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 16], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 48,
+        "dispatch": "main_dispatch_25_transpose_256x64x16_f16",
+        "category": "Softmax",
+        "median_ns": 449846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 16], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 160,
+        "dispatch": "main_dispatch_25_transpose_256x64x16_f16",
+        "category": "Softmax",
+        "median_ns": 423769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 16], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 123,
+        "dispatch": "main_dispatch_25_transpose_256x64x16_f16",
+        "category": "Softmax",
+        "median_ns": 386154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 16], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 70,
+        "dispatch": "main_dispatch_25_transpose_256x64x16_f16",
+        "category": "Softmax",
+        "median_ns": 361000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 4, 16], [1, 1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 1382229
+  },
+  {
+    "signature": "elementwise_16384x64_f32",
+    "base": [
+      {
+        "slot": 119,
+        "dispatch": "main_dispatch_118_elementwise_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 592077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 177,
+        "dispatch": "main_dispatch_118_elementwise_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 474231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 148,
+        "dispatch": "main_dispatch_118_elementwise_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 470385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 200,
+        "dispatch": "main_dispatch_125_elementwise_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 1121769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 126,
+        "dispatch": "main_dispatch_125_elementwise_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 947692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 163,
+        "dispatch": "main_dispatch_125_elementwise_16384x64_f32",
+        "category": "Softmax",
+        "median_ns": 817538,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 1350306
+  },
+  {
+    "signature": "matmul_4096x64x192_f32xf16xf32",
+    "base": [
+      {
+        "slot": 186,
+        "dispatch": "main_dispatch_127_matmul_4096x64x192_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2971154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 157,
+        "dispatch": "main_dispatch_127_matmul_4096x64x192_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2970769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 128,
+        "dispatch": "main_dispatch_127_matmul_4096x64x192_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2969846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 208,
+        "dispatch": "main_dispatch_133_matmul_4096x64x192_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 3401462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 171,
+        "dispatch": "main_dispatch_133_matmul_4096x64x192_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 3388000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 134,
+        "dispatch": "main_dispatch_133_matmul_4096x64x192_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2999692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 877385
+  },
+  {
+    "signature": "matvec_like_4096x64_f32",
+    "base": [
+      {
+        "slot": 166,
+        "dispatch": "main_dispatch_107_matvec_like_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 306385,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 108,
+        "dispatch": "main_dispatch_107_matvec_like_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 301231,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 129,
+        "dispatch": "main_dispatch_107_matvec_like_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 298846,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 187,
+        "dispatch": "main_dispatch_107_matvec_like_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 298231,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 137,
+        "dispatch": "main_dispatch_107_matvec_like_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 242769,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 158,
+        "dispatch": "main_dispatch_107_matvec_like_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 238692,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 113,
+        "dispatch": "main_dispatch_112_matvec_like_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 486154,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 187,
+        "dispatch": "main_dispatch_112_matvec_like_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 429231,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 212,
+        "dispatch": "main_dispatch_112_matvec_like_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 417846,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 175,
+        "dispatch": "main_dispatch_112_matvec_like_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 406846,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 150,
+        "dispatch": "main_dispatch_112_matvec_like_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 398462,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      },
+      {
+        "slot": 138,
+        "dispatch": "main_dispatch_112_matvec_like_4096x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 390538,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]",
+          "[[1], [0, 64]]"
+        ]
+      }
+    ],
+    "delta_ns": 842923
+  },
+  {
+    "signature": "matmul_4096x64x64_f32xf16xf32",
+    "base": [
+      {
+        "slot": 112,
+        "dispatch": "main_dispatch_111_matmul_4096x64x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 897154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 141,
+        "dispatch": "main_dispatch_111_matmul_4096x64x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 895615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 170,
+        "dispatch": "main_dispatch_111_matmul_4096x64x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 893231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 190,
+        "dispatch": "main_dispatch_115_matmul_4096x64x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1238231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 153,
+        "dispatch": "main_dispatch_115_matmul_4096x64x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1155385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 116,
+        "dispatch": "main_dispatch_115_matmul_4096x64x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 1028308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 735924
+  },
+  {
+    "signature": "elementwise_64x4x64x16_f32xf16",
+    "base": [
+      {
+        "slot": 67,
+        "dispatch": "main_dispatch_22_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 162769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 23,
+        "dispatch": "main_dispatch_22_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 155615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 68,
+        "dispatch": "main_dispatch_23_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 154154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 45,
+        "dispatch": "main_dispatch_22_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 153000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 24,
+        "dispatch": "main_dispatch_23_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 144923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 69,
+        "dispatch": "main_dispatch_24_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 144385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 25,
+        "dispatch": "main_dispatch_24_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 141769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 46,
+        "dispatch": "main_dispatch_23_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 141462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 47,
+        "dispatch": "main_dispatch_24_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 141000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 45,
+        "dispatch": "main_dispatch_22_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 258154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 23,
+        "dispatch": "main_dispatch_22_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 252308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 47,
+        "dispatch": "main_dispatch_24_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 241846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 46,
+        "dispatch": "main_dispatch_23_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 241538,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 24,
+        "dispatch": "main_dispatch_23_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 241462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 25,
+        "dispatch": "main_dispatch_24_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 238769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 67,
+        "dispatch": "main_dispatch_22_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 210385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 69,
+        "dispatch": "main_dispatch_24_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 192923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 68,
+        "dispatch": "main_dispatch_23_elementwise_64x4x64x16_f32xf16",
+        "category": "Softmax",
+        "median_ns": 192692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 731000
+  },
+  {
+    "signature": "transpose_64x64x64_f32",
+    "base": [
+      {
+        "slot": 114,
+        "dispatch": "main_dispatch_113_transpose_64x64x64_f32",
+        "category": "Copy",
+        "median_ns": 218154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 64], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 172,
+        "dispatch": "main_dispatch_113_transpose_64x64x64_f32",
+        "category": "Copy",
+        "median_ns": 209923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 64], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 143,
+        "dispatch": "main_dispatch_113_transpose_64x64x64_f32",
+        "category": "Copy",
+        "median_ns": 204308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 64], [1, 1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 195,
+        "dispatch": "main_dispatch_120_transpose_64x64x64_f32",
+        "category": "Copy",
+        "median_ns": 478154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 64], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 158,
+        "dispatch": "main_dispatch_120_transpose_64x64x64_f32",
+        "category": "Copy",
+        "median_ns": 443000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 64], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 121,
+        "dispatch": "main_dispatch_120_transpose_64x64x64_f32",
+        "category": "Copy",
+        "median_ns": 411077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 64], [1, 1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 699846
+  },
+  {
+    "signature": "elementwise_262144_f16xf32",
+    "base": [
+      {
+        "slot": 182,
+        "dispatch": "main_dispatch_121_elementwise_262144_f16xf32",
+        "category": "Softmax",
+        "median_ns": 163615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 124,
+        "dispatch": "main_dispatch_121_elementwise_262144_f16xf32",
+        "category": "Softmax",
+        "median_ns": 128846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 180,
+        "dispatch": "main_dispatch_121_elementwise_262144_f16xf32",
+        "category": "Softmax",
+        "median_ns": 124385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 151,
+        "dispatch": "main_dispatch_121_elementwise_262144_f16xf32",
+        "category": "Softmax",
+        "median_ns": 121846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 153,
+        "dispatch": "main_dispatch_121_elementwise_262144_f16xf32",
+        "category": "Softmax",
+        "median_ns": 119692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 122,
+        "dispatch": "main_dispatch_121_elementwise_262144_f16xf32",
+        "category": "Softmax",
+        "median_ns": 96231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 205,
+        "dispatch": "main_dispatch_128_elementwise_262144_f16xf32",
+        "category": "Softmax",
+        "median_ns": 328385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 168,
+        "dispatch": "main_dispatch_128_elementwise_262144_f16xf32",
+        "category": "Softmax",
+        "median_ns": 261769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 203,
+        "dispatch": "main_dispatch_128_elementwise_262144_f16xf32",
+        "category": "Softmax",
+        "median_ns": 230385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 131,
+        "dispatch": "main_dispatch_128_elementwise_262144_f16xf32",
+        "category": "Softmax",
+        "median_ns": 222077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 166,
+        "dispatch": "main_dispatch_128_elementwise_262144_f16xf32",
+        "category": "Softmax",
+        "median_ns": 214154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 129,
+        "dispatch": "main_dispatch_128_elementwise_262144_f16xf32",
+        "category": "Softmax",
+        "median_ns": 179923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "delta_ns": 682078
+  },
+  {
+    "signature": "elementwise_transpose_256x16x64_f16xf32",
+    "base": [
+      {
+        "slot": 118,
+        "dispatch": "main_dispatch_117_elementwise_transpose_256x16x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 208000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 64], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 176,
+        "dispatch": "main_dispatch_117_elementwise_transpose_256x16x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 204000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 64], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 147,
+        "dispatch": "main_dispatch_117_elementwise_transpose_256x16x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 194846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 64], [1, 1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 199,
+        "dispatch": "main_dispatch_124_elementwise_transpose_256x16x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 461615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 64], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 162,
+        "dispatch": "main_dispatch_124_elementwise_transpose_256x16x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 419692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 64], [1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 125,
+        "dispatch": "main_dispatch_124_elementwise_transpose_256x16x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 387154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 64], [1, 1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 661615
+  },
+  {
+    "signature": "elementwise_4096x64_f32xf32xf16",
+    "base": [
+      {
+        "slot": 42,
+        "dispatch": "main_dispatch_19_elementwise_4096x64_f32xf32xf16",
+        "category": "LayerNorm",
+        "median_ns": 164308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 64,
+        "dispatch": "main_dispatch_19_elementwise_4096x64_f32xf32xf16",
+        "category": "LayerNorm",
+        "median_ns": 132923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 80,
+        "dispatch": "main_dispatch_19_elementwise_4096x64_f32xf32xf16",
+        "category": "LayerNorm",
+        "median_ns": 132538,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 20,
+        "dispatch": "main_dispatch_19_elementwise_4096x64_f32xf32xf16",
+        "category": "LayerNorm",
+        "median_ns": 132000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 58,
+        "dispatch": "main_dispatch_19_elementwise_4096x64_f32xf32xf16",
+        "category": "LayerNorm",
+        "median_ns": 132000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 36,
+        "dispatch": "main_dispatch_19_elementwise_4096x64_f32xf32xf16",
+        "category": "LayerNorm",
+        "median_ns": 130462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 42,
+        "dispatch": "main_dispatch_19_elementwise_4096x64_f32xf32xf16",
+        "category": "LayerNorm",
+        "median_ns": 279308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 58,
+        "dispatch": "main_dispatch_19_elementwise_4096x64_f32xf32xf16",
+        "category": "LayerNorm",
+        "median_ns": 270462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 36,
+        "dispatch": "main_dispatch_19_elementwise_4096x64_f32xf32xf16",
+        "category": "LayerNorm",
+        "median_ns": 215615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 20,
+        "dispatch": "main_dispatch_19_elementwise_4096x64_f32xf32xf16",
+        "category": "LayerNorm",
+        "median_ns": 207769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 64,
+        "dispatch": "main_dispatch_19_elementwise_4096x64_f32xf32xf16",
+        "category": "LayerNorm",
+        "median_ns": 202846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 80,
+        "dispatch": "main_dispatch_19_elementwise_4096x64_f32xf32xf16",
+        "category": "LayerNorm",
+        "median_ns": 197231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 549000
+  },
+  {
+    "signature": "matvec_like_64x64x64_f32",
+    "base": [
+      {
+        "slot": 86,
+        "dispatch": "main_dispatch_85_matvec_like_64x64x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 208385,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 100,
+        "dispatch": "main_dispatch_99_matvec_like_64x64x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 190692,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 101,
+        "dispatch": "main_dispatch_100_matvec_like_64x64x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 438385,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 86,
+        "dispatch": "main_dispatch_85_matvec_like_64x64x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 385538,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      }
+    ],
+    "delta_ns": 424846
+  },
+  {
+    "signature": "matmul_4096x64x48_f16xf16xf32",
+    "base": [
+      {
+        "slot": 16,
+        "dispatch": "main_dispatch_15_matmul_4096x64x48_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 353769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 16,
+        "dispatch": "main_dispatch_15_matmul_4096x64x48_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 777462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 64], [2, 8], [0, 0, 8]]"
+        ]
+      }
+    ],
+    "delta_ns": 423693
+  },
+  {
+    "signature": "elementwise_transpose_64x4x64x16_f32xf16",
+    "base": [
+      {
+        "slot": 76,
+        "dispatch": "main_dispatch_31_elementwise_transpose_64x4x64x16_f32xf16",
+        "category": "Copy",
+        "median_ns": 147000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 32,
+        "dispatch": "main_dispatch_31_elementwise_transpose_64x4x64x16_f32xf16",
+        "category": "Copy",
+        "median_ns": 146231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 54,
+        "dispatch": "main_dispatch_31_elementwise_transpose_64x4x64x16_f32xf16",
+        "category": "Copy",
+        "median_ns": 146231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 54,
+        "dispatch": "main_dispatch_31_elementwise_transpose_64x4x64x16_f32xf16",
+        "category": "Copy",
+        "median_ns": 330154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 32,
+        "dispatch": "main_dispatch_31_elementwise_transpose_64x4x64x16_f32xf16",
+        "category": "Copy",
+        "median_ns": 234077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 76,
+        "dispatch": "main_dispatch_31_elementwise_transpose_64x4x64x16_f32xf16",
+        "category": "Copy",
+        "median_ns": 231923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 356692
+  },
+  {
+    "signature": "transpose_64x64x4x16_f32",
+    "base": [
+      {
+        "slot": 113,
+        "dispatch": "main_dispatch_112_transpose_64x64x4x16_f32",
+        "category": "Copy",
+        "median_ns": 170154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 171,
+        "dispatch": "main_dispatch_112_transpose_64x64x4x16_f32",
+        "category": "Copy",
+        "median_ns": 136000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 142,
+        "dispatch": "main_dispatch_112_transpose_64x64x4x16_f32",
+        "category": "Copy",
+        "median_ns": 130769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 194,
+        "dispatch": "main_dispatch_119_transpose_64x64x4x16_f32",
+        "category": "Copy",
+        "median_ns": 224000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 157,
+        "dispatch": "main_dispatch_119_transpose_64x64x4x16_f32",
+        "category": "Copy",
+        "median_ns": 204692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      },
+      {
+        "slot": 120,
+        "dispatch": "main_dispatch_119_transpose_64x64x4x16_f32",
+        "category": "Copy",
+        "median_ns": 202462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 1, 4, 16], [0, 1, 1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 194231
+  },
+  {
+    "signature": "elementwise_106112_f32",
+    "base": [
+      {
+        "slot": 193,
+        "dispatch": "main_dispatch_192_elementwise_106112_f32",
+        "category": "Elementwise",
+        "median_ns": 1105539,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[16], [1]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 218,
+        "dispatch": "main_dispatch_217_elementwise_106112_f32",
+        "category": "Elementwise",
+        "median_ns": 1245462,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[16], [1]]"
+        ]
+      }
+    ],
+    "delta_ns": 139923
+  },
+  {
+    "signature": "transpose_64x192_f16",
+    "base": [],
+    "packed": [
+      {
+        "slot": 207,
+        "dispatch": "main_dispatch_132_transpose_64x192_f16",
+        "category": "Copy",
+        "median_ns": 44923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 170,
+        "dispatch": "main_dispatch_132_transpose_64x192_f16",
+        "category": "Copy",
+        "median_ns": 43000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 133,
+        "dispatch": "main_dispatch_132_transpose_64x192_f16",
+        "category": "Copy",
+        "median_ns": 38077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 126000
+  },
+  {
+    "signature": "elementwise_transpose_512x4x8x12_i8xf16",
+    "base": [
+      {
+        "slot": 15,
+        "dispatch": "main_dispatch_14_elementwise_transpose_512x4x8x12_i8xf16",
+        "category": "Copy",
+        "median_ns": 94077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 2, 8, 4], [0, 1, 1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 15,
+        "dispatch": "main_dispatch_14_elementwise_transpose_512x4x8x12_i8xf16",
+        "category": "Copy",
+        "median_ns": 200692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 2, 8, 4], [0, 1, 1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 106615
+  },
+  {
+    "signature": "transpose_64x128_f16",
+    "base": [],
+    "packed": [
+      {
+        "slot": 182,
+        "dispatch": "main_dispatch_107_transpose_64x128_f16",
+        "category": "Copy",
+        "median_ns": 28077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 145,
+        "dispatch": "main_dispatch_107_transpose_64x128_f16",
+        "category": "Copy",
+        "median_ns": 24923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 108,
+        "dispatch": "main_dispatch_107_transpose_64x128_f16",
+        "category": "Copy",
+        "median_ns": 22846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 75846
+  },
+  {
+    "signature": "elementwise_64x4096_f32",
+    "base": [
+      {
+        "slot": 17,
+        "dispatch": "main_dispatch_16_elementwise_64x4096_f32",
+        "category": "Elementwise",
+        "median_ns": 261923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 17,
+        "dispatch": "main_dispatch_16_elementwise_64x4096_f32",
+        "category": "Elementwise",
+        "median_ns": 334385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 72462
+  },
+  {
+    "signature": "transpose_128x64_f16",
+    "base": [],
+    "packed": [
+      {
+        "slot": 177,
+        "dispatch": "main_dispatch_102_transpose_128x64_f16",
+        "category": "Copy",
+        "median_ns": 25308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 140,
+        "dispatch": "main_dispatch_102_transpose_128x64_f16",
+        "category": "Copy",
+        "median_ns": 23462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 103,
+        "dispatch": "main_dispatch_102_transpose_128x64_f16",
+        "category": "Copy",
+        "median_ns": 21923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 70693
+  },
+  {
+    "signature": "transpose_64x64_f16",
+    "base": [],
+    "packed": [
+      {
+        "slot": 189,
+        "dispatch": "main_dispatch_114_transpose_64x64_f16",
+        "category": "Copy",
+        "median_ns": 17231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 152,
+        "dispatch": "main_dispatch_114_transpose_64x64_f16",
+        "category": "Copy",
+        "median_ns": 16077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 115,
+        "dispatch": "main_dispatch_114_transpose_64x64_f16",
+        "category": "Copy",
+        "median_ns": 14846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 48154
+  },
+  {
+    "signature": "matmul_64x10x64_f16xf16xf32",
+    "base": [
+      {
+        "slot": 87,
+        "dispatch": "main_dispatch_86_matmul_64x10x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 53538,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 87,
+        "dispatch": "main_dispatch_86_matmul_64x10x64_f16xf16xf32",
+        "category": "Forward matmul",
+        "median_ns": 100077,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      }
+    ],
+    "delta_ns": 46539
+  },
+  {
+    "signature": "elementwise_transpose_192x64_f16xf32",
+    "base": [
+      {
+        "slot": 185,
+        "dispatch": "main_dispatch_126_elementwise_transpose_192x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 13000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 127,
+        "dispatch": "main_dispatch_126_elementwise_transpose_192x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 12692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 156,
+        "dispatch": "main_dispatch_126_elementwise_transpose_192x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 12385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 211,
+        "dispatch": "main_dispatch_136_elementwise_transpose_192x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 28538,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 174,
+        "dispatch": "main_dispatch_136_elementwise_transpose_192x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 27692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 137,
+        "dispatch": "main_dispatch_136_elementwise_transpose_192x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 24692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 42845
+  },
+  {
+    "signature": "elementwise_transpose_64x128_f16xf32",
+    "base": [
+      {
+        "slot": 132,
+        "dispatch": "main_dispatch_102_elementwise_transpose_64x128_f16xf32",
+        "category": "Copy",
+        "median_ns": 12615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 161,
+        "dispatch": "main_dispatch_102_elementwise_transpose_64x128_f16xf32",
+        "category": "Copy",
+        "median_ns": 12385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 103,
+        "dispatch": "main_dispatch_102_elementwise_transpose_64x128_f16xf32",
+        "category": "Copy",
+        "median_ns": 12231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 181,
+        "dispatch": "main_dispatch_106_elementwise_transpose_64x128_f16xf32",
+        "category": "Copy",
+        "median_ns": 27462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 144,
+        "dispatch": "main_dispatch_106_elementwise_transpose_64x128_f16xf32",
+        "category": "Copy",
+        "median_ns": 24923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 107,
+        "dispatch": "main_dispatch_106_elementwise_transpose_64x128_f16xf32",
+        "category": "Copy",
+        "median_ns": 23769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 38923
+  },
+  {
+    "signature": "elementwise_transpose_128x64_f16xf32",
+    "base": [
+      {
+        "slot": 135,
+        "dispatch": "main_dispatch_105_elementwise_transpose_128x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 10154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 164,
+        "dispatch": "main_dispatch_105_elementwise_transpose_128x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 9462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 106,
+        "dispatch": "main_dispatch_105_elementwise_transpose_128x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 9000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 186,
+        "dispatch": "main_dispatch_111_elementwise_transpose_128x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 21000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 149,
+        "dispatch": "main_dispatch_111_elementwise_transpose_128x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 19385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 112,
+        "dispatch": "main_dispatch_111_elementwise_transpose_128x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 17846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 29615
+  },
+  {
+    "signature": "matmul_10x64x64_f32xf16xf32",
+    "base": [
+      {
+        "slot": 97,
+        "dispatch": "main_dispatch_96_matmul_10x64x64_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 25846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[10, 32], [5, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 99,
+        "dispatch": "main_dispatch_98_matmul_10x64x64_f32xf16xf32",
+        "category": "dW matmul",
+        "median_ns": 53538,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[10, 32], [5, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 27692
+  },
+  {
+    "signature": "elementwise_transpose_64x64_f16xf32",
+    "base": [
+      {
+        "slot": 169,
+        "dispatch": "main_dispatch_110_elementwise_transpose_64x64_f16xf32",
+        "category": "LayerNorm",
+        "median_ns": 6769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 140,
+        "dispatch": "main_dispatch_110_elementwise_transpose_64x64_f16xf32",
+        "category": "LayerNorm",
+        "median_ns": 6462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 111,
+        "dispatch": "main_dispatch_110_elementwise_transpose_64x64_f16xf32",
+        "category": "LayerNorm",
+        "median_ns": 6385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 193,
+        "dispatch": "main_dispatch_118_elementwise_transpose_64x64_f16xf32",
+        "category": "LayerNorm",
+        "median_ns": 14154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 156,
+        "dispatch": "main_dispatch_118_elementwise_transpose_64x64_f16xf32",
+        "category": "LayerNorm",
+        "median_ns": 13000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      },
+      {
+        "slot": 119,
+        "dispatch": "main_dispatch_118_elementwise_transpose_64x64_f16xf32",
+        "category": "LayerNorm",
+        "median_ns": 12308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 19846
+  },
+  {
+    "signature": "matmul_64x64x10_f32xf16xf32",
+    "base": [
+      {
+        "slot": 99,
+        "dispatch": "main_dispatch_98_matmul_64x64x10_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 10538,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 2]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 98,
+        "dispatch": "main_dispatch_97_matmul_64x64x10_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 25308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 2]]"
+        ]
+      }
+    ],
+    "delta_ns": 14770
+  },
+  {
+    "signature": "reduction_64x10_f32",
+    "base": [
+      {
+        "slot": 88,
+        "dispatch": "main_dispatch_87_reduction_64x10_f32",
+        "category": "Softmax",
+        "median_ns": 10462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[16], [1], [0, 2]]"
+        ]
+      },
+      {
+        "slot": 96,
+        "dispatch": "main_dispatch_95_reduction_64x10_f32",
+        "category": "Softmax",
+        "median_ns": 4308,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[16], [1], [0, 2]]"
+        ]
+      },
+      {
+        "slot": 89,
+        "dispatch": "main_dispatch_88_reduction_64x10_f32",
+        "category": "Softmax",
+        "median_ns": 3385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[16], [1], [0, 2]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 88,
+        "dispatch": "main_dispatch_87_reduction_64x10_f32",
+        "category": "Softmax",
+        "median_ns": 17154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[16], [1], [0, 2]]"
+        ]
+      },
+      {
+        "slot": 96,
+        "dispatch": "main_dispatch_95_reduction_64x10_f32",
+        "category": "Softmax",
+        "median_ns": 7077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[16], [1], [0, 2]]"
+        ]
+      },
+      {
+        "slot": 89,
+        "dispatch": "main_dispatch_88_reduction_64x10_f32",
+        "category": "Softmax",
+        "median_ns": 6077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[16], [1], [0, 2]]"
+        ]
+      }
+    ],
+    "delta_ns": 12153
+  },
+  {
+    "signature": "elementwise_transpose_64x48_f16xf32",
+    "base": [
+      {
+        "slot": 192,
+        "dispatch": "main_dispatch_191_elementwise_transpose_64x48_f16xf32",
+        "category": "Copy",
+        "median_ns": 8000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 16], [1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 217,
+        "dispatch": "main_dispatch_216_elementwise_transpose_64x48_f16xf32",
+        "category": "Copy",
+        "median_ns": 15615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[4, 16], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 7615
+  },
+  {
+    "signature": "transpose_64x10_f16",
+    "base": [],
+    "packed": [
+      {
+        "slot": 97,
+        "dispatch": "main_dispatch_96_transpose_64x10_f16",
+        "category": "Copy",
+        "median_ns": 6385,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[8, 2], [1, 1]]"
+        ]
+      }
+    ],
+    "delta_ns": 6385
+  },
+  {
+    "signature": "elementwise_transpose_10x64_f16xf32",
+    "base": [
+      {
+        "slot": 98,
+        "dispatch": "main_dispatch_97_elementwise_transpose_10x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 4077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 100,
+        "dispatch": "main_dispatch_99_elementwise_transpose_10x64_f16xf32",
+        "category": "Copy",
+        "median_ns": 8000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[1, 64], [1, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": 3923
+  },
+  {
+    "signature": "elementwise_broadcast_64x10_i32xf32",
+    "base": [
+      {
+        "slot": 91,
+        "dispatch": "main_dispatch_90_elementwise_broadcast_64x10_i32xf32",
+        "category": "Elementwise",
+        "median_ns": 3692,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[8, 2], [1, 1]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 91,
+        "dispatch": "main_dispatch_90_elementwise_broadcast_64x10_i32xf32",
+        "category": "Elementwise",
+        "median_ns": 6538,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[8, 2], [1, 1]]"
+        ]
+      }
+    ],
+    "delta_ns": 2846
+  },
+  {
+    "signature": "elementwise_64x10_f32",
+    "base": [
+      {
+        "slot": 90,
+        "dispatch": "main_dispatch_89_elementwise_64x10_f32",
+        "category": "Softmax",
+        "median_ns": 4308,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[8, 2], [1, 1]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 90,
+        "dispatch": "main_dispatch_89_elementwise_64x10_f32",
+        "category": "Softmax",
+        "median_ns": 7077,
+        "pipeline": "SPIRVBaseDistribute",
+        "tile_sizes": [
+          "[[8, 2], [1, 1]]"
+        ]
+      }
+    ],
+    "delta_ns": 2769
+  },
+  {
+    "signature": "matvec_like_64x10_f32",
+    "base": [
+      {
+        "slot": 92,
+        "dispatch": "main_dispatch_91_matvec_like_64x10_f32",
+        "category": "Softmax",
+        "median_ns": 3769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[16], [1], [0, 2]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 92,
+        "dispatch": "main_dispatch_91_matvec_like_64x10_f32",
+        "category": "Softmax",
+        "median_ns": 6385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[16], [1], [0, 2]]"
+        ]
+      }
+    ],
+    "delta_ns": 2616
+  },
+  {
+    "signature": "elementwise_640_f32",
+    "base": [
+      {
+        "slot": 95,
+        "dispatch": "main_dispatch_94_elementwise_640_f32",
+        "category": "Elementwise",
+        "median_ns": 3692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 95,
+        "dispatch": "main_dispatch_94_elementwise_640_f32",
+        "category": "Elementwise",
+        "median_ns": 6077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "delta_ns": 2385
+  },
+  {
+    "signature": "reduction_64_f32",
+    "base": [
+      {
+        "slot": 93,
+        "dispatch": "main_dispatch_92_reduction_64_f32",
+        "category": "Elementwise",
+        "median_ns": 3462,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[], [64]]",
+          "[[], [64]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 93,
+        "dispatch": "main_dispatch_92_reduction_64_f32",
+        "category": "Elementwise",
+        "median_ns": 5769,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[], [64]]",
+          "[[], [64]]"
+        ]
+      }
+    ],
+    "delta_ns": 2307
+  },
+  {
+    "signature": "elementwise",
+    "base": [
+      {
+        "slot": 94,
+        "dispatch": "main_dispatch_93_elementwise",
+        "category": "Elementwise",
+        "median_ns": 3769,
+        "pipeline": "SPIRVBaseLowering",
+        "tile_sizes": []
+      }
+    ],
+    "packed": [
+      {
+        "slot": 94,
+        "dispatch": "main_dispatch_93_elementwise",
+        "category": "Elementwise",
+        "median_ns": 5615,
+        "pipeline": "SPIRVBaseLowering",
+        "tile_sizes": []
+      }
+    ],
+    "delta_ns": 1846
+  },
+  {
+    "signature": "elementwise_640_f32xf16",
+    "base": [
+      {
+        "slot": 14,
+        "dispatch": "main_dispatch_13_elementwise_640_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 5231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 14,
+        "dispatch": "main_dispatch_13_elementwise_640_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 6769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "delta_ns": 1538
+  },
+  {
+    "signature": "elementwise_3072_f32xf16",
+    "base": [
+      {
+        "slot": 1,
+        "dispatch": "main_dispatch_0_elementwise_3072_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 11154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 1,
+        "dispatch": "main_dispatch_0_elementwise_3072_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 9615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "delta_ns": -1539
+  },
+  {
+    "signature": "elementwise_4096_f32xf16",
+    "base": [
+      {
+        "slot": 7,
+        "dispatch": "main_dispatch_2_elementwise_4096_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 10846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 3,
+        "dispatch": "main_dispatch_2_elementwise_4096_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 10462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 11,
+        "dispatch": "main_dispatch_2_elementwise_4096_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 7615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 11,
+        "dispatch": "main_dispatch_2_elementwise_4096_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 8692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 3,
+        "dispatch": "main_dispatch_2_elementwise_4096_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 8615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 7,
+        "dispatch": "main_dispatch_2_elementwise_4096_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 8538,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "delta_ns": -3078
+  },
+  {
+    "signature": "elementwise_12288_f32xf16",
+    "base": [
+      {
+        "slot": 2,
+        "dispatch": "main_dispatch_1_elementwise_12288_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 24615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 10,
+        "dispatch": "main_dispatch_1_elementwise_12288_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 24615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 6,
+        "dispatch": "main_dispatch_1_elementwise_12288_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 22385,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 2,
+        "dispatch": "main_dispatch_1_elementwise_12288_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 15692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 6,
+        "dispatch": "main_dispatch_1_elementwise_12288_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 15000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 10,
+        "dispatch": "main_dispatch_1_elementwise_12288_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 15000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "delta_ns": -25923
+  },
+  {
+    "signature": "elementwise_8192_f32xf16",
+    "base": [
+      {
+        "slot": 9,
+        "dispatch": "main_dispatch_3_elementwise_8192_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 18692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 8,
+        "dispatch": "main_dispatch_3_elementwise_8192_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 17231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 4,
+        "dispatch": "main_dispatch_3_elementwise_8192_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 17154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 5,
+        "dispatch": "main_dispatch_3_elementwise_8192_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 16615,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 12,
+        "dispatch": "main_dispatch_3_elementwise_8192_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 14077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 13,
+        "dispatch": "main_dispatch_3_elementwise_8192_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 12077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 12,
+        "dispatch": "main_dispatch_3_elementwise_8192_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 11077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 8,
+        "dispatch": "main_dispatch_3_elementwise_8192_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 11000,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 9,
+        "dispatch": "main_dispatch_3_elementwise_8192_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 10769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 13,
+        "dispatch": "main_dispatch_3_elementwise_8192_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 10769,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 5,
+        "dispatch": "main_dispatch_3_elementwise_8192_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 10692,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      },
+      {
+        "slot": 4,
+        "dispatch": "main_dispatch_3_elementwise_8192_f32xf16",
+        "category": "Elementwise",
+        "median_ns": 10538,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[64], [4]]"
+        ]
+      }
+    ],
+    "delta_ns": -31001
+  },
+  {
+    "signature": "matmul_4096x128x64_f32xf16xf32",
+    "base": [
+      {
+        "slot": 104,
+        "dispatch": "main_dispatch_103_matmul_4096x128x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2881846,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 133,
+        "dispatch": "main_dispatch_103_matmul_4096x128x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2836923,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 162,
+        "dispatch": "main_dispatch_103_matmul_4096x128x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2817462,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "packed": [
+      {
+        "slot": 178,
+        "dispatch": "main_dispatch_103_matmul_4096x128x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2991077,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 141,
+        "dispatch": "main_dispatch_103_matmul_4096x128x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2810231,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      },
+      {
+        "slot": 104,
+        "dispatch": "main_dispatch_103_matmul_4096x128x64_f32xf16xf32",
+        "category": "dX matmul",
+        "median_ns": 2470154,
+        "pipeline": "SPIRVBaseVectorize",
+        "tile_sizes": [
+          "[[8, 32], [4, 4], [0, 0, 4]]"
+        ]
+      }
+    ],
+    "delta_ns": -264769
+  },
+  {
+    "signature": "reduction_64x64x64_f32",
+    "base": [
+      {
+        "slot": 167,
+        "dispatch": "main_dispatch_108_reduction_64x64x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 659385,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 130,
+        "dispatch": "main_dispatch_108_reduction_64x64x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 657538,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 109,
+        "dispatch": "main_dispatch_108_reduction_64x64x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 639077,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 159,
+        "dispatch": "main_dispatch_108_reduction_64x64x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 629231,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 138,
+        "dispatch": "main_dispatch_108_reduction_64x64x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 600923,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      },
+      {
+        "slot": 101,
+        "dispatch": "main_dispatch_100_reduction_64x64x64_f32",
+        "category": "LayerNorm",
+        "median_ns": 519692,
+        "pipeline": "SPIRVSubgroupReduce",
+        "tile_sizes": [
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]",
+          "[[1, 1], [0, 0, 64]]"
+        ]
+      }
+    ],
+    "packed": [],
+    "delta_ns": -3705846
+  }
+]

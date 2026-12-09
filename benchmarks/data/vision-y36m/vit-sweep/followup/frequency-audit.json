@@ -1,0 +1,23 @@
+{
+  "event_filter": "power/gpu_frequency",
+  "traces": {
+    "frequency-1.trace": {
+      "sha256": "09e31f51759695ce6c16af6a382dc9c0540255aace374adc6a2effddf1f187b0",
+      "packets": 27,
+      "ftrace_bundles": 14,
+      "ftrace_events": 0
+    },
+    "frequency-100.trace": {
+      "sha256": "99ea6aab35bc52fe20e6dd16702246aed6d559fc9c8a81920280237db304a0eb",
+      "packets": 19,
+      "ftrace_bundles": 6,
+      "ftrace_events": 0
+    },
+    "frequency-400.trace": {
+      "sha256": "3fc01dbc249e82904ed6d32fef2e806c5355c2e18c6c0d07ffde603685e974d9",
+      "packets": 36,
+      "ftrace_bundles": 23,
+      "ftrace_events": 0
+    }
+  }
+}

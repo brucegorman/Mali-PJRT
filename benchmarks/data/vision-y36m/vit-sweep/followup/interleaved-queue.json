@@ -1,0 +1,2768 @@
+{
+  "400": {
+    "samples": [
+      {
+        "n": 400,
+        "mode": "off",
+        "round": 1,
+        "before": {
+          "clock_boottime_ns": 260965330968614,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.873,
+            "GPU": 32.873
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260965404764537,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.873,
+            "GPU": 32.873
+          },
+          "status": 0
+        },
+        "start_ns": 260965331232922,
+        "end_ns": 260965362484537,
+        "step": 1,
+        "gpu_ns": [],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2393000,
+            4164000,
+            21627077,
+            443693
+          ]
+        ],
+        "wall_ns": 30454539
+      },
+      {
+        "n": 400,
+        "mode": "whole",
+        "round": 1,
+        "before": {
+          "clock_boottime_ns": 260965447359922,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.873,
+            "GPU": 32.873
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260965503252922,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.873,
+            "GPU": 32.873
+          },
+          "status": 0
+        },
+        "start_ns": 260965447393461,
+        "end_ns": 260965459496537,
+        "step": 1,
+        "gpu_ns": [
+          2483615
+        ],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3389769,
+            294231,
+            5683615,
+            480000
+          ]
+        ],
+        "wall_ns": 11313770
+      },
+      {
+        "n": 400,
+        "mode": "detail",
+        "round": 1,
+        "before": {
+          "clock_boottime_ns": 260965544166999,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.644,
+            "GPU": 32.644
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260965603766999,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.644,
+            "GPU": 32.644
+          },
+          "status": 0
+        },
+        "start_ns": 260965544200307,
+        "end_ns": 260965559054076,
+        "step": 1,
+        "gpu_ns": [],
+        "dispatches": [
+          [
+            400,
+            0,
+            0,
+            2636846,
+            0
+          ]
+        ],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3945000,
+            522770,
+            6623076,
+            1227308
+          ]
+        ],
+        "wall_ns": 14065770
+      },
+      {
+        "n": 400,
+        "mode": "off",
+        "round": 2,
+        "before": {
+          "clock_boottime_ns": 260965646966768,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.644,
+            "GPU": 32.644
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260965722239614,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.644,
+            "GPU": 32.644
+          },
+          "status": 0
+        },
+        "start_ns": 260965647000307,
+        "end_ns": 260965677823999,
+        "step": 2,
+        "gpu_ns": [],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2591462,
+            4081154,
+            21653615,
+            425539
+          ]
+        ],
+        "wall_ns": 30088077
+      },
+      {
+        "n": 400,
+        "mode": "detail",
+        "round": 2,
+        "before": {
+          "clock_boottime_ns": 260965767902153,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.644,
+            "GPU": 32.644
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260965827672614,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.644,
+            "GPU": 32.644
+          },
+          "status": 0
+        },
+        "start_ns": 260965767939614,
+        "end_ns": 260965782827614,
+        "step": 2,
+        "gpu_ns": [],
+        "dispatches": [
+          [
+            400,
+            0,
+            0,
+            2636000,
+            0
+          ]
+        ],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3106384,
+            308385,
+            7718462,
+            1032538
+          ]
+        ],
+        "wall_ns": 13998539
+      },
+      {
+        "n": 400,
+        "mode": "whole",
+        "round": 2,
+        "before": {
+          "clock_boottime_ns": 260965868626999,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.644,
+            "GPU": 32.644
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260965927639999,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.644,
+            "GPU": 32.644
+          },
+          "status": 0
+        },
+        "start_ns": 260965868658461,
+        "end_ns": 260965881820230,
+        "step": 2,
+        "gpu_ns": [
+          2605769
+        ],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2936231,
+            194154,
+            6958154,
+            518769
+          ]
+        ],
+        "wall_ns": 12126692
+      },
+      {
+        "n": 400,
+        "mode": "whole",
+        "round": 3,
+        "before": {
+          "clock_boottime_ns": 260965978230999,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.017,
+            "GPU": 32.017
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260966037832614,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.017,
+            "GPU": 32.017
+          },
+          "status": 0
+        },
+        "start_ns": 260965978266153,
+        "end_ns": 260965990453153,
+        "step": 3,
+        "gpu_ns": [
+          2618231
+        ],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2686462,
+            105846,
+            6307077,
+            615154
+          ]
+        ],
+        "wall_ns": 11302461
+      },
+      {
+        "n": 400,
+        "mode": "off",
+        "round": 3,
+        "before": {
+          "clock_boottime_ns": 260966082035076,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.017,
+            "GPU": 32.017
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260966156530691,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.017,
+            "GPU": 32.017
+          },
+          "status": 0
+        },
+        "start_ns": 260966082069768,
+        "end_ns": 260966114876307,
+        "step": 3,
+        "gpu_ns": [],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2657538,
+            5953538,
+            21520693,
+            487615
+          ]
+        ],
+        "wall_ns": 32095077
+      },
+      {
+        "n": 400,
+        "mode": "detail",
+        "round": 3,
+        "before": {
+          "clock_boottime_ns": 260966197883614,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.017,
+            "GPU": 32.017
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260966255511076,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.017,
+            "GPU": 32.017
+          },
+          "status": 0
+        },
+        "start_ns": 260966197943076,
+        "end_ns": 260966211550691,
+        "step": 3,
+        "gpu_ns": [],
+        "dispatches": [
+          [
+            400,
+            0,
+            0,
+            2556308,
+            0
+          ]
+        ],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3345616,
+            360307,
+            6155693,
+            1111000
+          ]
+        ],
+        "wall_ns": 12743461
+      },
+      {
+        "n": 400,
+        "mode": "whole",
+        "round": 4,
+        "before": {
+          "clock_boottime_ns": 260966299316538,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.017,
+            "GPU": 32.017
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260966353727614,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 32.017,
+            "GPU": 32.017
+          },
+          "status": 0
+        },
+        "start_ns": 260966299350691,
+        "end_ns": 260966312415691,
+        "step": 4,
+        "gpu_ns": [
+          2601539
+        ],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2629923,
+            108231,
+            7428385,
+            511077
+          ]
+        ],
+        "wall_ns": 12401000
+      },
+      {
+        "n": 400,
+        "mode": "detail",
+        "round": 4,
+        "before": {
+          "clock_boottime_ns": 260966397204845,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.819,
+            "GPU": 31.819
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260966451372845,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.819,
+            "GPU": 31.819
+          },
+          "status": 0
+        },
+        "start_ns": 260966397307384,
+        "end_ns": 260966412766768,
+        "step": 4,
+        "gpu_ns": [],
+        "dispatches": [
+          [
+            400,
+            0,
+            0,
+            2640000,
+            0
+          ]
+        ],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3073539,
+            299077,
+            8327077,
+            1136000
+          ]
+        ],
+        "wall_ns": 14568230
+      },
+      {
+        "n": 400,
+        "mode": "off",
+        "round": 4,
+        "before": {
+          "clock_boottime_ns": 260966496916307,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.819,
+            "GPU": 31.819
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260966574482691,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.819,
+            "GPU": 31.819
+          },
+          "status": 0
+        },
+        "start_ns": 260966496952614,
+        "end_ns": 260966527849461,
+        "step": 4,
+        "gpu_ns": [],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2536693,
+            4189846,
+            21445230,
+            405847
+          ]
+        ],
+        "wall_ns": 30031077
+      },
+      {
+        "n": 400,
+        "mode": "detail",
+        "round": 5,
+        "before": {
+          "clock_boottime_ns": 260966620794768,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.819,
+            "GPU": 31.819
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260966681066384,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.819,
+            "GPU": 31.819
+          },
+          "status": 0
+        },
+        "start_ns": 260966620861845,
+        "end_ns": 260966635107614,
+        "step": 5,
+        "gpu_ns": [],
+        "dispatches": [
+          [
+            400,
+            0,
+            0,
+            2675769,
+            0
+          ]
+        ],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2964923,
+            352000,
+            6954846,
+            1105770
+          ]
+        ],
+        "wall_ns": 13336923
+      },
+      {
+        "n": 400,
+        "mode": "off",
+        "round": 5,
+        "before": {
+          "clock_boottime_ns": 260966725741461,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.819,
+            "GPU": 31.819
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260966800344230,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.406,
+            "GPU": 31.406
+          },
+          "status": 0
+        },
+        "start_ns": 260966725807076,
+        "end_ns": 260966757023999,
+        "step": 5,
+        "gpu_ns": [],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            5088615,
+            3050077,
+            20058462,
+            574231
+          ]
+        ],
+        "wall_ns": 30505000
+      },
+      {
+        "n": 400,
+        "mode": "whole",
+        "round": 5,
+        "before": {
+          "clock_boottime_ns": 260966848081845,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.406,
+            "GPU": 31.406
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260966910661538,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.406,
+            "GPU": 31.406
+          },
+          "status": 0
+        },
+        "start_ns": 260966848174076,
+        "end_ns": 260966865414384,
+        "step": 5,
+        "gpu_ns": [
+          2552231
+        ],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            6529616,
+            465769,
+            5507461,
+            1014385
+          ]
+        ],
+        "wall_ns": 15997461
+      },
+      {
+        "n": 400,
+        "mode": "detail",
+        "round": 6,
+        "before": {
+          "clock_boottime_ns": 260966953579922,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.406,
+            "GPU": 31.406
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260967007002999,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.406,
+            "GPU": 31.406
+          },
+          "status": 0
+        },
+        "start_ns": 260966953615922,
+        "end_ns": 260966967054691,
+        "step": 6,
+        "gpu_ns": [],
+        "dispatches": [
+          [
+            400,
+            0,
+            0,
+            2632462,
+            0
+          ]
+        ],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3081307,
+            293231,
+            6225769,
+            1186770
+          ]
+        ],
+        "wall_ns": 12529539
+      },
+      {
+        "n": 400,
+        "mode": "whole",
+        "round": 6,
+        "before": {
+          "clock_boottime_ns": 260967050534384,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.406,
+            "GPU": 31.406
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260967104276307,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.406,
+            "GPU": 31.406
+          },
+          "status": 0
+        },
+        "start_ns": 260967050570384,
+        "end_ns": 260967061587307,
+        "step": 6,
+        "gpu_ns": [
+          2620077
+        ],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2666154,
+            105461,
+            5582154,
+            618769
+          ]
+        ],
+        "wall_ns": 10241231
+      },
+      {
+        "n": 400,
+        "mode": "off",
+        "round": 6,
+        "before": {
+          "clock_boottime_ns": 260967148597768,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.406,
+            "GPU": 31.406
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260967228492307,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "start_ns": 260967148672845,
+        "end_ns": 260967184484922,
+        "step": 6,
+        "gpu_ns": [],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3544077,
+            6355308,
+            22440384,
+            716539
+          ]
+        ],
+        "wall_ns": 34998462
+      },
+      {
+        "n": 400,
+        "mode": "off",
+        "round": 7,
+        "before": {
+          "clock_boottime_ns": 260967274030384,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260967350657845,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "start_ns": 260967274067076,
+        "end_ns": 260967309117768,
+        "step": 7,
+        "gpu_ns": [],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            4268846,
+            4717000,
+            22658154,
+            432846
+          ]
+        ],
+        "wall_ns": 34084308
+      },
+      {
+        "n": 400,
+        "mode": "whole",
+        "round": 7,
+        "before": {
+          "clock_boottime_ns": 260967394569461,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260967446546384,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "start_ns": 260967394601153,
+        "end_ns": 260967407060845,
+        "step": 7,
+        "gpu_ns": [
+          2452923
+        ],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2637462,
+            155461,
+            6756000,
+            481769
+          ]
+        ],
+        "wall_ns": 11870231
+      },
+      {
+        "n": 400,
+        "mode": "detail",
+        "round": 7,
+        "before": {
+          "clock_boottime_ns": 260967489735922,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260967557746384,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "start_ns": 260967489759691,
+        "end_ns": 260967506423076,
+        "step": 7,
+        "gpu_ns": [],
+        "dispatches": [
+          [
+            400,
+            0,
+            0,
+            2530000,
+            0
+          ]
+        ],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            5499769,
+            562461,
+            7112924,
+            1063615
+          ]
+        ],
+        "wall_ns": 15910384
+      },
+      {
+        "n": 400,
+        "mode": "off",
+        "round": 8,
+        "before": {
+          "clock_boottime_ns": 260967601661768,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260967680166691,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.131,
+            "GPU": 31.131
+          },
+          "status": 0
+        },
+        "start_ns": 260967601744538,
+        "end_ns": 260967636902691,
+        "step": 8,
+        "gpu_ns": [],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            5128307,
+            5733539,
+            20869923,
+            450384
+          ]
+        ],
+        "wall_ns": 34249308
+      },
+      {
+        "n": 400,
+        "mode": "detail",
+        "round": 8,
+        "before": {
+          "clock_boottime_ns": 260967728051384,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.131,
+            "GPU": 31.131
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260967787823691,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.131,
+            "GPU": 31.131
+          },
+          "status": 0
+        },
+        "start_ns": 260967728088538,
+        "end_ns": 260967743319922,
+        "step": 8,
+        "gpu_ns": [],
+        "dispatches": [
+          [
+            400,
+            0,
+            0,
+            2674846,
+            0
+          ]
+        ],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3089000,
+            253769,
+            8119154,
+            1097231
+          ]
+        ],
+        "wall_ns": 14527692
+      },
+      {
+        "n": 400,
+        "mode": "whole",
+        "round": 8,
+        "before": {
+          "clock_boottime_ns": 260967830090461,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.131,
+            "GPU": 31.131
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260967887839307,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.131,
+            "GPU": 31.131
+          },
+          "status": 0
+        },
+        "start_ns": 260967830127384,
+        "end_ns": 260967843911615,
+        "step": 8,
+        "gpu_ns": [
+          2613616
+        ],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3071384,
+            191385,
+            7094154,
+            525461
+          ]
+        ],
+        "wall_ns": 13134461
+      },
+      {
+        "n": 400,
+        "mode": "whole",
+        "round": 9,
+        "before": {
+          "clock_boottime_ns": 260967932241461,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.131,
+            "GPU": 31.131
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260967985400230,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.131,
+            "GPU": 31.131
+          },
+          "status": 0
+        },
+        "start_ns": 260967932273845,
+        "end_ns": 260967945687691,
+        "step": 9,
+        "gpu_ns": [
+          2604308
+        ],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2612000,
+            139000,
+            7371769,
+            574154
+          ]
+        ],
+        "wall_ns": 12634461
+      },
+      {
+        "n": 400,
+        "mode": "off",
+        "round": 9,
+        "before": {
+          "clock_boottime_ns": 260968028562691,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.131,
+            "GPU": 31.131
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260968106931384,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.177,
+            "GPU": 31.177
+          },
+          "status": 0
+        },
+        "start_ns": 260968028643384,
+        "end_ns": 260968061171384,
+        "step": 9,
+        "gpu_ns": [],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2329153,
+            5190154,
+            21385846,
+            475462
+          ]
+        ],
+        "wall_ns": 31416538
+      },
+      {
+        "n": 400,
+        "mode": "detail",
+        "round": 9,
+        "before": {
+          "clock_boottime_ns": 260968150837845,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.177,
+            "GPU": 31.177
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260968205746691,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.177,
+            "GPU": 31.177
+          },
+          "status": 0
+        },
+        "start_ns": 260968150922076,
+        "end_ns": 260968169921461,
+        "step": 9,
+        "gpu_ns": [],
+        "dispatches": [
+          [
+            400,
+            0,
+            0,
+            2696616,
+            0
+          ]
+        ],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            7031000,
+            538461,
+            6122539,
+            1873769
+          ]
+        ],
+        "wall_ns": 17972538
+      },
+      {
+        "n": 400,
+        "mode": "whole",
+        "round": 10,
+        "before": {
+          "clock_boottime_ns": 260968254032922,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.177,
+            "GPU": 31.177
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260968311165538,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.177,
+            "GPU": 31.177
+          },
+          "status": 0
+        },
+        "start_ns": 260968254102691,
+        "end_ns": 260968268704845,
+        "step": 10,
+        "gpu_ns": [
+          2613846
+        ],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            4160538,
+            174231,
+            6542692,
+            900000
+          ]
+        ],
+        "wall_ns": 13853846
+      },
+      {
+        "n": 400,
+        "mode": "detail",
+        "round": 10,
+        "before": {
+          "clock_boottime_ns": 260968352236307,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.177,
+            "GPU": 31.177
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260968415851384,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.177,
+            "GPU": 31.177
+          },
+          "status": 0
+        },
+        "start_ns": 260968352321230,
+        "end_ns": 260968370183691,
+        "step": 10,
+        "gpu_ns": [],
+        "dispatches": [
+          [
+            400,
+            0,
+            0,
+            2630231,
+            0
+          ]
+        ],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            5814539,
+            447076,
+            5930154,
+            2330770
+          ]
+        ],
+        "wall_ns": 16753616
+      },
+      {
+        "n": 400,
+        "mode": "off",
+        "round": 10,
+        "before": {
+          "clock_boottime_ns": 260968458847999,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.177,
+            "GPU": 31.177
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260968533398768,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "start_ns": 260968458927999,
+        "end_ns": 260968492208230,
+        "step": 10,
+        "gpu_ns": [],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3794231,
+            6781538,
+            18863000,
+            673539
+          ]
+        ],
+        "wall_ns": 32332846
+      },
+      {
+        "n": 400,
+        "mode": "detail",
+        "round": 11,
+        "before": {
+          "clock_boottime_ns": 260968575511691,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260968633420615,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "start_ns": 260968575549153,
+        "end_ns": 260968589929153,
+        "step": 11,
+        "gpu_ns": [],
+        "dispatches": [
+          [
+            400,
+            0,
+            0,
+            2680923,
+            0
+          ]
+        ],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3045616,
+            269769,
+            7454231,
+            1089230
+          ]
+        ],
+        "wall_ns": 13737770
+      },
+      {
+        "n": 400,
+        "mode": "off",
+        "round": 11,
+        "before": {
+          "clock_boottime_ns": 260968677105230,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260968750007922,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "start_ns": 260968677141768,
+        "end_ns": 260968708762461,
+        "step": 11,
+        "gpu_ns": [],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            2526153,
+            4238385,
+            21876077,
+            468538
+          ]
+        ],
+        "wall_ns": 30891692
+      },
+      {
+        "n": 400,
+        "mode": "whole",
+        "round": 11,
+        "before": {
+          "clock_boottime_ns": 260968796731999,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260968865352230,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 31.253,
+            "GPU": 31.253
+          },
+          "status": 0
+        },
+        "start_ns": 260968796823692,
+        "end_ns": 260968818371999,
+        "step": 11,
+        "gpu_ns": [
+          2559308
+        ],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            10746693,
+            448384,
+            5554385,
+            604000
+          ]
+        ],
+        "wall_ns": 20169539
+      },
+      {
+        "n": 400,
+        "mode": "detail",
+        "round": 12,
+        "before": {
+          "clock_boottime_ns": 260968912401153,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 30.794,
+            "GPU": 30.794
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260968975806153,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 30.794,
+            "GPU": 30.794
+          },
+          "status": 0
+        },
+        "start_ns": 260968912433230,
+        "end_ns": 260968926435615,
+        "step": 12,
+        "gpu_ns": [],
+        "dispatches": [
+          [
+            400,
+            0,
+            0,
+            2691154,
+            0
+          ]
+        ],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3019769,
+            277846,
+            6886077,
+            1028923
+          ]
+        ],
+        "wall_ns": 13222769
+      },
+      {
+        "n": 400,
+        "mode": "whole",
+        "round": 12,
+        "before": {
+          "clock_boottime_ns": 260969026249230,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 30.794,
+            "GPU": 30.794
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260969093970153,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 30.794,
+            "GPU": 30.794
+          },
+          "status": 0
+        },
+        "start_ns": 260969026339692,
+        "end_ns": 260969041065461,
+        "step": 12,
+        "gpu_ns": [
+          2751000
+        ],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3632231,
+            232000,
+            6625846,
+            945308
+          ]
+        ],
+        "wall_ns": 13610769
+      },
+      {
+        "n": 400,
+        "mode": "off",
+        "round": 12,
+        "before": {
+          "clock_boottime_ns": 260969154913230,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 30.794,
+            "GPU": 30.794
+          },
+          "status": 0
+        },
+        "after": {
+          "clock_boottime_ns": 260969255353230,
+          "frequency_nodes": {
+            "/sys/class/devfreq/13000000.mali/cur_freq": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/sys/class/misc/mali0/device/cur_freq": {
+              "errno": 2,
+              "error": "No such file or directory"
+            },
+            "/sys/kernel/ged/hal/current_freqency": {
+              "errno": 13,
+              "error": "Permission denied"
+            },
+            "/proc/gpufreq/gpufreq_var_dump": {
+              "errno": 2,
+              "error": "No such file or directory"
+            }
+          },
+          "thermal_celsius": {
+            "CPU": 30.794,
+            "GPU": 30.794
+          },
+          "status": 0
+        },
+        "start_ns": 260969154995384,
+        "end_ns": 260969194492230,
+        "step": 12,
+        "gpu_ns": [],
+        "dispatches": [],
+        "boundaries": [],
+        "queue_phase_ns": [
+          [
+            3490539,
+            7407307,
+            24124693,
+            558692
+          ]
+        ],
+        "wall_ns": 38423385
+      }
+    ],
+    "conditions": {
+      "thermal_before": {
+        "status": 0,
+        "celsius": {
+          "CPU": 28.991,
+          "GPU": 28.991,
+          "BATTERY": 24.8,
+          "SKIN": 27.819,
+          "POWER_AMPLIFIER": 27.724,
+          "NPU": 28.991
+        }
+      },
+      "thermal_after": {
+        "status": 0,
+        "celsius": {
+          "CPU": 34.677,
+          "GPU": 34.677,
+          "BATTERY": 24.8,
+          "SKIN": 28.288,
+          "POWER_AMPLIFIER": 28.055,
+          "NPU": 34.677
+        }
+      },
+      "battery_before": [
+        "Current Battery Service state:",
+        "  AC powered: false",
+        "  USB powered: true",
+        "  Wireless powered: false",
+        "  Max charging current: 0",
+        "  Max charging voltage: 0",
+        "  Charge counter: 985000",
+        "  engine: 0",
+        "  soc decimal: 0",
+        "  adapter power: 0",
+        "  board temp status: 0",
+        "  low bat status: 0",
+        "  reverse wl chg status: 0",
+        "  reverse wl chg exception: 0",
+        "  chg shut vbat: 3200",
+        "  status: 5",
+        "  health: 2",
+        "  present: true",
+        "  level: 100",
+        "  scale: 100",
+        "  voltage: 4384",
+        "  temperature: 247",
+        "  technology: Li-poly"
+      ],
+      "exit_code": 0
+    }
+  }
+}

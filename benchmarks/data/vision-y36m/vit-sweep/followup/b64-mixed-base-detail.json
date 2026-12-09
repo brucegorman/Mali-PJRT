@@ -1,0 +1,223 @@
+{
+  "thermal_before": {
+    "status": 0,
+    "celsius": {
+      "CPU": 28.41,
+      "GPU": 28.41,
+      "BATTERY": 24.6,
+      "SKIN": 27.628,
+      "POWER_AMPLIFIER": 27.485,
+      "NPU": 28.41
+    }
+  },
+  "thermal_after": {
+    "status": 0,
+    "celsius": {
+      "CPU": 32.445,
+      "GPU": 32.445,
+      "BATTERY": 24.65,
+      "SKIN": 28.148,
+      "POWER_AMPLIFIER": 27.961,
+      "NPU": 32.445
+    }
+  },
+  "battery_before": [
+    "Current Battery Service state:",
+    "  AC powered: false",
+    "  USB powered: true",
+    "  Wireless powered: false",
+    "  Max charging current: 0",
+    "  Max charging voltage: 0",
+    "  Charge counter: 985000",
+    "  engine: 0",
+    "  soc decimal: 0",
+    "  adapter power: 0",
+    "  board temp status: 0",
+    "  low bat status: 0",
+    "  reverse wl chg status: 0",
+    "  reverse wl chg exception: 0",
+    "  chg shut vbat: 3200",
+    "  status: 5",
+    "  health: 2",
+    "  present: true",
+    "  level: 100",
+    "  scale: 100",
+    "  voltage: 4384",
+    "  temperature: 246",
+    "  technology: Li-poly"
+  ],
+  "exit_code": 0,
+  "label": "b64-mixed-base-detail",
+  "batch": 64,
+  "precision": "mixed",
+  "packed": false,
+  "phase": "detail",
+  "result": {
+    "jax_version": "0.6.1",
+    "device": "Mali-G57 MC2",
+    "model": "tiny-vit",
+    "platform": "mali",
+    "precision": "mixed",
+    "batch": 64,
+    "steps": 7,
+    "seed": 47,
+    "learning_rate": 0.01,
+    "parameters": 106112,
+    "standard_conv": null,
+    "vit_pack_dx": false,
+    "training_indices_sha256": "820a442d9e55273fd90778e8fc8d9f27c45a8348102ef6d7e4dd928a42b95c64",
+    "validation_indices_sha256": "45d141ac06cbe85eef69d60867c9ab94d040e797dba2291482c1ddabb9b12629",
+    "training_compile": {
+      "trace_and_lower_s": 0.002530229976400733,
+      "compile_and_load_s": 16.46671823199722
+    },
+    "evaluation_compile": {
+      "trace_and_lower_s": 0.19412869200459681,
+      "compile_and_load_s": 7.456581462000031
+    },
+    "train_s": 1.026437922992045,
+    "examples_per_s": 436.4608808432266,
+    "training_loss": [
+      2.6275887489318848,
+      2.475762367248535,
+      2.4224183559417725,
+      2.3285043239593506,
+      2.3479366302490234,
+      2.198302984237671,
+      2.085071325302124
+    ],
+    "validation": {
+      "examples": 8,
+      "loss": 1.9959908723831177,
+      "correct": 2,
+      "accuracy": 0.25
+    },
+    "at_training_end": {
+      "python_bytes": {
+        "VmHWM": 137674752,
+        "VmRSS": 137240576
+      },
+      "worker_bytes": {
+        "VmHWM": 127549440,
+        "VmRSS": 127139840
+      }
+    },
+    "at_evaluation_end": {
+      "python_bytes": {
+        "VmHWM": 140414976,
+        "VmRSS": 140185600
+      },
+      "worker_bytes": {
+        "VmHWM": 127549440,
+        "VmRSS": 56492032
+      }
+    }
+  },
+  "samples": [
+    {
+      "step": 1,
+      "gpu_ns": [],
+      "dispatches": [
+        [
+          193,
+          0,
+          0,
+          115751236,
+          0
+        ]
+      ],
+      "boundaries": [],
+      "wall_ns": 143608923
+    },
+    {
+      "step": 2,
+      "gpu_ns": [],
+      "dispatches": [
+        [
+          193,
+          0,
+          0,
+          111703313,
+          0
+        ]
+      ],
+      "boundaries": [],
+      "wall_ns": 150350077
+    },
+    {
+      "step": 3,
+      "gpu_ns": [],
+      "dispatches": [
+        [
+          193,
+          0,
+          0,
+          118930544,
+          0
+        ]
+      ],
+      "boundaries": [],
+      "wall_ns": 155588923
+    },
+    {
+      "step": 4,
+      "gpu_ns": [],
+      "dispatches": [
+        [
+          193,
+          0,
+          0,
+          111638313,
+          0
+        ]
+      ],
+      "boundaries": [],
+      "wall_ns": 147556539
+    },
+    {
+      "step": 5,
+      "gpu_ns": [],
+      "dispatches": [
+        [
+          193,
+          0,
+          0,
+          112120928,
+          0
+        ]
+      ],
+      "boundaries": [],
+      "wall_ns": 132818461
+    },
+    {
+      "step": 6,
+      "gpu_ns": [],
+      "dispatches": [
+        [
+          193,
+          0,
+          0,
+          113793467,
+          0
+        ]
+      ],
+      "boundaries": [],
+      "wall_ns": 147751384
+    },
+    {
+      "step": 7,
+      "gpu_ns": [],
+      "dispatches": [
+        [
+          193,
+          0,
+          0,
+          115451621,
+          0
+        ]
+      ],
+      "boundaries": [],
+      "wall_ns": 148031693
+    }
+  ]
+}

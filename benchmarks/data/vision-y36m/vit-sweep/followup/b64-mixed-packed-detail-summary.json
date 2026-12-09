@@ -1,0 +1,97 @@
+{
+  "count": 218,
+  "wall_median_ns": 333333846,
+  "gpu_median_ns": 218398549,
+  "median_gap_ns_per_dispatch": 527226.1330275229,
+  "sum_slot_medians_ns": 217676851,
+  "model_matmul_flop_per_update": 3070476288,
+  "attributed_flop_per_update": 3070476288,
+  "effective_gflops_wall": 9.211414696844196,
+  "effective_gflops_gpu": 14.059050767777766,
+  "logical_transpose_dx_ns": 0,
+  "logical_transpose_dx_share": 0.0,
+  "explicit_copy_count_per_update": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "explicit_copy_ns_per_update": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "phases": [
+    {
+      "category": "Forward matmul",
+      "count": 20,
+      "total_ns": 31043153,
+      "share": 0.14261118193041114,
+      "effective_flop": 1031880704,
+      "effective_gflops": 33.24020288789608
+    },
+    {
+      "category": "dX matmul",
+      "count": 25,
+      "total_ns": 45236081,
+      "share": 0.20781300718099785,
+      "effective_flop": 1208041472,
+      "effective_gflops": 26.70526370310461
+    },
+    {
+      "category": "dW matmul",
+      "count": 14,
+      "total_ns": 50551695,
+      "share": 0.23223275588454742,
+      "effective_flop": 830554112,
+      "effective_gflops": 16.42979749739351
+    },
+    {
+      "category": "Softmax",
+      "count": 41,
+      "total_ns": 31654230,
+      "share": 0.1454184487444648,
+      "effective_flop": 0,
+      "effective_gflops": null
+    },
+    {
+      "category": "LayerNorm",
+      "count": 46,
+      "total_ns": 19071386,
+      "share": 0.08761329425883692,
+      "effective_flop": 0,
+      "effective_gflops": null
+    },
+    {
+      "category": "Elementwise",
+      "count": 23,
+      "total_ns": 6584689,
+      "share": 0.030249835799030372,
+      "effective_flop": 0,
+      "effective_gflops": null
+    },
+    {
+      "category": "Copy",
+      "count": 49,
+      "total_ns": 33535617,
+      "share": 0.1540614762017115,
+      "effective_flop": 0,
+      "effective_gflops": null
+    },
+    {
+      "category": "Unclassified matmul",
+      "count": 0,
+      "total_ns": 0,
+      "share": 0.0,
+      "effective_flop": 0,
+      "effective_gflops": null
+    }
+  ]
+}

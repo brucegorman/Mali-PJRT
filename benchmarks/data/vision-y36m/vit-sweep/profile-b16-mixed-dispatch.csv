@@ -1,0 +1,194 @@
+slot,dispatch,category,median_ns,effective_flop,effective_gflops,logical_transposed_weight,dot_tags,gpu_share
+193,main_dispatch_192_elementwise_106112_f32,Elementwise,1842154,0,,False,,0.036656857299819746
+162,main_dispatch_103_matmul_1024x128x64_f32xf16xf32,dX matmul,1431462,16777216,11.720336271588069,True,vit_dot_24,0.028484534009705256
+133,main_dispatch_103_matmul_1024x128x64_f32xf16xf32,dX matmul,1350231,16777216,12.425441276344566,True,vit_dot_24,0.026868125622935387
+104,main_dispatch_103_matmul_1024x128x64_f32xf16xf32,dX matmul,1344539,16777216,12.47804340372425,True,vit_dot_24,0.026754861025214148
+128,main_dispatch_127_matmul_1024x64x192_f32xf16xf32,dX matmul,1136077,25165824,22.15151261754265,True,vit_dot_34,0.022606694375501352
+157,main_dispatch_127_matmul_1024x64x192_f32xf16xf32,dX matmul,1109308,25165824,22.68605653254101,True,vit_dot_34,0.022074020444299687
+186,main_dispatch_127_matmul_1024x64x192_f32xf16xf32,dX matmul,1022462,25165824,24.612967523487427,True,vit_dot_34,0.02034587967590565
+178,main_dispatch_119_matvec_like_64x64x64_f32,Softmax,973462,0,,False,,0.019370833068677824
+120,main_dispatch_119_matvec_like_64x64x64_f32,Softmax,960077,0,,False,,0.019104486153621817
+149,main_dispatch_119_matvec_like_64x64x64_f32,Softmax,925000,0,,False,,0.018406492075219154
+126,main_dispatch_125_matmul_192x64x1024_f32xf16xf32,dW matmul,831385,25165824,30.269759497705635,False,vit_dot_33,0.016543655582655217
+125,main_dispatch_124_elementwise_transpose_3x16x4x64x16_f32,Copy,819615,0,,False,,0.016309445407817025
+163,main_dispatch_104_matmul_128x64x1024_f32xf16xf32,dW matmul,773308,16777216,21.695386573008427,False,vit_dot_25,0.015387986566166027
+136,main_dispatch_106_matmul_1024x64x128_f32xf16xf32,dX matmul,758077,16777216,22.131282178459443,True,vit_dot_26,0.015084906262600985
+134,main_dispatch_104_matmul_128x64x1024_f32xf16xf32,dW matmul,743077,16777216,22.578031617180994,False,vit_dot_25,0.014786422607327161
+105,main_dispatch_104_matmul_128x64x1024_f32xf16xf32,dW matmul,734846,16777216,22.830927840663215,False,vit_dot_25,0.014622634676223238
+107,main_dispatch_106_matmul_1024x64x128_f32xf16xf32,dX matmul,722538,16777216,23.21983895656699,True,vit_dot_26,0.01437771888761589
+154,main_dispatch_124_elementwise_transpose_3x16x4x64x16_f32,Copy,721000,0,,False,,0.014347114363495147
+165,main_dispatch_106_matmul_1024x64x128_f32xf16xf32,dX matmul,721000,16777216,23.269370319001386,True,vit_dot_26,0.014347114363495147
+155,main_dispatch_125_matmul_192x64x1024_f32xf16xf32,dW matmul,697846,25165824,36.062145516346014,False,vit_dot_33,0.013886374993214472
+184,main_dispatch_125_matmul_192x64x1024_f32xf16xf32,dW matmul,687769,25165824,36.59051803730613,False,vit_dot_33,0.013685853673601516
+183,main_dispatch_124_elementwise_transpose_3x16x4x64x16_f32,Copy,682462,0,,False,,0.013580250156365638
+102,main_dispatch_101_matmul_64x128x1024_f32xf16xf32,dW matmul,674154,16777216,24.886325676329147,False,vit_dot_23,0.013414930009164642
+168,main_dispatch_109_matmul_64x64x1024_f32xf16xf32,dW matmul,661308,8388608,12.684873009248339,False,vit_dot_27,0.013159308606788139
+160,main_dispatch_101_matmul_64x128x1024_f32xf16xf32,dW matmul,658769,16777216,25.46752503533105,False,vit_dot_23,0.013108785273405456
+139,main_dispatch_109_matmul_64x64x1024_f32xf16xf32,dW matmul,639154,8388608,13.12454901322686,False,vit_dot_27,0.012718468146859053
+131,main_dispatch_101_matmul_64x128x1024_f32xf16xf32,dW matmul,630769,16777216,26.598035096842107,False,vit_dot_23,0.012551615783560986
+191,main_dispatch_190_matmul_64x48x1024_f32xf16xf32,dW matmul,629231,6291456,9.998642787783819,False,vit_dot_59,0.012521011259440242
+110,main_dispatch_109_matmul_64x64x1024_f32xf16xf32,dW matmul,622385,8388608,13.478165444218611,False,vit_dot_27,0.01238478331917327
+21,main_dispatch_20_matmul_1024x192x64_f16xf16xf32,Forward matmul,512385,25165824,49.11506777130478,False,vit_dot_02,0.010195903180498558
+43,main_dispatch_20_matmul_1024x192x64_f16xf16xf32,Forward matmul,504000,25165824,49.93219047619048,False,vit_dot_02,0.01002905081720049
+65,main_dispatch_20_matmul_1024x192x64_f16xf16xf32,Forward matmul,497231,25165824,50.61193690658869,False,vit_dot_02,0.009894355093030589
+44,main_dispatch_21_transpose_16x64x3x4x16_f32,Copy,481615,0,,False,,0.009583613708980187
+82,main_dispatch_37_elementwise_131072_f32xf32xf32xf32xf16,Elementwise,469231,0,,False,,0.009337185603186119
+66,main_dispatch_21_transpose_16x64x3x4x16_f32,Copy,468615,0,,False,,0.00932492787440954
+38,main_dispatch_37_elementwise_131072_f32xf32xf32xf32xf16,Elementwise,465846,0,,False,,0.009269827791645991
+60,main_dispatch_37_elementwise_131072_f32xf32xf32xf32xf16,Elementwise,462769,0,,False,,0.009208598844494155
+72,main_dispatch_27_reduction_4096x64_f32,Softmax,445846,0,,False,,0.008871849584614226
+22,main_dispatch_21_transpose_16x64x3x4x16_f32,Copy,423692,0,,False,,0.008431009124685139
+177,main_dispatch_118_elementwise_4096x64_f32,Softmax,422231,0,,False,,0.00840193681666147
+148,main_dispatch_118_elementwise_4096x64_f32,Softmax,415615,0,,False,,0.00827028562577536
+28,main_dispatch_27_reduction_4096x64_f32,Softmax,408308,0,,False,,0.008124884287836306
+83,main_dispatch_38_matmul_1024x64x128_f16xf16xf32,Forward matmul,380385,16777216,44.10588219829909,False,vit_dot_07,0.007569247014088906
+144,main_dispatch_114_batch_matmul_64x16x64x64_f32xf16xf32,dX matmul,377462,8388608,22.223715234911065,False,vit_dot_29,0.0075110824991312134
+61,main_dispatch_38_matmul_1024x64x128_f16xf16xf32,Forward matmul,368308,16777216,45.552135712501496,False,vit_dot_07,0.0073289278737727745
+141,main_dispatch_111_matmul_1024x64x64_f32xf16xf32,dX matmul,368000,8388608,22.79513043478261,True,vit_dot_28,0.007322799009384485
+39,main_dispatch_38_matmul_1024x64x128_f16xf16xf32,Forward matmul,360308,16777216,46.56354008237397,False,vit_dot_07,0.0071697365909600685
+112,main_dispatch_111_matmul_1024x64x64_f32xf16xf32,dX matmul,352923,8388608,23.768946767425188,True,vit_dot_28,0.007022783138013589
+159,main_dispatch_108_reduction_1024x64_f32,LayerNorm,350231,0,,False,,0.006969215271347113
+50,main_dispatch_27_reduction_4096x64_f32,Softmax,346385,0,,False,,0.0068926840621349045
+167,main_dispatch_108_reduction_1024x64_f32,LayerNorm,338385,0,,False,,0.0067334927793221986
+170,main_dispatch_111_matmul_1024x64x64_f32xf16xf32,dX matmul,332846,8388608,25.202670303984426,True,vit_dot_28,0.006623272714884751
+30,main_dispatch_29_softmax_16x4x64x64xf32_generic,Softmax,331308,0,,False,,0.006592668190764008
+37,main_dispatch_36_matmul_1024x128x64_f16xf16xf32,Forward matmul,331077,16777216,50.6746648060723,False,vit_dot_06,0.0065880715424727915
+74,main_dispatch_29_softmax_16x4x64x64xf32_generic,Softmax,329923,0,,False,,0.0065651081999270585
+173,main_dispatch_114_batch_matmul_64x16x64x64_f32xf16xf32,dX matmul,329154,8388608,25.485359436616296,False,vit_dot_29,0.006549805937866687
+52,main_dispatch_29_softmax_16x4x64x64xf32_generic,Softmax,328077,0,,False,,0.0065283748114180265
+81,main_dispatch_36_matmul_1024x128x64_f16xf16xf32,Forward matmul,326769,16777216,51.34274059044768,False,vit_dot_06,0.006502347036678149
+59,main_dispatch_36_matmul_1024x128x64_f16xf16xf32,Forward matmul,326692,16777216,51.354841869406044,False,vit_dot_06,0.006500814820581077
+115,main_dispatch_114_batch_matmul_64x16x64x64_f32xf16xf32,dX matmul,324615,8388608,25.84171403046686,False,vit_dot_29,0.006459484783780828
+123,main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32,dX matmul,317923,8388608,26.385659420677335,False,vit_dot_31,0.006326321275707999
+121,main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32,dX matmul,304385,8388608,27.55920298306421,False,vit_dot_31,0.006056929827368197
+119,main_dispatch_118_elementwise_4096x64_f32,Softmax,296923,0,,False,,0.005908444158324646
+152,main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32,dX matmul,296923,8388608,28.251795920154382,False,vit_dot_31,0.005908444158324646
+181,main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32,dX matmul,294154,8388608,28.51774240703849,False,vit_dot_31,0.005853344075561097
+150,main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32,dX matmul,285923,8388608,29.338696082511724,False,vit_dot_31,0.005689556144457175
+109,main_dispatch_108_reduction_1024x64_f32,LayerNorm,284308,0,,False,,0.005657419404239359
+138,main_dispatch_108_reduction_1024x64_f32,LayerNorm,280615,0,,False,,0.0055839327283109435
+179,main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32,dX matmul,277231,8388608,30.25854972928713,False,vit_dot_31,0.005516594815681169
+130,main_dispatch_108_reduction_1024x64_f32,LayerNorm,273538,0,,False,,0.005443108139752754
+71,main_dispatch_26_batch_matmul_64x64x64x16_f16xf16xf32,Forward matmul,263923,8388608,31.784300724074825,False,vit_dot_03,0.005251780116722233
+117,main_dispatch_116_batch_matmul_64x64x64x16_f32xf16xf32,dX matmul,262154,8388608,31.998779343439352,False,vit_dot_30,0.005216578944310273
+73,main_dispatch_28_reduction_4096x64_f32,Softmax,261923,0,,False,,0.005211982296019056
+27,main_dispatch_26_batch_matmul_64x64x64x16_f16xf16xf32,Forward matmul,260615,8388608,32.18774053680717,False,vit_dot_03,0.005185954521279178
+49,main_dispatch_26_batch_matmul_64x64x64x16_f16xf16xf32,Forward matmul,251308,8388608,33.379788944243714,False,vit_dot_03,0.0050007553626369465
+175,main_dispatch_116_batch_matmul_64x64x64x16_f32xf16xf32,dX matmul,250462,8388608,33.49253779016378,False,vit_dot_30,0.004983920884479503
+75,main_dispatch_30_batch_matmul_64x64x16x64_f16xf16xf32,Forward matmul,246077,8388608,34.089362272784534,False,vit_dot_04,0.004896664162587788
+29,main_dispatch_28_reduction_4096x64_f32,Softmax,239385,0,,False,,0.004763500654514959
+146,main_dispatch_116_batch_matmul_64x64x64x16_f32xf16xf32,dX matmul,238077,8388608,35.234852589708375,False,vit_dot_30,0.004737472879775082
+51,main_dispatch_28_reduction_4096x64_f32,Softmax,236000,0,,False,,0.004696142842974833
+31,main_dispatch_30_batch_matmul_64x64x16x64_f16xf16xf32,Forward matmul,217769,8388608,38.520670986228524,False,vit_dot_04,0.0043333658083550275
+53,main_dispatch_30_batch_matmul_64x64x16x64_f16xf16xf32,Forward matmul,214231,8388608,39.156835378633346,False,vit_dot_04,0.004262963463531107
+55,main_dispatch_32_matmul_1024x64x64_f16xf16xf32,Forward matmul,205615,8388608,40.79764608613185,False,vit_dot_05,0.0040915144519418235
+77,main_dispatch_32_matmul_1024x64x64_f16xf16xf32,Forward matmul,199769,8388608,41.99154022896445,False,vit_dot_05,0.003975185422026438
+166,main_dispatch_107_matvec_like_1024x64_f32,LayerNorm,199462,0,,False,,0.003969076456548501
+33,main_dispatch_32_matmul_1024x64x64_f16xf16xf32,Forward matmul,198385,8388608,42.284487234417924,False,vit_dot_05,0.00394764533009984
+188,main_dispatch_187_reduction_1024x64_f32,LayerNorm,196385,0,,False,,0.003907847509396664
+158,main_dispatch_107_matvec_like_1024x64_f32,LayerNorm,193923,0,,False,,0.003858856392111053
+189,main_dispatch_188_reduction_4096x16_f32,Elementwise,182231,0,,False,,0.003626198332280283
+16,main_dispatch_15_matmul_1024x64x48_f16xf16xf32,Forward matmul,168923,6291456,37.24451969240423,False,vit_dot_01,0.0033613836333213462
+101,main_dispatch_100_reduction_1024x64_f32,LayerNorm,161000,0,,False,,0.0032037245666057122
+108,main_dispatch_107_matvec_like_1024x64_f32,LayerNorm,151615,0,,False,,0.003016973292956056
+137,main_dispatch_107_matvec_like_1024x64_f32,LayerNorm,145923,0,,False,,0.002903708695234816
+129,main_dispatch_107_matvec_like_1024x64_f32,LayerNorm,141846,0,,False,,0.0028225808377313906
+187,main_dispatch_107_matvec_like_1024x64_f32,LayerNorm,134385,0,,False,,0.0026741150675981904
+190,main_dispatch_189_transpose_1024x64_f32,LayerNorm,107385,0,,False,,0.0021368444881053068
+67,main_dispatch_22_elementwise_16x4x64x16_f32xf16,Softmax,99769,0,,False,,0.0019852943868676107
+23,main_dispatch_22_elementwise_16x4x64x16_f32xf16,Softmax,96308,0,,False,,0.0019164242581407637
+45,main_dispatch_22_elementwise_16x4x64x16_f32xf16,Softmax,95154,0,,False,,0.0018934609155950308
+147,main_dispatch_117_elementwise_transpose_64x16x64_f16xf32,Copy,93231,0,,False,,0.0018551953109889265
+143,main_dispatch_113_transpose_16x64x64_f32,Copy,90538,0,,False,,0.0018016075454120994
+176,main_dispatch_117_elementwise_transpose_64x16x64_f16xf32,Copy,89308,0,,False,,0.0017771318856796457
+114,main_dispatch_113_transpose_16x64x64_f32,Copy,88615,0,,False,,0.001763341940805995
+17,main_dispatch_16_elementwise_16x4096_f32,Elementwise,88000,0,,False,,0.0017511041109397683
+174,main_dispatch_25_transpose_64x64x16_f16,Softmax,86769,0,,False,,0.001726608552296963
+46,main_dispatch_23_elementwise_16x4x64x16_f32xf16,Softmax,85538,0,,False,,0.0017021129936541579
+100,main_dispatch_99_matvec_like_16x64x64_f32,LayerNorm,85462,0,,False,,0.0017006006764674372
+172,main_dispatch_113_transpose_16x64x64_f32,Copy,84385,0,,False,,0.0016791695500187765
+145,main_dispatch_25_transpose_64x64x16_f16,Softmax,83692,0,,False,,0.0016653796051451259
+116,main_dispatch_25_transpose_64x64x16_f16,Softmax,82692,0,,False,,0.0016454806947935378
+68,main_dispatch_23_elementwise_16x4x64x16_f32xf16,Softmax,82538,0,,False,,0.001642416262599393
+118,main_dispatch_117_elementwise_transpose_64x16x64_f16xf32,Copy,82385,0,,False,,0.0016393717293156
+47,main_dispatch_24_elementwise_16x4x64x16_f32xf16,Softmax,81538,0,,False,,0.001622517352247805
+25,main_dispatch_24_elementwise_16x4x64x16_f32xf16,Softmax,81000,0,,False,,0.0016118117384786503
+69,main_dispatch_24_elementwise_16x4x64x16_f32xf16,Softmax,80385,0,,False,,0.0015995739086124235
+24,main_dispatch_23_elementwise_16x4x64x16_f32xf16,Softmax,79769,0,,False,,0.001587316179835845
+70,main_dispatch_25_transpose_64x64x16_f16,Softmax,78385,0,,False,,0.0015597760879092469
+26,main_dispatch_25_transpose_64x64x16_f16,Softmax,77538,0,,False,,0.0015429217108414517
+86,main_dispatch_85_matvec_like_16x64x64_f32,LayerNorm,76923,0,,False,,0.001530683880975225
+124,main_dispatch_121_elementwise_65536_f16xf32,Softmax,76385,0,,False,,0.0015199782672060704
+142,main_dispatch_112_transpose_16x64x4x16_f32,Copy,74769,0,,False,,0.0014878216280779038
+48,main_dispatch_25_transpose_64x64x16_f16,Softmax,74462,0,,False,,0.0014817126625999663
+153,main_dispatch_121_elementwise_65536_f16xf32,Softmax,73923,0,,False,,0.0014709871499204601
+182,main_dispatch_121_elementwise_65536_f16xf32,Softmax,69846,0,,False,,0.0013898592924170346
+84,main_dispatch_17_reduction_1024x64_f32,LayerNorm,64231,0,,False,,0.0012781269107928666
+171,main_dispatch_112_transpose_16x64x4x16_f32,Copy,63923,0,,False,,0.0012719980464045773
+62,main_dispatch_17_reduction_1024x64_f32,LayerNorm,63385,0,,False,,0.0012612924326354227
+151,main_dispatch_121_elementwise_65536_f16xf32,Softmax,63154,0,,False,,0.0012566957843442059
+18,main_dispatch_17_reduction_1024x64_f32,LayerNorm,62769,0,,False,,0.0012490347038588445
+180,main_dispatch_121_elementwise_65536_f16xf32,Softmax,61923,0,,False,,0.0012322002257014008
+78,main_dispatch_17_reduction_1024x64_f32,LayerNorm,58154,0,,False,,0.0011572012325862645
+40,main_dispatch_17_reduction_1024x64_f32,LayerNorm,57538,0,,False,,0.0011449435038096863
+56,main_dispatch_17_reduction_1024x64_f32,LayerNorm,53846,0,,False,,0.0010714767267916224
+76,main_dispatch_31_elementwise_transpose_16x4x64x16_f32xf16,Copy,53615,0,,False,,0.0010668800785004055
+34,main_dispatch_17_reduction_1024x64_f32,LayerNorm,53462,0,,False,,0.0010638355452166125
+57,main_dispatch_18_reduction_1024x64_f32,LayerNorm,52077,0,,False,,0.0010362755543796625
+85,main_dispatch_18_reduction_1024x64_f32,LayerNorm,51692,0,,False,,0.0010286144738943011
+19,main_dispatch_18_reduction_1024x64_f32,LayerNorm,50385,0,,False,,0.0010026065980647753
+63,main_dispatch_18_reduction_1024x64_f32,LayerNorm,50154,0,,False,,0.0009980099497735584
+35,main_dispatch_18_reduction_1024x64_f32,LayerNorm,49462,0,,False,,0.0009842399038102593
+79,main_dispatch_18_reduction_1024x64_f32,LayerNorm,49462,0,,False,,0.0009842399038102593
+41,main_dispatch_18_reduction_1024x64_f32,LayerNorm,47769,0,,False,,0.0009505510485850203
+15,main_dispatch_14_elementwise_transpose_128x4x8x12_i8xf16,Copy,46077,0,,False,,0.000916882092270133
+32,main_dispatch_31_elementwise_transpose_16x4x64x16_f32xf16,Copy,43385,0,,False,,0.0008633142256036573
+54,main_dispatch_31_elementwise_transpose_16x4x64x16_f32xf16,Copy,43077,0,,False,,0.0008571853612153682
+113,main_dispatch_112_transpose_16x64x4x16_f32,Copy,41231,0,,False,,0.0008204519727063362
+58,main_dispatch_19_elementwise_1024x64_f32xf32xf16,LayerNorm,36615,0,,False,,0.0007285986025234047
+122,main_dispatch_121_elementwise_65536_f16xf32,Softmax,34231,0,,False,,0.0006811596002452183
+20,main_dispatch_19_elementwise_1024x64_f32xf32xf16,LayerNorm,33538,0,,False,,0.0006673696553715676
+36,main_dispatch_19_elementwise_1024x64_f32xf32xf16,LayerNorm,32308,0,,False,,0.000642893995639114
+64,main_dispatch_19_elementwise_1024x64_f32xf32xf16,LayerNorm,30769,0,,False,,0.0006122695726080196
+80,main_dispatch_19_elementwise_1024x64_f32xf32xf16,LayerNorm,30462,0,,False,,0.000606160607130082
+42,main_dispatch_19_elementwise_1024x64_f32xf32xf16,LayerNorm,30077,0,,False,,0.0005984995266447205
+10,main_dispatch_1_elementwise_12288_f32xf16,Elementwise,26846,0,,False,,0.0005342061472987388
+2,main_dispatch_1_elementwise_12288_f32xf16,Elementwise,25769,0,,False,,0.0005127750208500783
+87,main_dispatch_86_matmul_16x10x64_f16xf16xf32,Forward matmul,25231,20480,0.8116998929887836,False,vit_dot_20,0.0005020694070809238
+6,main_dispatch_1_elementwise_12288_f32xf16,Elementwise,24000,0,,False,,0.0004775738484381186
+164,main_dispatch_105_elementwise_transpose_128x64_f16xf32,Copy,21308,0,,False,,0.00042400598177164296
+127,main_dispatch_126_elementwise_transpose_192x64_f16xf32,Copy,19769,0,,False,,0.0003933815587405486
+161,main_dispatch_102_elementwise_transpose_64x128_f16xf32,Copy,19769,0,,False,,0.0003933815587405486
+13,main_dispatch_3_elementwise_8192_f32xf16,Elementwise,19462,0,,False,,0.000387272593262611
+132,main_dispatch_102_elementwise_transpose_64x128_f16xf32,Copy,19154,0,,False,,0.0003811437288743218
+12,main_dispatch_3_elementwise_8192_f32xf16,Elementwise,19077,0,,False,,0.0003796115127772495
+156,main_dispatch_126_elementwise_transpose_192x64_f16xf32,Copy,19077,0,,False,,0.0003796115127772495
+185,main_dispatch_126_elementwise_transpose_192x64_f16xf32,Copy,19000,0,,False,,0.00037807929668017725
+103,main_dispatch_102_elementwise_transpose_64x128_f16xf32,Copy,18154,0,,False,,0.0003612448185227336
+9,main_dispatch_3_elementwise_8192_f32xf16,Elementwise,17923,0,,False,,0.00035664817023151665
+8,main_dispatch_3_elementwise_8192_f32xf16,Elementwise,17846,0,,False,,0.00035511595413444434
+5,main_dispatch_3_elementwise_8192_f32xf16,Elementwise,17769,0,,False,,0.0003535837380373721
+4,main_dispatch_3_elementwise_8192_f32xf16,Elementwise,17462,0,,False,,0.00034747477255943446
+97,main_dispatch_96_matmul_10x64x16_f32xf16xf32,dW matmul,17462,20480,1.1728324361470621,False,vit_dot_21,0.00034747477255943446
+88,main_dispatch_87_reduction_16x10_f32,Softmax,17308,0,,False,,0.00034441034036528984
+135,main_dispatch_105_elementwise_transpose_128x64_f16xf32,Copy,15154,0,,False,,0.00030154808746796875
+99,main_dispatch_98_matmul_16x64x10_f32xf16xf32,dX matmul,14692,20480,1.3939558943642798,True,vit_dot_22,0.00029235479088553495
+106,main_dispatch_105_elementwise_transpose_128x64_f16xf32,Copy,14385,0,,False,,0.00028624582540759733
+11,main_dispatch_2_elementwise_4096_f32xf16,Elementwise,12923,0,,False,,0.0002571536184735753
+1,main_dispatch_0_elementwise_3072_f32xf16,Elementwise,12615,0,,False,,0.0002510247540852861
+192,main_dispatch_191_elementwise_transpose_64x48_f16xf32,Copy,12538,0,,False,,0.0002494925379882138
+169,main_dispatch_110_elementwise_transpose_64x64_f16xf32,Copy,11923,0,,False,,0.000237254708121987
+7,main_dispatch_2_elementwise_4096_f32xf16,Elementwise,11154,0,,False,,0.00022195244606161563
+3,main_dispatch_2_elementwise_4096_f32xf16,Elementwise,11077,0,,False,,0.00022042022996454332
+140,main_dispatch_110_elementwise_transpose_64x64_f16xf32,Copy,10769,0,,False,,0.00021429136557625414
+111,main_dispatch_110_elementwise_transpose_64x64_f16xf32,Copy,10385,0,,False,,0.00020665018400124424
+90,main_dispatch_89_elementwise_16x10_f32,Softmax,7077,0,,False,,0.00014082458855819023
+96,main_dispatch_95_reduction_16x10_f32,Softmax,6846,0,,False,,0.00013622794026697333
+14,main_dispatch_13_elementwise_640_f32xf16,Elementwise,6462,0,,False,,0.00012858675869196343
+98,main_dispatch_97_elementwise_transpose_10x64_f16xf32,Copy,6462,0,,False,,0.00012858675869196343
+93,main_dispatch_92_reduction_16_f32,Elementwise,6154,0,,False,,0.00012245789430367424
+92,main_dispatch_91_matvec_like_16x10_f32,Softmax,5846,0,,False,,0.00011632902991538506
+94,main_dispatch_93_elementwise,Elementwise,5769,0,,False,,0.00011479681381831276
+95,main_dispatch_94_elementwise_160_f32,Elementwise,5769,0,,False,,0.00011479681381831276
+91,main_dispatch_90_elementwise_broadcast_16x10_i32xf32,Elementwise,5615,0,,False,,0.00011173238162416816
+89,main_dispatch_88_reduction_16x10_f32,Softmax,5538,0,,False,,0.00011020016552709586

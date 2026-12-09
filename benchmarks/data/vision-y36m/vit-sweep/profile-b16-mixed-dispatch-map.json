@@ -1,0 +1,3544 @@
+{
+  "flow_dispatch_order": [
+    "main_dispatch_0_elementwise_3072_f32xf16",
+    "main_dispatch_1_elementwise_12288_f32xf16",
+    "main_dispatch_2_elementwise_4096_f32xf16",
+    "main_dispatch_3_elementwise_8192_f32xf16",
+    "main_dispatch_3_elementwise_8192_f32xf16",
+    "main_dispatch_1_elementwise_12288_f32xf16",
+    "main_dispatch_2_elementwise_4096_f32xf16",
+    "main_dispatch_3_elementwise_8192_f32xf16",
+    "main_dispatch_3_elementwise_8192_f32xf16",
+    "main_dispatch_1_elementwise_12288_f32xf16",
+    "main_dispatch_2_elementwise_4096_f32xf16",
+    "main_dispatch_3_elementwise_8192_f32xf16",
+    "main_dispatch_3_elementwise_8192_f32xf16",
+    "main_dispatch_13_elementwise_640_f32xf16",
+    "main_dispatch_14_elementwise_transpose_128x4x8x12_i8xf16",
+    "main_dispatch_15_matmul_1024x64x48_f16xf16xf32",
+    "main_dispatch_16_elementwise_16x4096_f32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16",
+    "main_dispatch_20_matmul_1024x192x64_f16xf16xf32",
+    "main_dispatch_21_transpose_16x64x3x4x16_f32",
+    "main_dispatch_22_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_23_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_24_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_25_transpose_64x64x16_f16",
+    "main_dispatch_26_batch_matmul_64x64x64x16_f16xf16xf32",
+    "main_dispatch_27_reduction_4096x64_f32",
+    "main_dispatch_28_reduction_4096x64_f32",
+    "main_dispatch_29_softmax_16x4x64x64xf32_generic",
+    "main_dispatch_30_batch_matmul_64x64x16x64_f16xf16xf32",
+    "main_dispatch_31_elementwise_transpose_16x4x64x16_f32xf16",
+    "main_dispatch_32_matmul_1024x64x64_f16xf16xf32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16",
+    "main_dispatch_36_matmul_1024x128x64_f16xf16xf32",
+    "main_dispatch_37_elementwise_131072_f32xf32xf32xf32xf16",
+    "main_dispatch_38_matmul_1024x64x128_f16xf16xf32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16",
+    "main_dispatch_20_matmul_1024x192x64_f16xf16xf32",
+    "main_dispatch_21_transpose_16x64x3x4x16_f32",
+    "main_dispatch_22_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_23_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_24_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_25_transpose_64x64x16_f16",
+    "main_dispatch_26_batch_matmul_64x64x64x16_f16xf16xf32",
+    "main_dispatch_27_reduction_4096x64_f32",
+    "main_dispatch_28_reduction_4096x64_f32",
+    "main_dispatch_29_softmax_16x4x64x64xf32_generic",
+    "main_dispatch_30_batch_matmul_64x64x16x64_f16xf16xf32",
+    "main_dispatch_31_elementwise_transpose_16x4x64x16_f32xf16",
+    "main_dispatch_32_matmul_1024x64x64_f16xf16xf32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16",
+    "main_dispatch_36_matmul_1024x128x64_f16xf16xf32",
+    "main_dispatch_37_elementwise_131072_f32xf32xf32xf32xf16",
+    "main_dispatch_38_matmul_1024x64x128_f16xf16xf32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16",
+    "main_dispatch_20_matmul_1024x192x64_f16xf16xf32",
+    "main_dispatch_21_transpose_16x64x3x4x16_f32",
+    "main_dispatch_22_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_23_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_24_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_25_transpose_64x64x16_f16",
+    "main_dispatch_26_batch_matmul_64x64x64x16_f16xf16xf32",
+    "main_dispatch_27_reduction_4096x64_f32",
+    "main_dispatch_28_reduction_4096x64_f32",
+    "main_dispatch_29_softmax_16x4x64x64xf32_generic",
+    "main_dispatch_30_batch_matmul_64x64x16x64_f16xf16xf32",
+    "main_dispatch_31_elementwise_transpose_16x4x64x16_f32xf16",
+    "main_dispatch_32_matmul_1024x64x64_f16xf16xf32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16",
+    "main_dispatch_36_matmul_1024x128x64_f16xf16xf32",
+    "main_dispatch_37_elementwise_131072_f32xf32xf32xf32xf16",
+    "main_dispatch_38_matmul_1024x64x128_f16xf16xf32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_85_matvec_like_16x64x64_f32",
+    "main_dispatch_86_matmul_16x10x64_f16xf16xf32",
+    "main_dispatch_87_reduction_16x10_f32",
+    "main_dispatch_88_reduction_16x10_f32",
+    "main_dispatch_89_elementwise_16x10_f32",
+    "main_dispatch_90_elementwise_broadcast_16x10_i32xf32",
+    "main_dispatch_91_matvec_like_16x10_f32",
+    "main_dispatch_92_reduction_16_f32",
+    "main_dispatch_93_elementwise",
+    "main_dispatch_94_elementwise_160_f32",
+    "main_dispatch_95_reduction_16x10_f32",
+    "main_dispatch_96_matmul_10x64x16_f32xf16xf32",
+    "main_dispatch_97_elementwise_transpose_10x64_f16xf32",
+    "main_dispatch_98_matmul_16x64x10_f32xf16xf32",
+    "main_dispatch_99_matvec_like_16x64x64_f32",
+    "main_dispatch_100_reduction_1024x64_f32",
+    "main_dispatch_101_matmul_64x128x1024_f32xf16xf32",
+    "main_dispatch_102_elementwise_transpose_64x128_f16xf32",
+    "main_dispatch_103_matmul_1024x128x64_f32xf16xf32",
+    "main_dispatch_104_matmul_128x64x1024_f32xf16xf32",
+    "main_dispatch_105_elementwise_transpose_128x64_f16xf32",
+    "main_dispatch_106_matmul_1024x64x128_f32xf16xf32",
+    "main_dispatch_107_matvec_like_1024x64_f32",
+    "main_dispatch_108_reduction_1024x64_f32",
+    "main_dispatch_109_matmul_64x64x1024_f32xf16xf32",
+    "main_dispatch_110_elementwise_transpose_64x64_f16xf32",
+    "main_dispatch_111_matmul_1024x64x64_f32xf16xf32",
+    "main_dispatch_112_transpose_16x64x4x16_f32",
+    "main_dispatch_113_transpose_16x64x64_f32",
+    "main_dispatch_114_batch_matmul_64x16x64x64_f32xf16xf32",
+    "main_dispatch_25_transpose_64x64x16_f16",
+    "main_dispatch_116_batch_matmul_64x64x64x16_f32xf16xf32",
+    "main_dispatch_117_elementwise_transpose_64x16x64_f16xf32",
+    "main_dispatch_118_elementwise_4096x64_f32",
+    "main_dispatch_119_matvec_like_64x64x64_f32",
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32",
+    "main_dispatch_121_elementwise_65536_f16xf32",
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32",
+    "main_dispatch_121_elementwise_65536_f16xf32",
+    "main_dispatch_124_elementwise_transpose_3x16x4x64x16_f32",
+    "main_dispatch_125_matmul_192x64x1024_f32xf16xf32",
+    "main_dispatch_126_elementwise_transpose_192x64_f16xf32",
+    "main_dispatch_127_matmul_1024x64x192_f32xf16xf32",
+    "main_dispatch_107_matvec_like_1024x64_f32",
+    "main_dispatch_108_reduction_1024x64_f32",
+    "main_dispatch_101_matmul_64x128x1024_f32xf16xf32",
+    "main_dispatch_102_elementwise_transpose_64x128_f16xf32",
+    "main_dispatch_103_matmul_1024x128x64_f32xf16xf32",
+    "main_dispatch_104_matmul_128x64x1024_f32xf16xf32",
+    "main_dispatch_105_elementwise_transpose_128x64_f16xf32",
+    "main_dispatch_106_matmul_1024x64x128_f32xf16xf32",
+    "main_dispatch_107_matvec_like_1024x64_f32",
+    "main_dispatch_108_reduction_1024x64_f32",
+    "main_dispatch_109_matmul_64x64x1024_f32xf16xf32",
+    "main_dispatch_110_elementwise_transpose_64x64_f16xf32",
+    "main_dispatch_111_matmul_1024x64x64_f32xf16xf32",
+    "main_dispatch_112_transpose_16x64x4x16_f32",
+    "main_dispatch_113_transpose_16x64x64_f32",
+    "main_dispatch_114_batch_matmul_64x16x64x64_f32xf16xf32",
+    "main_dispatch_25_transpose_64x64x16_f16",
+    "main_dispatch_116_batch_matmul_64x64x64x16_f32xf16xf32",
+    "main_dispatch_117_elementwise_transpose_64x16x64_f16xf32",
+    "main_dispatch_118_elementwise_4096x64_f32",
+    "main_dispatch_119_matvec_like_64x64x64_f32",
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32",
+    "main_dispatch_121_elementwise_65536_f16xf32",
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32",
+    "main_dispatch_121_elementwise_65536_f16xf32",
+    "main_dispatch_124_elementwise_transpose_3x16x4x64x16_f32",
+    "main_dispatch_125_matmul_192x64x1024_f32xf16xf32",
+    "main_dispatch_126_elementwise_transpose_192x64_f16xf32",
+    "main_dispatch_127_matmul_1024x64x192_f32xf16xf32",
+    "main_dispatch_107_matvec_like_1024x64_f32",
+    "main_dispatch_108_reduction_1024x64_f32",
+    "main_dispatch_101_matmul_64x128x1024_f32xf16xf32",
+    "main_dispatch_102_elementwise_transpose_64x128_f16xf32",
+    "main_dispatch_103_matmul_1024x128x64_f32xf16xf32",
+    "main_dispatch_104_matmul_128x64x1024_f32xf16xf32",
+    "main_dispatch_105_elementwise_transpose_128x64_f16xf32",
+    "main_dispatch_106_matmul_1024x64x128_f32xf16xf32",
+    "main_dispatch_107_matvec_like_1024x64_f32",
+    "main_dispatch_108_reduction_1024x64_f32",
+    "main_dispatch_109_matmul_64x64x1024_f32xf16xf32",
+    "main_dispatch_110_elementwise_transpose_64x64_f16xf32",
+    "main_dispatch_111_matmul_1024x64x64_f32xf16xf32",
+    "main_dispatch_112_transpose_16x64x4x16_f32",
+    "main_dispatch_113_transpose_16x64x64_f32",
+    "main_dispatch_114_batch_matmul_64x16x64x64_f32xf16xf32",
+    "main_dispatch_25_transpose_64x64x16_f16",
+    "main_dispatch_116_batch_matmul_64x64x64x16_f32xf16xf32",
+    "main_dispatch_117_elementwise_transpose_64x16x64_f16xf32",
+    "main_dispatch_118_elementwise_4096x64_f32",
+    "main_dispatch_119_matvec_like_64x64x64_f32",
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32",
+    "main_dispatch_121_elementwise_65536_f16xf32",
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32",
+    "main_dispatch_121_elementwise_65536_f16xf32",
+    "main_dispatch_124_elementwise_transpose_3x16x4x64x16_f32",
+    "main_dispatch_125_matmul_192x64x1024_f32xf16xf32",
+    "main_dispatch_126_elementwise_transpose_192x64_f16xf32",
+    "main_dispatch_127_matmul_1024x64x192_f32xf16xf32",
+    "main_dispatch_107_matvec_like_1024x64_f32",
+    "main_dispatch_187_reduction_1024x64_f32",
+    "main_dispatch_188_reduction_4096x16_f32",
+    "main_dispatch_189_transpose_1024x64_f32",
+    "main_dispatch_190_matmul_64x48x1024_f32xf16xf32",
+    "main_dispatch_191_elementwise_transpose_64x48_f16xf32",
+    "main_dispatch_192_elementwise_106112_f32"
+  ],
+  "timestamp_dispatch_order": [
+    "main_dispatch_0_elementwise_3072_f32xf16",
+    "main_dispatch_1_elementwise_12288_f32xf16",
+    "main_dispatch_2_elementwise_4096_f32xf16",
+    "main_dispatch_3_elementwise_8192_f32xf16",
+    "main_dispatch_3_elementwise_8192_f32xf16",
+    "main_dispatch_1_elementwise_12288_f32xf16",
+    "main_dispatch_2_elementwise_4096_f32xf16",
+    "main_dispatch_3_elementwise_8192_f32xf16",
+    "main_dispatch_3_elementwise_8192_f32xf16",
+    "main_dispatch_1_elementwise_12288_f32xf16",
+    "main_dispatch_2_elementwise_4096_f32xf16",
+    "main_dispatch_3_elementwise_8192_f32xf16",
+    "main_dispatch_3_elementwise_8192_f32xf16",
+    "main_dispatch_13_elementwise_640_f32xf16",
+    "main_dispatch_14_elementwise_transpose_128x4x8x12_i8xf16",
+    "main_dispatch_15_matmul_1024x64x48_f16xf16xf32",
+    "main_dispatch_16_elementwise_16x4096_f32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16",
+    "main_dispatch_20_matmul_1024x192x64_f16xf16xf32",
+    "main_dispatch_21_transpose_16x64x3x4x16_f32",
+    "main_dispatch_22_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_23_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_24_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_25_transpose_64x64x16_f16",
+    "main_dispatch_26_batch_matmul_64x64x64x16_f16xf16xf32",
+    "main_dispatch_27_reduction_4096x64_f32",
+    "main_dispatch_28_reduction_4096x64_f32",
+    "main_dispatch_29_softmax_16x4x64x64xf32_generic",
+    "main_dispatch_30_batch_matmul_64x64x16x64_f16xf16xf32",
+    "main_dispatch_31_elementwise_transpose_16x4x64x16_f32xf16",
+    "main_dispatch_32_matmul_1024x64x64_f16xf16xf32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16",
+    "main_dispatch_36_matmul_1024x128x64_f16xf16xf32",
+    "main_dispatch_37_elementwise_131072_f32xf32xf32xf32xf16",
+    "main_dispatch_38_matmul_1024x64x128_f16xf16xf32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16",
+    "main_dispatch_20_matmul_1024x192x64_f16xf16xf32",
+    "main_dispatch_21_transpose_16x64x3x4x16_f32",
+    "main_dispatch_22_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_23_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_24_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_25_transpose_64x64x16_f16",
+    "main_dispatch_26_batch_matmul_64x64x64x16_f16xf16xf32",
+    "main_dispatch_27_reduction_4096x64_f32",
+    "main_dispatch_28_reduction_4096x64_f32",
+    "main_dispatch_29_softmax_16x4x64x64xf32_generic",
+    "main_dispatch_30_batch_matmul_64x64x16x64_f16xf16xf32",
+    "main_dispatch_31_elementwise_transpose_16x4x64x16_f32xf16",
+    "main_dispatch_32_matmul_1024x64x64_f16xf16xf32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16",
+    "main_dispatch_36_matmul_1024x128x64_f16xf16xf32",
+    "main_dispatch_37_elementwise_131072_f32xf32xf32xf32xf16",
+    "main_dispatch_38_matmul_1024x64x128_f16xf16xf32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16",
+    "main_dispatch_20_matmul_1024x192x64_f16xf16xf32",
+    "main_dispatch_21_transpose_16x64x3x4x16_f32",
+    "main_dispatch_22_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_23_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_24_elementwise_16x4x64x16_f32xf16",
+    "main_dispatch_25_transpose_64x64x16_f16",
+    "main_dispatch_26_batch_matmul_64x64x64x16_f16xf16xf32",
+    "main_dispatch_27_reduction_4096x64_f32",
+    "main_dispatch_28_reduction_4096x64_f32",
+    "main_dispatch_29_softmax_16x4x64x64xf32_generic",
+    "main_dispatch_30_batch_matmul_64x64x16x64_f16xf16xf32",
+    "main_dispatch_31_elementwise_transpose_16x4x64x16_f32xf16",
+    "main_dispatch_32_matmul_1024x64x64_f16xf16xf32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16",
+    "main_dispatch_36_matmul_1024x128x64_f16xf16xf32",
+    "main_dispatch_37_elementwise_131072_f32xf32xf32xf32xf16",
+    "main_dispatch_38_matmul_1024x64x128_f16xf16xf32",
+    "main_dispatch_17_reduction_1024x64_f32",
+    "main_dispatch_18_reduction_1024x64_f32",
+    "main_dispatch_85_matvec_like_16x64x64_f32",
+    "main_dispatch_86_matmul_16x10x64_f16xf16xf32",
+    "main_dispatch_87_reduction_16x10_f32",
+    "main_dispatch_88_reduction_16x10_f32",
+    "main_dispatch_89_elementwise_16x10_f32",
+    "main_dispatch_90_elementwise_broadcast_16x10_i32xf32",
+    "main_dispatch_91_matvec_like_16x10_f32",
+    "main_dispatch_92_reduction_16_f32",
+    "main_dispatch_93_elementwise",
+    "main_dispatch_94_elementwise_160_f32",
+    "main_dispatch_95_reduction_16x10_f32",
+    "main_dispatch_96_matmul_10x64x16_f32xf16xf32",
+    "main_dispatch_97_elementwise_transpose_10x64_f16xf32",
+    "main_dispatch_98_matmul_16x64x10_f32xf16xf32",
+    "main_dispatch_99_matvec_like_16x64x64_f32",
+    "main_dispatch_100_reduction_1024x64_f32",
+    "main_dispatch_101_matmul_64x128x1024_f32xf16xf32",
+    "main_dispatch_102_elementwise_transpose_64x128_f16xf32",
+    "main_dispatch_103_matmul_1024x128x64_f32xf16xf32",
+    "main_dispatch_104_matmul_128x64x1024_f32xf16xf32",
+    "main_dispatch_105_elementwise_transpose_128x64_f16xf32",
+    "main_dispatch_106_matmul_1024x64x128_f32xf16xf32",
+    "main_dispatch_107_matvec_like_1024x64_f32",
+    "main_dispatch_108_reduction_1024x64_f32",
+    "main_dispatch_109_matmul_64x64x1024_f32xf16xf32",
+    "main_dispatch_110_elementwise_transpose_64x64_f16xf32",
+    "main_dispatch_111_matmul_1024x64x64_f32xf16xf32",
+    "main_dispatch_112_transpose_16x64x4x16_f32",
+    "main_dispatch_113_transpose_16x64x64_f32",
+    "main_dispatch_114_batch_matmul_64x16x64x64_f32xf16xf32",
+    "main_dispatch_25_transpose_64x64x16_f16",
+    "main_dispatch_116_batch_matmul_64x64x64x16_f32xf16xf32",
+    "main_dispatch_117_elementwise_transpose_64x16x64_f16xf32",
+    "main_dispatch_118_elementwise_4096x64_f32",
+    "main_dispatch_119_matvec_like_64x64x64_f32",
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32",
+    "main_dispatch_121_elementwise_65536_f16xf32",
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32",
+    "main_dispatch_121_elementwise_65536_f16xf32",
+    "main_dispatch_124_elementwise_transpose_3x16x4x64x16_f32",
+    "main_dispatch_125_matmul_192x64x1024_f32xf16xf32",
+    "main_dispatch_126_elementwise_transpose_192x64_f16xf32",
+    "main_dispatch_127_matmul_1024x64x192_f32xf16xf32",
+    "main_dispatch_107_matvec_like_1024x64_f32",
+    "main_dispatch_108_reduction_1024x64_f32",
+    "main_dispatch_101_matmul_64x128x1024_f32xf16xf32",
+    "main_dispatch_102_elementwise_transpose_64x128_f16xf32",
+    "main_dispatch_103_matmul_1024x128x64_f32xf16xf32",
+    "main_dispatch_104_matmul_128x64x1024_f32xf16xf32",
+    "main_dispatch_105_elementwise_transpose_128x64_f16xf32",
+    "main_dispatch_106_matmul_1024x64x128_f32xf16xf32",
+    "main_dispatch_107_matvec_like_1024x64_f32",
+    "main_dispatch_108_reduction_1024x64_f32",
+    "main_dispatch_109_matmul_64x64x1024_f32xf16xf32",
+    "main_dispatch_110_elementwise_transpose_64x64_f16xf32",
+    "main_dispatch_111_matmul_1024x64x64_f32xf16xf32",
+    "main_dispatch_112_transpose_16x64x4x16_f32",
+    "main_dispatch_113_transpose_16x64x64_f32",
+    "main_dispatch_114_batch_matmul_64x16x64x64_f32xf16xf32",
+    "main_dispatch_25_transpose_64x64x16_f16",
+    "main_dispatch_116_batch_matmul_64x64x64x16_f32xf16xf32",
+    "main_dispatch_117_elementwise_transpose_64x16x64_f16xf32",
+    "main_dispatch_118_elementwise_4096x64_f32",
+    "main_dispatch_119_matvec_like_64x64x64_f32",
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32",
+    "main_dispatch_121_elementwise_65536_f16xf32",
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32",
+    "main_dispatch_121_elementwise_65536_f16xf32",
+    "main_dispatch_124_elementwise_transpose_3x16x4x64x16_f32",
+    "main_dispatch_125_matmul_192x64x1024_f32xf16xf32",
+    "main_dispatch_126_elementwise_transpose_192x64_f16xf32",
+    "main_dispatch_127_matmul_1024x64x192_f32xf16xf32",
+    "main_dispatch_107_matvec_like_1024x64_f32",
+    "main_dispatch_108_reduction_1024x64_f32",
+    "main_dispatch_101_matmul_64x128x1024_f32xf16xf32",
+    "main_dispatch_102_elementwise_transpose_64x128_f16xf32",
+    "main_dispatch_103_matmul_1024x128x64_f32xf16xf32",
+    "main_dispatch_104_matmul_128x64x1024_f32xf16xf32",
+    "main_dispatch_105_elementwise_transpose_128x64_f16xf32",
+    "main_dispatch_106_matmul_1024x64x128_f32xf16xf32",
+    "main_dispatch_107_matvec_like_1024x64_f32",
+    "main_dispatch_108_reduction_1024x64_f32",
+    "main_dispatch_109_matmul_64x64x1024_f32xf16xf32",
+    "main_dispatch_110_elementwise_transpose_64x64_f16xf32",
+    "main_dispatch_111_matmul_1024x64x64_f32xf16xf32",
+    "main_dispatch_112_transpose_16x64x4x16_f32",
+    "main_dispatch_113_transpose_16x64x64_f32",
+    "main_dispatch_114_batch_matmul_64x16x64x64_f32xf16xf32",
+    "main_dispatch_25_transpose_64x64x16_f16",
+    "main_dispatch_116_batch_matmul_64x64x64x16_f32xf16xf32",
+    "main_dispatch_117_elementwise_transpose_64x16x64_f16xf32",
+    "main_dispatch_118_elementwise_4096x64_f32",
+    "main_dispatch_119_matvec_like_64x64x64_f32",
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32",
+    "main_dispatch_121_elementwise_65536_f16xf32",
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32",
+    "main_dispatch_121_elementwise_65536_f16xf32",
+    "main_dispatch_124_elementwise_transpose_3x16x4x64x16_f32",
+    "main_dispatch_125_matmul_192x64x1024_f32xf16xf32",
+    "main_dispatch_126_elementwise_transpose_192x64_f16xf32",
+    "main_dispatch_127_matmul_1024x64x192_f32xf16xf32",
+    "main_dispatch_107_matvec_like_1024x64_f32",
+    "main_dispatch_187_reduction_1024x64_f32",
+    "main_dispatch_188_reduction_4096x16_f32",
+    "main_dispatch_189_transpose_1024x64_f32",
+    "main_dispatch_190_matmul_64x48x1024_f32xf16xf32",
+    "main_dispatch_191_elementwise_transpose_64x48_f16xf32",
+    "main_dispatch_192_elementwise_106112_f32"
+  ],
+  "source_dots": [
+    {
+      "tag": "vit_dot_01",
+      "hlo": "%40 = stablehlo.dot_general %38, %39, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x48xf16>, tensor<48x64xf16>) -> tensor<16x64x64xf32> loc(#loc306)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        48
+      ],
+      "rhs_shape": [
+        48,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 6291456,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_02",
+      "hlo": "%67 = stablehlo.dot_general %65, %66, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf16>, tensor<64x192xf16>) -> tensor<16x64x192xf32> loc(#loc323)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        192
+      ],
+      "out_shape": [
+        16,
+        64,
+        192
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 25165824,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_03",
+      "hlo": "%79 = stablehlo.dot_general %77, %78, batching_dims = [0, 1] x [0, 1], contracting_dims = [3] x [2], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x16xf16>, tensor<16x4x16x64xf16>) -> tensor<16x4x64x64xf32> loc(#loc326)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        16,
+        64
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_04",
+      "hlo": "%98 = stablehlo.dot_general %96, %97, batching_dims = [0, 1] x [0, 1], contracting_dims = [3] x [2], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x64xf16>, tensor<16x4x64x16xf16>) -> tensor<16x4x64x16xf32> loc(#loc329)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "contracting_dims": [
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_05",
+      "hlo": "%103 = stablehlo.dot_general %101, %102, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf16>, tensor<64x64xf16>) -> tensor<16x64x64xf32> loc(#loc332)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_06",
+      "hlo": "%128 = stablehlo.dot_general %126, %127, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf16>, tensor<64x128xf16>) -> tensor<16x64x128xf32> loc(#loc349)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        128
+      ],
+      "out_shape": [
+        16,
+        64,
+        128
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_07",
+      "hlo": "%149 = stablehlo.dot_general %147, %148, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x128xf16>, tensor<128x64xf16>) -> tensor<16x64x64xf32> loc(#loc352)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        128
+      ],
+      "rhs_shape": [
+        128,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_08",
+      "hlo": "%174 = stablehlo.dot_general %172, %173, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf16>, tensor<64x192xf16>) -> tensor<16x64x192xf32> loc(#loc323)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        192
+      ],
+      "out_shape": [
+        16,
+        64,
+        192
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 25165824,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_09",
+      "hlo": "%186 = stablehlo.dot_general %184, %185, batching_dims = [0, 1] x [0, 1], contracting_dims = [3] x [2], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x16xf16>, tensor<16x4x16x64xf16>) -> tensor<16x4x64x64xf32> loc(#loc326)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        16,
+        64
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_10",
+      "hlo": "%205 = stablehlo.dot_general %203, %204, batching_dims = [0, 1] x [0, 1], contracting_dims = [3] x [2], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x64xf16>, tensor<16x4x64x16xf16>) -> tensor<16x4x64x16xf32> loc(#loc329)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "contracting_dims": [
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_11",
+      "hlo": "%210 = stablehlo.dot_general %208, %209, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf16>, tensor<64x64xf16>) -> tensor<16x64x64xf32> loc(#loc332)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_12",
+      "hlo": "%235 = stablehlo.dot_general %233, %234, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf16>, tensor<64x128xf16>) -> tensor<16x64x128xf32> loc(#loc349)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        128
+      ],
+      "out_shape": [
+        16,
+        64,
+        128
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_13",
+      "hlo": "%256 = stablehlo.dot_general %254, %255, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x128xf16>, tensor<128x64xf16>) -> tensor<16x64x64xf32> loc(#loc352)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        128
+      ],
+      "rhs_shape": [
+        128,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_14",
+      "hlo": "%281 = stablehlo.dot_general %279, %280, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf16>, tensor<64x192xf16>) -> tensor<16x64x192xf32> loc(#loc323)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        192
+      ],
+      "out_shape": [
+        16,
+        64,
+        192
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 25165824,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_15",
+      "hlo": "%293 = stablehlo.dot_general %291, %292, batching_dims = [0, 1] x [0, 1], contracting_dims = [3] x [2], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x16xf16>, tensor<16x4x16x64xf16>) -> tensor<16x4x64x64xf32> loc(#loc326)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        16,
+        64
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_16",
+      "hlo": "%312 = stablehlo.dot_general %310, %311, batching_dims = [0, 1] x [0, 1], contracting_dims = [3] x [2], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x64xf16>, tensor<16x4x64x16xf16>) -> tensor<16x4x64x16xf32> loc(#loc329)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "contracting_dims": [
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_17",
+      "hlo": "%317 = stablehlo.dot_general %315, %316, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf16>, tensor<64x64xf16>) -> tensor<16x64x64xf32> loc(#loc332)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_18",
+      "hlo": "%342 = stablehlo.dot_general %340, %341, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf16>, tensor<64x128xf16>) -> tensor<16x64x128xf32> loc(#loc349)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        128
+      ],
+      "out_shape": [
+        16,
+        64,
+        128
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_19",
+      "hlo": "%363 = stablehlo.dot_general %361, %362, contracting_dims = [2] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64x128xf16>, tensor<128x64xf16>) -> tensor<16x64x64xf32> loc(#loc352)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64,
+        128
+      ],
+      "rhs_shape": [
+        128,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_20",
+      "hlo": "%391 = stablehlo.dot_general %389, %390, contracting_dims = [1] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x64xf16>, tensor<64x10xf16>) -> tensor<16x10xf32> loc(#loc369)",
+      "stage": "Forward matmul",
+      "lhs_shape": [
+        16,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        10
+      ],
+      "out_shape": [
+        16,
+        10
+      ],
+      "contracting_dims": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 20480,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_21",
+      "hlo": "%407 = stablehlo.dot_general %405, %406, contracting_dims = [0] x [0], precision = [DEFAULT, DEFAULT] : (tensor<16x10xf32>, tensor<16x64xf32>) -> tensor<10x64xf32> loc(#loc369)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        10
+      ],
+      "rhs_shape": [
+        16,
+        64
+      ],
+      "out_shape": [
+        10,
+        64
+      ],
+      "contracting_dims": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "effective_flop": 20480,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_22",
+      "hlo": "%412 = stablehlo.dot_general %410, %411, contracting_dims = [1] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x10xf32>, tensor<64x10xf32>) -> tensor<16x64xf32> loc(#loc369)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        10
+      ],
+      "rhs_shape": [
+        64,
+        10
+      ],
+      "out_shape": [
+        16,
+        64
+      ],
+      "contracting_dims": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 20480,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_23",
+      "hlo": "%443 = stablehlo.dot_general %441, %442, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<16x64x128xf32>) -> tensor<64x128xf32> loc(#loc352)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        128
+      ],
+      "out_shape": [
+        64,
+        128
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_24",
+      "hlo": "%448 = stablehlo.dot_general %446, %447, contracting_dims = [2] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<128x64xf32>) -> tensor<16x64x128xf32> loc(#loc352)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        128,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        128
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_25",
+      "hlo": "%471 = stablehlo.dot_general %469, %470, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x128xf32>, tensor<16x64x64xf32>) -> tensor<128x64xf32> loc(#loc349)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        128
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "out_shape": [
+        128,
+        64
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_26",
+      "hlo": "%476 = stablehlo.dot_general %474, %475, contracting_dims = [2] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x128xf32>, tensor<64x128xf32>) -> tensor<16x64x64xf32> loc(#loc349)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        64,
+        128
+      ],
+      "rhs_shape": [
+        64,
+        128
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_27",
+      "hlo": "%506 = stablehlo.dot_general %504, %505, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<16x64x64xf32>) -> tensor<64x64xf32> loc(#loc332)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "out_shape": [
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_28",
+      "hlo": "%511 = stablehlo.dot_general %509, %510, contracting_dims = [2] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<64x64xf32>) -> tensor<16x64x64xf32> loc(#loc332)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_29",
+      "hlo": "%522 = stablehlo.dot_general %520, %521, batching_dims = [0, 1] x [0, 1], contracting_dims = [2] x [2], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x16xf32>, tensor<16x4x64x64xf32>) -> tensor<16x4x16x64xf32> loc(#loc329)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "out_shape": [
+        16,
+        4,
+        16,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_30",
+      "hlo": "%527 = stablehlo.dot_general %525, %526, batching_dims = [0, 1] x [0, 1], contracting_dims = [3] x [3], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x16xf32>, tensor<16x4x64x16xf32>) -> tensor<16x4x64x64xf32> loc(#loc329)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_31",
+      "hlo": "%549 = stablehlo.dot_general %547, %548, batching_dims = [0, 1] x [0, 1], contracting_dims = [2] x [2], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x64xf32>, tensor<16x4x64x16xf32>) -> tensor<16x4x64x16xf32> loc(#loc326)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_32",
+      "hlo": "%554 = stablehlo.dot_general %552, %553, batching_dims = [0, 1] x [0, 1], contracting_dims = [3] x [3], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x64xf32>, tensor<16x4x16x64xf32>) -> tensor<16x4x64x16xf32> loc(#loc326)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        16,
+        64
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "contracting_dims": [
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_33",
+      "hlo": "%569 = stablehlo.dot_general %567, %568, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x192xf32>, tensor<16x64x64xf32>) -> tensor<192x64xf32> loc(#loc323)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        192
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "out_shape": [
+        192,
+        64
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 25165824,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_34",
+      "hlo": "%574 = stablehlo.dot_general %572, %573, contracting_dims = [2] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x192xf32>, tensor<64x192xf32>) -> tensor<16x64x64xf32> loc(#loc323)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        64,
+        192
+      ],
+      "rhs_shape": [
+        64,
+        192
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 25165824,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_35",
+      "hlo": "%604 = stablehlo.dot_general %602, %603, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<16x64x128xf32>) -> tensor<64x128xf32> loc(#loc352)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        128
+      ],
+      "out_shape": [
+        64,
+        128
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_36",
+      "hlo": "%609 = stablehlo.dot_general %607, %608, contracting_dims = [2] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<128x64xf32>) -> tensor<16x64x128xf32> loc(#loc352)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        128,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        128
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_37",
+      "hlo": "%632 = stablehlo.dot_general %630, %631, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x128xf32>, tensor<16x64x64xf32>) -> tensor<128x64xf32> loc(#loc349)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        128
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "out_shape": [
+        128,
+        64
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_38",
+      "hlo": "%637 = stablehlo.dot_general %635, %636, contracting_dims = [2] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x128xf32>, tensor<64x128xf32>) -> tensor<16x64x64xf32> loc(#loc349)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        64,
+        128
+      ],
+      "rhs_shape": [
+        64,
+        128
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_39",
+      "hlo": "%667 = stablehlo.dot_general %665, %666, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<16x64x64xf32>) -> tensor<64x64xf32> loc(#loc332)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "out_shape": [
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_40",
+      "hlo": "%672 = stablehlo.dot_general %670, %671, contracting_dims = [2] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<64x64xf32>) -> tensor<16x64x64xf32> loc(#loc332)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_41",
+      "hlo": "%683 = stablehlo.dot_general %681, %682, batching_dims = [0, 1] x [0, 1], contracting_dims = [2] x [2], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x16xf32>, tensor<16x4x64x64xf32>) -> tensor<16x4x16x64xf32> loc(#loc329)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "out_shape": [
+        16,
+        4,
+        16,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_42",
+      "hlo": "%688 = stablehlo.dot_general %686, %687, batching_dims = [0, 1] x [0, 1], contracting_dims = [3] x [3], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x16xf32>, tensor<16x4x64x16xf32>) -> tensor<16x4x64x64xf32> loc(#loc329)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_43",
+      "hlo": "%710 = stablehlo.dot_general %708, %709, batching_dims = [0, 1] x [0, 1], contracting_dims = [2] x [2], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x64xf32>, tensor<16x4x64x16xf32>) -> tensor<16x4x64x16xf32> loc(#loc326)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_44",
+      "hlo": "%715 = stablehlo.dot_general %713, %714, batching_dims = [0, 1] x [0, 1], contracting_dims = [3] x [3], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x64xf32>, tensor<16x4x16x64xf32>) -> tensor<16x4x64x16xf32> loc(#loc326)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        16,
+        64
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "contracting_dims": [
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_45",
+      "hlo": "%730 = stablehlo.dot_general %728, %729, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x192xf32>, tensor<16x64x64xf32>) -> tensor<192x64xf32> loc(#loc323)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        192
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "out_shape": [
+        192,
+        64
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 25165824,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_46",
+      "hlo": "%735 = stablehlo.dot_general %733, %734, contracting_dims = [2] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x192xf32>, tensor<64x192xf32>) -> tensor<16x64x64xf32> loc(#loc323)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        64,
+        192
+      ],
+      "rhs_shape": [
+        64,
+        192
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 25165824,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_47",
+      "hlo": "%765 = stablehlo.dot_general %763, %764, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<16x64x128xf32>) -> tensor<64x128xf32> loc(#loc352)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        128
+      ],
+      "out_shape": [
+        64,
+        128
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_48",
+      "hlo": "%770 = stablehlo.dot_general %768, %769, contracting_dims = [2] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<128x64xf32>) -> tensor<16x64x128xf32> loc(#loc352)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        128,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        128
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_49",
+      "hlo": "%793 = stablehlo.dot_general %791, %792, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x128xf32>, tensor<16x64x64xf32>) -> tensor<128x64xf32> loc(#loc349)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        128
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "out_shape": [
+        128,
+        64
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_50",
+      "hlo": "%798 = stablehlo.dot_general %796, %797, contracting_dims = [2] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x128xf32>, tensor<64x128xf32>) -> tensor<16x64x64xf32> loc(#loc349)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        64,
+        128
+      ],
+      "rhs_shape": [
+        64,
+        128
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 16777216,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_51",
+      "hlo": "%828 = stablehlo.dot_general %826, %827, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<16x64x64xf32>) -> tensor<64x64xf32> loc(#loc332)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "out_shape": [
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_52",
+      "hlo": "%833 = stablehlo.dot_general %831, %832, contracting_dims = [2] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<64x64xf32>) -> tensor<16x64x64xf32> loc(#loc332)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        64,
+        64
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_53",
+      "hlo": "%844 = stablehlo.dot_general %842, %843, batching_dims = [0, 1] x [0, 1], contracting_dims = [2] x [2], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x16xf32>, tensor<16x4x64x64xf32>) -> tensor<16x4x16x64xf32> loc(#loc329)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "out_shape": [
+        16,
+        4,
+        16,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_54",
+      "hlo": "%849 = stablehlo.dot_general %847, %848, batching_dims = [0, 1] x [0, 1], contracting_dims = [3] x [3], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x16xf32>, tensor<16x4x64x16xf32>) -> tensor<16x4x64x64xf32> loc(#loc329)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_55",
+      "hlo": "%871 = stablehlo.dot_general %869, %870, batching_dims = [0, 1] x [0, 1], contracting_dims = [2] x [2], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x64xf32>, tensor<16x4x64x16xf32>) -> tensor<16x4x64x16xf32> loc(#loc326)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          2
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_56",
+      "hlo": "%876 = stablehlo.dot_general %874, %875, batching_dims = [0, 1] x [0, 1], contracting_dims = [3] x [3], precision = [DEFAULT, DEFAULT] : (tensor<16x4x64x64xf32>, tensor<16x4x16x64xf32>) -> tensor<16x4x64x16xf32> loc(#loc326)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        4,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        4,
+        16,
+        64
+      ],
+      "out_shape": [
+        16,
+        4,
+        64,
+        16
+      ],
+      "contracting_dims": [
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "effective_flop": 8388608,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_57",
+      "hlo": "%891 = stablehlo.dot_general %889, %890, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x192xf32>, tensor<16x64x64xf32>) -> tensor<192x64xf32> loc(#loc323)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        192
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "out_shape": [
+        192,
+        64
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 25165824,
+      "logical_transposed_weight": false
+    },
+    {
+      "tag": "vit_dot_58",
+      "hlo": "%896 = stablehlo.dot_general %894, %895, contracting_dims = [2] x [1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x192xf32>, tensor<64x192xf32>) -> tensor<16x64x64xf32> loc(#loc323)",
+      "stage": "dX matmul",
+      "lhs_shape": [
+        16,
+        64,
+        192
+      ],
+      "rhs_shape": [
+        64,
+        192
+      ],
+      "out_shape": [
+        16,
+        64,
+        64
+      ],
+      "contracting_dims": [
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "effective_flop": 25165824,
+      "logical_transposed_weight": true
+    },
+    {
+      "tag": "vit_dot_59",
+      "hlo": "%932 = stablehlo.dot_general %930, %931, contracting_dims = [0, 1] x [0, 1], precision = [DEFAULT, DEFAULT] : (tensor<16x64x64xf32>, tensor<16x64x48xf32>) -> tensor<64x48xf32> loc(#loc306)",
+      "stage": "dW matmul",
+      "lhs_shape": [
+        16,
+        64,
+        64
+      ],
+      "rhs_shape": [
+        16,
+        64,
+        48
+      ],
+      "out_shape": [
+        64,
+        48
+      ],
+      "contracting_dims": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effective_flop": 6291456,
+      "logical_transposed_weight": false
+    }
+  ],
+  "dispatch_metadata": {
+    "main_dispatch_0_elementwise_3072_f32xf16": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":59:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":74:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_1_elementwise_12288_f32xf16": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":65:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":74:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_2_elementwise_4096_f32xf16": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":68:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":74:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_3_elementwise_8192_f32xf16": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":69:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":74:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_13_elementwise_640_f32xf16": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":74:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_14_elementwise_transpose_128x4x8x12_i8xf16": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":152:",
+        "vision_models.py\":154:",
+        "vision_models.py\":59:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_15_matmul_1024x64x48_f16xf16xf32": {
+      "category": "Forward matmul",
+      "dot_tags": [
+        "vit_dot_01"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":59:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_01"
+      ],
+      "contractions": [
+        "%4 = linalg.matmul ins(%0, %1 : tensor<1024x48xf16>, tensor<48x64xf16>) outs(%3 : tensor<1024x64xf32>) -> tensor<1024x64xf32> loc(\"vit_dot_01\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":59:8 to :62) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_16_elementwise_16x4096_f32": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":154:",
+        "vision_models.py\":59:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":74:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_17_reduction_1024x64_f32": {
+      "category": "LayerNorm",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":154:",
+        "vision_models.py\":52:",
+        "vision_models.py\":65:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_18_reduction_1024x64_f32": {
+      "category": "LayerNorm",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":154:",
+        "vision_models.py\":52:",
+        "vision_models.py\":53:",
+        "vision_models.py\":65:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_19_elementwise_1024x64_f32xf32xf16": {
+      "category": "LayerNorm",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":52:",
+        "vision_models.py\":53:",
+        "vision_models.py\":65:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_20_matmul_1024x192x64_f16xf16xf32": {
+      "category": "Forward matmul",
+      "dot_tags": [
+        "vit_dot_02"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":65:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_02"
+      ],
+      "contractions": [
+        "%4 = linalg.matmul ins(%0, %1 : tensor<1024x64xf16>, tensor<64x192xf16>) outs(%3 : tensor<1024x192xf32>) -> tensor<1024x192xf32> loc(\"vit_dot_02\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":65:18 to :47) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_21_transpose_16x64x3x4x16_f32": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":154:",
+        "vision_models.py\":65:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_22_elementwise_16x4x64x16_f32xf16": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":65:",
+        "vision_models.py\":66:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_23_elementwise_16x4x64x16_f32xf16": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":65:",
+        "vision_models.py\":66:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_24_elementwise_16x4x64x16_f32xf16": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":65:",
+        "vision_models.py\":66:",
+        "vision_models.py\":67:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_25_transpose_64x64x16_f16": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":154:",
+        "vision_models.py\":66:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_26_batch_matmul_64x64x64x16_f16xf16xf32": {
+      "category": "Forward matmul",
+      "dot_tags": [
+        "vit_dot_03"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":66:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_03"
+      ],
+      "contractions": [
+        "%4 = linalg.batch_matmul ins(%0, %1 : tensor<64x64x16xf16>, tensor<64x16x64xf16>) outs(%3 : tensor<64x64x64xf32>) -> tensor<64x64x64xf32> loc(\"vit_dot_03\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":66:35 to :68) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_27_reduction_4096x64_f32": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":154:",
+        "vision_models.py\":66:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_28_reduction_4096x64_f32": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":154:",
+        "vision_models.py\":66:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_29_softmax_16x4x64x64xf32_generic": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":66:",
+        "vision_models.py\":67:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_30_batch_matmul_64x64x16x64_f16xf16xf32": {
+      "category": "Forward matmul",
+      "dot_tags": [
+        "vit_dot_04"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":67:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_04"
+      ],
+      "contractions": [
+        "%4 = linalg.batch_matmul ins(%0, %1 : tensor<64x64x64xf16>, tensor<64x64x16xf16>) outs(%3 : tensor<64x64x16xf32>) -> tensor<64x64x16xf32> loc(\"vit_dot_04\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":67:18 to :42) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_31_elementwise_transpose_16x4x64x16_f32xf16": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":67:",
+        "vision_models.py\":68:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_04"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_32_matmul_1024x64x64_f16xf16xf32": {
+      "category": "Forward matmul",
+      "dot_tags": [
+        "vit_dot_05"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":68:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_05"
+      ],
+      "contractions": [
+        "%5 = linalg.matmul ins(%0, %1 : tensor<1024x64xf16>, tensor<64x64xf16>) outs(%4 : tensor<1024x64xf32>) -> tensor<1024x64xf32> loc(\"vit_dot_05\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":68:16 to :47) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_36_matmul_1024x128x64_f16xf16xf32": {
+      "category": "Forward matmul",
+      "dot_tags": [
+        "vit_dot_06"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":69:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_06"
+      ],
+      "contractions": [
+        "%4 = linalg.matmul ins(%0, %1 : tensor<1024x64xf16>, tensor<64x128xf16>) outs(%3 : tensor<1024x128xf32>) -> tensor<1024x128xf32> loc(\"vit_dot_06\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":69:32 to :64) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_37_elementwise_131072_f32xf32xf32xf32xf16": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":69:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_38_matmul_1024x64x128_f16xf16xf32": {
+      "category": "Forward matmul",
+      "dot_tags": [
+        "vit_dot_07"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":69:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_07"
+      ],
+      "contractions": [
+        "%5 = linalg.matmul ins(%0, %1 : tensor<1024x128xf16>, tensor<128x64xf16>) outs(%4 : tensor<1024x64xf32>) -> tensor<1024x64xf32> loc(\"vit_dot_07\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":69:16 to :83) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_85_matvec_like_16x64x64_f32": {
+      "category": "LayerNorm",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":52:",
+        "vision_models.py\":53:",
+        "vision_models.py\":65:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_86_matmul_16x10x64_f16xf16xf32": {
+      "category": "Forward matmul",
+      "dot_tags": [
+        "vit_dot_20"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_20"
+      ],
+      "contractions": [
+        "%4 = linalg.matmul ins(%0, %1 : tensor<16x64xf16>, tensor<64x10xf16>) outs(%3 : tensor<16x10xf32>) -> tensor<16x10xf32> loc(\"vit_dot_20\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":70:11 to :61) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_87_reduction_16x10_f32": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/exp",
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/max",
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/reduce_max",
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/sub",
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":26:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_20"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_88_reduction_16x10_f32": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/reduce_max",
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/reduce_sum",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":26:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_89_elementwise_16x10_f32": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/broadcast_in_dim",
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/log",
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/reduce_max",
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/reduce_sum",
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/sub",
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":26:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_20"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_90_elementwise_broadcast_16x10_i32xf32": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":26:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_20"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_91_matvec_like_16x10_f32": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/reduce_max",
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/reduce_sum",
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/sub",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":26:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_92_reduction_16_f32": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_trial.py\":168:",
+        "vision_trial.py\":26:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_93_elementwise": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_trial.py\":168:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_94_elementwise_160_f32": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_trial.py\":168:",
+        "vision_trial.py\":26:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_95_reduction_16x10_f32": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/exp",
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/reduce_max",
+        "jit(step)/jit(main)/jvp(jit(log_softmax))/reduce_sum",
+        "jit(step)/jit(main)/transpose(jvp(jit(log_softmax)))/add_any",
+        "jit(step)/jit(main)/transpose(jvp(jit(log_softmax)))/div",
+        "jit(step)/jit(main)/transpose(jvp(jit(log_softmax)))/mul",
+        "jit(step)/jit(main)/transpose(jvp(jit(log_softmax)))/neg",
+        "jit(step)/jit(main)/transpose(jvp(jit(log_softmax)))/reduce_sum",
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":26:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_20"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_96_matmul_10x64x16_f32xf16xf32": {
+      "category": "dW matmul",
+      "dot_tags": [
+        "vit_dot_21"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_21"
+      ],
+      "contractions": [
+        "%5 = linalg.matmul indexing_maps = [affine_map<(d0, d1, d2) -> (d2, d0)>, affine_map<(d0, d1, d2) -> (d2, d1)>, affine_map<(d0, d1, d2) -> (d0, d1)>] ins(%0, %1 : tensor<16x10xf32>, tensor<16x64xf16>) outs(%4 : tensor<10x64xf32>) -> tensor<10x64xf32> loc(\"vit_dot_21\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":70:11 to :61) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_97_elementwise_transpose_10x64_f16xf32": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_21"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_98_matmul_16x64x10_f32xf16xf32": {
+      "category": "dX matmul",
+      "dot_tags": [
+        "vit_dot_22"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_22"
+      ],
+      "contractions": [
+        "%5 = linalg.matmul indexing_maps = [affine_map<(d0, d1, d2) -> (d0, d2)>, affine_map<(d0, d1, d2) -> (d1, d2)>, affine_map<(d0, d1, d2) -> (d0, d1)>] ins(%0, %1 : tensor<16x10xf32>, tensor<64x10xf16>) outs(%4 : tensor<16x64xf32>) -> tensor<16x64xf32> loc(\"vit_dot_22\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":70:11 to :61) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_99_matvec_like_16x64x64_f32": {
+      "category": "LayerNorm",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":52:",
+        "vision_models.py\":53:",
+        "vision_models.py\":59:",
+        "vision_models.py\":65:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_22"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_100_reduction_1024x64_f32": {
+      "category": "LayerNorm",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":52:",
+        "vision_models.py\":65:",
+        "vision_models.py\":69:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_23"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_101_matmul_64x128x1024_f32xf16xf32": {
+      "category": "dW matmul",
+      "dot_tags": [
+        "vit_dot_23"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":69:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_23"
+      ],
+      "contractions": [
+        "%5 = linalg.matmul ins(%0, %1 : tensor<64x1024xf32>, tensor<1024x128xf16>) outs(%4 : tensor<64x128xf32>) -> tensor<64x128xf32> loc(\"vit_dot_23\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":69:16 to :83) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_102_elementwise_transpose_64x128_f16xf32": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":69:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_23"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_103_matmul_1024x128x64_f32xf16xf32": {
+      "category": "dX matmul",
+      "dot_tags": [
+        "vit_dot_24"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":69:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_24"
+      ],
+      "contractions": [
+        "%9 = linalg.matmul indexing_maps = [affine_map<(d0, d1, d2) -> (d0, d2)>, affine_map<(d0, d1, d2) -> (d1, d2)>, affine_map<(d0, d1, d2) -> (d0, d1)>] ins(%0, %1 : tensor<1024x64xf32>, tensor<128x64xf16>) outs(%8 : tensor<1024x128xf32>) -> tensor<1024x128xf32> loc(\"vit_dot_24\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":69:16 to :83) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_104_matmul_128x64x1024_f32xf16xf32": {
+      "category": "dW matmul",
+      "dot_tags": [
+        "vit_dot_25"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":69:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_25"
+      ],
+      "contractions": [
+        "%5 = linalg.matmul ins(%0, %1 : tensor<128x1024xf32>, tensor<1024x64xf16>) outs(%4 : tensor<128x64xf32>) -> tensor<128x64xf32> loc(\"vit_dot_25\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":69:32 to :64) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_105_elementwise_transpose_128x64_f16xf32": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":69:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_23",
+        "vit_dot_25"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_106_matmul_1024x64x128_f32xf16xf32": {
+      "category": "dX matmul",
+      "dot_tags": [
+        "vit_dot_26"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":69:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_26"
+      ],
+      "contractions": [
+        "%5 = linalg.matmul indexing_maps = [affine_map<(d0, d1, d2) -> (d0, d2)>, affine_map<(d0, d1, d2) -> (d1, d2)>, affine_map<(d0, d1, d2) -> (d0, d1)>] ins(%0, %1 : tensor<1024x128xf32>, tensor<64x128xf16>) outs(%4 : tensor<1024x64xf32>) -> tensor<1024x64xf32> loc(\"vit_dot_26\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":69:32 to :64) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_107_matvec_like_1024x64_f32": {
+      "category": "LayerNorm",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":52:",
+        "vision_models.py\":53:",
+        "vision_models.py\":65:",
+        "vision_models.py\":69:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_26"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_108_reduction_1024x64_f32": {
+      "category": "LayerNorm",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":52:",
+        "vision_models.py\":53:",
+        "vision_models.py\":65:",
+        "vision_models.py\":68:",
+        "vision_models.py\":69:",
+        "vision_models.py\":70:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_27"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_109_matmul_64x64x1024_f32xf16xf32": {
+      "category": "dW matmul",
+      "dot_tags": [
+        "vit_dot_27"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":68:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_27"
+      ],
+      "contractions": [
+        "%5 = linalg.matmul ins(%0, %1 : tensor<64x1024xf32>, tensor<1024x64xf16>) outs(%4 : tensor<64x64xf32>) -> tensor<64x64xf32> loc(\"vit_dot_27\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":68:16 to :47) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_110_elementwise_transpose_64x64_f16xf32": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":68:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_27"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_111_matmul_1024x64x64_f32xf16xf32": {
+      "category": "dX matmul",
+      "dot_tags": [
+        "vit_dot_28"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":68:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_28"
+      ],
+      "contractions": [
+        "%5 = linalg.matmul indexing_maps = [affine_map<(d0, d1, d2) -> (d0, d2)>, affine_map<(d0, d1, d2) -> (d1, d2)>, affine_map<(d0, d1, d2) -> (d0, d1)>] ins(%0, %1 : tensor<1024x64xf32>, tensor<64x64xf16>) outs(%4 : tensor<1024x64xf32>) -> tensor<1024x64xf32> loc(\"vit_dot_28\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":68:16 to :47) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_112_transpose_16x64x4x16_f32": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":67:",
+        "vision_models.py\":68:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_113_transpose_16x64x64_f32": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":67:",
+        "vision_models.py\":68:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_114_batch_matmul_64x16x64x64_f32xf16xf32": {
+      "category": "dX matmul",
+      "dot_tags": [
+        "vit_dot_29"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":67:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_29"
+      ],
+      "contractions": [
+        "%5 = linalg.batch_matmul ins(%0, %1 : tensor<64x16x64xf32>, tensor<64x64x64xf16>) outs(%4 : tensor<64x16x64xf32>) -> tensor<64x16x64xf32> loc(\"vit_dot_29\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":67:18 to :42) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_116_batch_matmul_64x64x64x16_f32xf16xf32": {
+      "category": "dX matmul",
+      "dot_tags": [
+        "vit_dot_30"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":67:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_30"
+      ],
+      "contractions": [
+        "%5 = linalg.batch_matmul ins(%0, %1 : tensor<64x64x16xf32>, tensor<64x16x64xf16>) outs(%4 : tensor<64x64x64xf32>) -> tensor<64x64x64xf32> loc(\"vit_dot_30\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":67:18 to :42) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_117_elementwise_transpose_64x16x64_f16xf32": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":67:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_29"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_118_elementwise_4096x64_f32": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":66:",
+        "vision_models.py\":67:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_119_matvec_like_64x64x64_f32": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":66:",
+        "vision_models.py\":67:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_30",
+        "vit_dot_31"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_120_batch_matmul_64x64x16x64_f32xf16xf32": {
+      "category": "dX matmul",
+      "dot_tags": [
+        "vit_dot_31"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":66:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_31"
+      ],
+      "contractions": [
+        "%5 = linalg.batch_matmul ins(%0, %1 : tensor<64x64x64xf32>, tensor<64x64x16xf16>) outs(%4 : tensor<64x64x16xf32>) -> tensor<64x64x16xf32> loc(\"vit_dot_31\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":66:35 to :68) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_121_elementwise_65536_f16xf32": {
+      "category": "Softmax",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":66:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_124_elementwise_transpose_3x16x4x64x16_f32": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":154:",
+        "vision_models.py\":65:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_125_matmul_192x64x1024_f32xf16xf32": {
+      "category": "dW matmul",
+      "dot_tags": [
+        "vit_dot_33"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":65:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_33"
+      ],
+      "contractions": [
+        "%5 = linalg.matmul ins(%0, %1 : tensor<192x1024xf32>, tensor<1024x64xf16>) outs(%4 : tensor<192x64xf32>) -> tensor<192x64xf32> loc(\"vit_dot_33\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":65:18 to :47) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_126_elementwise_transpose_192x64_f16xf32": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":65:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_33"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_127_matmul_1024x64x192_f32xf16xf32": {
+      "category": "dX matmul",
+      "dot_tags": [
+        "vit_dot_34"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":65:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_34"
+      ],
+      "contractions": [
+        "%5 = linalg.matmul indexing_maps = [affine_map<(d0, d1, d2) -> (d0, d2)>, affine_map<(d0, d1, d2) -> (d1, d2)>, affine_map<(d0, d1, d2) -> (d0, d1)>] ins(%0, %1 : tensor<1024x192xf32>, tensor<64x192xf16>) outs(%4 : tensor<1024x64xf32>) -> tensor<1024x64xf32> loc(\"vit_dot_34\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":65:18 to :47) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_187_reduction_1024x64_f32": {
+      "category": "LayerNorm",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":154:",
+        "vision_models.py\":52:",
+        "vision_models.py\":53:",
+        "vision_models.py\":65:",
+        "vision_models.py\":69:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_188_reduction_4096x16_f32": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":59:",
+        "vision_models.py\":68:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_27"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_189_transpose_1024x64_f32": {
+      "category": "LayerNorm",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":52:",
+        "vision_models.py\":59:",
+        "vision_models.py\":65:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_59"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_190_matmul_64x48x1024_f32xf16xf32": {
+      "category": "dW matmul",
+      "dot_tags": [
+        "vit_dot_59"
+      ],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":59:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_59"
+      ],
+      "contractions": [
+        "%5 = linalg.matmul ins(%0, %1 : tensor<64x1024xf32>, tensor<1024x48xf16>) outs(%4 : tensor<64x48xf32>) -> tensor<64x48xf32> loc(\"vit_dot_59\"(\"jit(step)/jit(main)/dot_general\"(callsite(\"dot\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":14:11 to :91) at callsite(\"tiny_vit\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":59:8 to :62) at callsite(\"predict\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py\":154:15 to :47) at callsite(\"run.<locals>.forward\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":76:15 to :96) at callsite(\"run.<locals>.step.<locals>.<lambda>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:62 to :75) at callsite(\"run.<locals>.step\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":80:26 to :90) at callsite(\"compile_with_locations\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":11:18 to :65) at callsite(\"run\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":85:27 to 86:73) at callsite(\"main\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_trial.py\":168:4 to :13) at \"<module>\"(\"/data/local/tmp/jax-mali-vision-run.6d4iIJ/vit_diagnostic_trial.py\":19:4 to :23)))))))))))))"
+      ]
+    },
+    "main_dispatch_191_elementwise_transpose_64x48_f16xf32": {
+      "category": "Copy",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_models.py\":14:",
+        "vision_models.py\":154:",
+        "vision_models.py\":59:",
+        "vision_trial.py\":168:",
+        "vision_trial.py\":76:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:",
+        "vit_dot_59"
+      ],
+      "contractions": []
+    },
+    "main_dispatch_192_elementwise_106112_f32": {
+      "category": "Elementwise",
+      "dot_tags": [],
+      "location_evidence": [
+        "vision_trial.py\":168:",
+        "vision_trial.py\":74:",
+        "vision_trial.py\":80:",
+        "vision_trial.py\":81:",
+        "vision_trial.py\":82:",
+        "vision_trial.py\":85:",
+        "vit_diagnostic_trial.py\":11:",
+        "vit_diagnostic_trial.py\":19:"
+      ],
+      "contractions": []
+    }
+  }
+}

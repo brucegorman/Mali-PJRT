@@ -1,0 +1,261 @@
+{
+  "label": "b16-mixed-base-whole-r3",
+  "batch": 16,
+  "precision": "mixed",
+  "packed": false,
+  "phase": "whole",
+  "thermal_before": {
+    "status": 0,
+    "celsius": {
+      "CPU": 28.333,
+      "GPU": 28.333,
+      "BATTERY": 24.3,
+      "SKIN": 27.34,
+      "POWER_AMPLIFIER": 27.243,
+      "NPU": 28.333
+    }
+  },
+  "thermal_after": {
+    "status": 0,
+    "celsius": {
+      "CPU": 32.889,
+      "GPU": 32.889,
+      "BATTERY": 24.375,
+      "SKIN": 27.866,
+      "POWER_AMPLIFIER": 27.628,
+      "NPU": 32.889
+    }
+  },
+  "battery_before": [
+    "Current Battery Service state:",
+    "  AC powered: false",
+    "  USB powered: true",
+    "  Wireless powered: false",
+    "  Max charging current: 0",
+    "  Max charging voltage: 0",
+    "  Charge counter: 985000",
+    "  engine: 0",
+    "  soc decimal: 0",
+    "  adapter power: 0",
+    "  board temp status: 0",
+    "  low bat status: 0",
+    "  reverse wl chg status: 0",
+    "  reverse wl chg exception: 0",
+    "  chg shut vbat: 3200",
+    "  status: 5",
+    "  health: 2",
+    "  present: true",
+    "  level: 100",
+    "  scale: 100",
+    "  voltage: 4385",
+    "  temperature: 243",
+    "  technology: Li-poly"
+  ],
+  "exit_code": 0,
+  "result": {
+    "jax_version": "0.6.1",
+    "device": "Mali-G57 MC2",
+    "model": "tiny-vit",
+    "platform": "mali",
+    "precision": "mixed",
+    "batch": 16,
+    "steps": 15,
+    "seed": 47,
+    "learning_rate": 0.01,
+    "parameters": 106112,
+    "standard_conv": null,
+    "vit_pack_dx": false,
+    "training_indices_sha256": "269bb63a946dec556a1b89114d74499ef0e95c66a2099e8daf7e0cff9e430fa1",
+    "validation_indices_sha256": "45d141ac06cbe85eef69d60867c9ab94d040e797dba2291482c1ddabb9b12629",
+    "training_compile": {
+      "trace_and_lower_s": 0.6361574610054959,
+      "compile_and_load_s": 16.992327771004057
+    },
+    "evaluation_compile": {
+      "trace_and_lower_s": 0.21499807699001394,
+      "compile_and_load_s": 6.620934770005988
+    },
+    "train_s": 0.8478680770203937,
+    "examples_per_s": 283.06290389351136,
+    "training_loss": [
+      2.47733473777771,
+      2.4913434982299805,
+      2.542376756668091,
+      2.293003797531128,
+      2.61824107170105,
+      2.134136438369751,
+      2.055544137954712,
+      2.50173020362854,
+      2.164371967315674,
+      2.046900510787964,
+      2.0516281127929688,
+      2.5295941829681396,
+      1.9357389211654663,
+      2.1178879737854004,
+      2.1185057163238525
+    ],
+    "validation": {
+      "examples": 8,
+      "loss": 1.78878915309906,
+      "correct": 2,
+      "accuracy": 0.25
+    },
+    "at_training_end": {
+      "python_bytes": {
+        "VmHWM": 137457664,
+        "VmRSS": 137457664
+      },
+      "worker_bytes": {
+        "VmHWM": 80420864,
+        "VmRSS": 80072704
+      }
+    },
+    "at_evaluation_end": {
+      "python_bytes": {
+        "VmHWM": 140652544,
+        "VmRSS": 140414976
+      },
+      "worker_bytes": {
+        "VmHWM": 80420864,
+        "VmRSS": 62468096
+      }
+    }
+  },
+  "samples": [
+    {
+      "step": 1,
+      "gpu_ns": [
+        55200926
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 61197846
+    },
+    {
+      "step": 2,
+      "gpu_ns": [
+        47397002
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 55535154
+    },
+    {
+      "step": 3,
+      "gpu_ns": [
+        45829233
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 53893231
+    },
+    {
+      "step": 4,
+      "gpu_ns": [
+        45735310
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 59489154
+    },
+    {
+      "step": 5,
+      "gpu_ns": [
+        41439079
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 49287385
+    },
+    {
+      "step": 6,
+      "gpu_ns": [
+        43542079
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 51691693
+    },
+    {
+      "step": 7,
+      "gpu_ns": [
+        43840387
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 58463923
+    },
+    {
+      "step": 8,
+      "gpu_ns": [
+        40006156
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 56105307
+    },
+    {
+      "step": 9,
+      "gpu_ns": [
+        42323156
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 56041769
+    },
+    {
+      "step": 10,
+      "gpu_ns": [
+        43638848
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 52574154
+    },
+    {
+      "step": 11,
+      "gpu_ns": [
+        41654694
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 54138538
+    },
+    {
+      "step": 12,
+      "gpu_ns": [
+        43870464
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 60921770
+    },
+    {
+      "step": 13,
+      "gpu_ns": [
+        44589541
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 61617539
+    },
+    {
+      "step": 14,
+      "gpu_ns": [
+        40225925
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 56279308
+    },
+    {
+      "step": 15,
+      "gpu_ns": [
+        40181540
+      ],
+      "dispatches": [],
+      "boundaries": [],
+      "wall_ns": 57477615
+    }
+  ]
+}
