@@ -1,0 +1,98 @@
+{
+  "jax_version": "0.6.1",
+  "device": "cpu",
+  "model": "tiny-vit",
+  "platform": "cpu",
+  "precision": "mixed",
+  "batch": 128,
+  "steps": 24,
+  "seed": 47,
+  "learning_rate": 0.01,
+  "parameters": 106112,
+  "standard_conv": null,
+  "vit_pack_dx": false,
+  "training_indices_sha256": "45ca7fb914538999ea92eb96bdc2f8b80945fd8ee755b06733e5ced7b9cc51ee",
+  "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+  "training_compile": {
+    "trace_and_lower_s": 0.6327969229896553,
+    "compile_and_load_s": 3.9902390770148486
+  },
+  "evaluation_compile": {
+    "trace_and_lower_s": 0.20475815300596878,
+    "compile_and_load_s": 1.7025257690111175
+  },
+  "train_s": 20.327356925001368,
+  "examples_per_s": 151.12638654077224,
+  "training_loss": [
+    2.605405569076538,
+    2.575242280960083,
+    2.480257511138916,
+    2.378148317337036,
+    2.2726640701293945,
+    2.2711288928985596,
+    2.085313320159912,
+    2.1676390171051025,
+    2.198739528656006,
+    2.1615240573883057,
+    2.066866397857666,
+    2.0952486991882324,
+    2.0750198364257812,
+    1.9534828662872314,
+    2.1514906883239746,
+    2.1800897121429443,
+    2.045477867126465,
+    1.974826455116272,
+    1.9700736999511719,
+    2.070052146911621,
+    2.0643181800842285,
+    2.044011354446411,
+    1.9802844524383545,
+    1.9818098545074463
+  ],
+  "validation": {
+    "examples": 128,
+    "loss": 1.9122595861554146,
+    "correct": 36,
+    "accuracy": 0.28125
+  },
+  "at_training_end": {
+    "python_bytes": {
+      "VmHWM": 409239552,
+      "VmRSS": 393506816
+    },
+    "worker_bytes": null
+  },
+  "at_evaluation_end": {
+    "python_bytes": {
+      "VmHWM": 409239552,
+      "VmRSS": 262848512
+    },
+    "worker_bytes": null
+  },
+  "label": "check-b128-cpu-mixed",
+  "case": "cpu-mixed",
+  "error": null,
+  "thermal_before": {
+    "status": 0,
+    "celsius": {
+      "CPU": 29.785,
+      "GPU": 29.785,
+      "BATTERY": 25.5,
+      "SKIN": 29.063,
+      "POWER_AMPLIFIER": 28.973,
+      "NPU": 29.785
+    }
+  },
+  "thermal_after": {
+    "status": 0,
+    "celsius": {
+      "CPU": 35.533,
+      "GPU": 35.533,
+      "BATTERY": 25.575,
+      "SKIN": 30.312,
+      "POWER_AMPLIFIER": 29.942,
+      "NPU": 35.533
+    }
+  },
+  "iree_allocator": null
+}

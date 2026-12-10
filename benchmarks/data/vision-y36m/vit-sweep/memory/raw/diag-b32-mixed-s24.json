@@ -1,0 +1,528 @@
+{
+  "jax_version": "0.6.1",
+  "device": "Mali-G57 MC2",
+  "model": "tiny-vit",
+  "platform": "mali",
+  "precision": "mixed",
+  "batch": 32,
+  "steps": 24,
+  "seed": 47,
+  "learning_rate": 0.01,
+  "parameters": 106112,
+  "vit_pack_dx": false,
+  "training_indices_sha256": "84bb62f514d8ce553869d77f29aac12704be130bb7097fc8aca5b75be83b40b2",
+  "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+  "training_compile": {
+    "trace_and_lower_s": 0.6274350000021514,
+    "compile_and_load_s": 18.17923969301046
+  },
+  "evaluation_compile": {
+    "trace_and_lower_s": 0.19986646200413816,
+    "compile_and_load_s": 7.131112615024904
+  },
+  "train_s": 1.695517539017601,
+  "examples_per_s": 452.95904190114516,
+  "training_loss": [
+    2.4815480709075928,
+    2.6243093013763428,
+    2.498891830444336,
+    2.332812547683716,
+    2.198866605758667,
+    2.2082955837249756,
+    2.057748556137085,
+    1.9759615659713745,
+    2.4032175540924072,
+    2.3519725799560547,
+    2.168832302093506,
+    2.2111613750457764,
+    2.1928906440734863,
+    1.8579323291778564,
+    2.2644691467285156,
+    2.03403639793396,
+    2.3587124347686768,
+    2.4056472778320312,
+    1.9106260538101196,
+    2.1272547245025635,
+    2.196861982345581,
+    2.119446039199829,
+    2.263231039047241,
+    1.917745590209961
+  ],
+  "validation": {
+    "examples": 128,
+    "loss": 1.9442924112081528,
+    "correct": 42,
+    "accuracy": 0.328125
+  },
+  "at_training_end": {
+    "python_bytes": {
+      "VmHWM": 154206208,
+      "VmRSS": 140468224
+    },
+    "worker_bytes": {
+      "VmHWM": 110247936,
+      "VmRSS": 109875200
+    }
+  },
+  "at_evaluation_end": {
+    "python_bytes": {
+      "VmHWM": 154206208,
+      "VmRSS": 141987840
+    },
+    "worker_bytes": {
+      "VmHWM": 110247936,
+      "VmRSS": 75112448
+    }
+  },
+  "smaps_mali": {
+    "pre_train": {
+      "vma_count": 160,
+      "size_kb": 44360,
+      "rss_kb": 0,
+      "pss_kb": 0
+    },
+    "sample_count": 97,
+    "peak_size_kb": 62748,
+    "min_size_kb": 4844,
+    "peak_vma_count": 181,
+    "peak_rss_kb": 0,
+    "peak_pss_kb": 0
+  },
+  "dumpsys_meminfo": {
+    "pre_train": {
+      "gl_mtrack_pss_kb": 5036,
+      "gl_mtrack_rss_kb": 5036,
+      "graphics_pss_kb": 5036,
+      "graphics_rss_kb": 5036,
+      "total_pss_kb": 38740,
+      "total_rss_kb": 47144
+    },
+    "sample_count": 36,
+    "samples": [
+      {
+        "gl_mtrack_pss_kb": 44628,
+        "gl_mtrack_rss_kb": 44628,
+        "graphics_pss_kb": 44628,
+        "graphics_rss_kb": 44628,
+        "total_pss_kb": 80084,
+        "total_rss_kb": 88488,
+        "t_s": 0.06102853798074648
+      },
+      {
+        "gl_mtrack_pss_kb": 45468,
+        "gl_mtrack_rss_kb": 45468,
+        "graphics_pss_kb": 45468,
+        "graphics_rss_kb": 45468,
+        "total_pss_kb": 80472,
+        "total_rss_kb": 88876,
+        "t_s": 0.1058306919876486
+      },
+      {
+        "gl_mtrack_pss_kb": 45468,
+        "gl_mtrack_rss_kb": 45468,
+        "graphics_pss_kb": 45468,
+        "graphics_rss_kb": 45468,
+        "total_pss_kb": 80924,
+        "total_rss_kb": 89328,
+        "t_s": 0.1517943840008229
+      },
+      {
+        "gl_mtrack_pss_kb": 45468,
+        "gl_mtrack_rss_kb": 45468,
+        "graphics_pss_kb": 45468,
+        "graphics_rss_kb": 45468,
+        "total_pss_kb": 80928,
+        "total_rss_kb": 89332,
+        "t_s": 0.2011249229835812
+      },
+      {
+        "gl_mtrack_pss_kb": 46304,
+        "gl_mtrack_rss_kb": 46304,
+        "graphics_pss_kb": 46304,
+        "graphics_rss_kb": 46304,
+        "total_pss_kb": 81728,
+        "total_rss_kb": 90132,
+        "t_s": 0.24962669200613163
+      },
+      {
+        "gl_mtrack_pss_kb": 46304,
+        "gl_mtrack_rss_kb": 46304,
+        "graphics_pss_kb": 46304,
+        "graphics_rss_kb": 46304,
+        "total_pss_kb": 81728,
+        "total_rss_kb": 90132,
+        "t_s": 0.3017916149983648
+      },
+      {
+        "gl_mtrack_pss_kb": 47140,
+        "gl_mtrack_rss_kb": 47140,
+        "graphics_pss_kb": 47140,
+        "graphics_rss_kb": 47140,
+        "total_pss_kb": 82564,
+        "total_rss_kb": 90968,
+        "t_s": 0.34882923000259325
+      },
+      {
+        "gl_mtrack_pss_kb": 47976,
+        "gl_mtrack_rss_kb": 47976,
+        "graphics_pss_kb": 47976,
+        "graphics_rss_kb": 47976,
+        "total_pss_kb": 83400,
+        "total_rss_kb": 91804,
+        "t_s": 0.3997676149883773
+      },
+      {
+        "gl_mtrack_pss_kb": 47976,
+        "gl_mtrack_rss_kb": 47976,
+        "graphics_pss_kb": 47976,
+        "graphics_rss_kb": 47976,
+        "total_pss_kb": 83400,
+        "total_rss_kb": 91804,
+        "t_s": 0.4431362299947068
+      },
+      {
+        "gl_mtrack_pss_kb": 48816,
+        "gl_mtrack_rss_kb": 48816,
+        "graphics_pss_kb": 48816,
+        "graphics_rss_kb": 48816,
+        "total_pss_kb": 84240,
+        "total_rss_kb": 92644,
+        "t_s": 0.49296338399290107
+      },
+      {
+        "gl_mtrack_pss_kb": 49656,
+        "gl_mtrack_rss_kb": 49656,
+        "graphics_pss_kb": 49656,
+        "graphics_rss_kb": 49656,
+        "total_pss_kb": 85080,
+        "total_rss_kb": 93484,
+        "t_s": 0.5399540769867599
+      },
+      {
+        "gl_mtrack_pss_kb": 49656,
+        "gl_mtrack_rss_kb": 49656,
+        "graphics_pss_kb": 49656,
+        "graphics_rss_kb": 49656,
+        "total_pss_kb": 85080,
+        "total_rss_kb": 93484,
+        "t_s": 0.5889503840007819
+      },
+      {
+        "gl_mtrack_pss_kb": 50492,
+        "gl_mtrack_rss_kb": 50492,
+        "graphics_pss_kb": 50492,
+        "graphics_rss_kb": 50492,
+        "total_pss_kb": 85916,
+        "total_rss_kb": 94320,
+        "t_s": 0.6409060769947246
+      },
+      {
+        "gl_mtrack_pss_kb": 51328,
+        "gl_mtrack_rss_kb": 51328,
+        "graphics_pss_kb": 51328,
+        "graphics_rss_kb": 51328,
+        "total_pss_kb": 86752,
+        "total_rss_kb": 95156,
+        "t_s": 0.6923423839907628
+      },
+      {
+        "gl_mtrack_pss_kb": 52168,
+        "gl_mtrack_rss_kb": 52168,
+        "graphics_pss_kb": 52168,
+        "graphics_rss_kb": 52168,
+        "total_pss_kb": 86224,
+        "total_rss_kb": 94628,
+        "t_s": 0.7419335379963741
+      },
+      {
+        "gl_mtrack_pss_kb": 52168,
+        "gl_mtrack_rss_kb": 52168,
+        "graphics_pss_kb": 52168,
+        "graphics_rss_kb": 52168,
+        "total_pss_kb": 87592,
+        "total_rss_kb": 95996,
+        "t_s": 0.7901966150093358
+      },
+      {
+        "gl_mtrack_pss_kb": 53008,
+        "gl_mtrack_rss_kb": 53008,
+        "graphics_pss_kb": 53008,
+        "graphics_rss_kb": 53008,
+        "total_pss_kb": 88432,
+        "total_rss_kb": 96836,
+        "t_s": 0.835728306992678
+      },
+      {
+        "gl_mtrack_pss_kb": 53844,
+        "gl_mtrack_rss_kb": 53844,
+        "graphics_pss_kb": 53844,
+        "graphics_rss_kb": 53844,
+        "total_pss_kb": 88552,
+        "total_rss_kb": 96956,
+        "t_s": 0.8823023840086535
+      },
+      {
+        "gl_mtrack_pss_kb": 53844,
+        "gl_mtrack_rss_kb": 53844,
+        "graphics_pss_kb": 53844,
+        "graphics_rss_kb": 53844,
+        "total_pss_kb": 89268,
+        "total_rss_kb": 97672,
+        "t_s": 0.9300297689915169
+      },
+      {
+        "gl_mtrack_pss_kb": 54680,
+        "gl_mtrack_rss_kb": 54680,
+        "graphics_pss_kb": 54680,
+        "graphics_rss_kb": 54680,
+        "total_pss_kb": 90104,
+        "total_rss_kb": 98508,
+        "t_s": 0.9799083069956396
+      },
+      {
+        "gl_mtrack_pss_kb": 55520,
+        "gl_mtrack_rss_kb": 55520,
+        "graphics_pss_kb": 55520,
+        "graphics_rss_kb": 55520,
+        "total_pss_kb": 90944,
+        "total_rss_kb": 99348,
+        "t_s": 1.03275569199468
+      },
+      {
+        "gl_mtrack_pss_kb": 56360,
+        "gl_mtrack_rss_kb": 56360,
+        "graphics_pss_kb": 56360,
+        "graphics_rss_kb": 56360,
+        "total_pss_kb": 91004,
+        "total_rss_kb": 99408,
+        "t_s": 1.0842030769854318
+      },
+      {
+        "gl_mtrack_pss_kb": 56360,
+        "gl_mtrack_rss_kb": 56360,
+        "graphics_pss_kb": 56360,
+        "graphics_rss_kb": 56360,
+        "total_pss_kb": 91784,
+        "total_rss_kb": 100188,
+        "t_s": 1.1320060770085547
+      },
+      {
+        "gl_mtrack_pss_kb": 57196,
+        "gl_mtrack_rss_kb": 57196,
+        "graphics_pss_kb": 57196,
+        "graphics_rss_kb": 57196,
+        "total_pss_kb": 92620,
+        "total_rss_kb": 101024,
+        "t_s": 1.177427614980843
+      },
+      {
+        "gl_mtrack_pss_kb": 58032,
+        "gl_mtrack_rss_kb": 58032,
+        "graphics_pss_kb": 58032,
+        "graphics_rss_kb": 58032,
+        "total_pss_kb": 92280,
+        "total_rss_kb": 100684,
+        "t_s": 1.2208787690033205
+      },
+      {
+        "gl_mtrack_pss_kb": 58032,
+        "gl_mtrack_rss_kb": 58032,
+        "graphics_pss_kb": 58032,
+        "graphics_rss_kb": 58032,
+        "total_pss_kb": 93456,
+        "total_rss_kb": 101860,
+        "t_s": 1.264876306988299
+      },
+      {
+        "gl_mtrack_pss_kb": 58872,
+        "gl_mtrack_rss_kb": 58872,
+        "graphics_pss_kb": 58872,
+        "graphics_rss_kb": 58872,
+        "total_pss_kb": 94296,
+        "total_rss_kb": 102700,
+        "t_s": 1.3116849229845684
+      },
+      {
+        "gl_mtrack_pss_kb": 59712,
+        "gl_mtrack_rss_kb": 59712,
+        "graphics_pss_kb": 59712,
+        "graphics_rss_kb": 59712,
+        "total_pss_kb": 95000,
+        "total_rss_kb": 103404,
+        "t_s": 1.3612577689928003
+      },
+      {
+        "gl_mtrack_pss_kb": 59712,
+        "gl_mtrack_rss_kb": 59712,
+        "graphics_pss_kb": 59712,
+        "graphics_rss_kb": 59712,
+        "total_pss_kb": 95136,
+        "total_rss_kb": 103540,
+        "t_s": 1.403145846008556
+      },
+      {
+        "gl_mtrack_pss_kb": 60548,
+        "gl_mtrack_rss_kb": 60548,
+        "graphics_pss_kb": 60548,
+        "graphics_rss_kb": 60548,
+        "total_pss_kb": 95972,
+        "total_rss_kb": 104376,
+        "t_s": 1.4480267690087203
+      },
+      {
+        "gl_mtrack_pss_kb": 61384,
+        "gl_mtrack_rss_kb": 61384,
+        "graphics_pss_kb": 61384,
+        "graphics_rss_kb": 61384,
+        "total_pss_kb": 96808,
+        "total_rss_kb": 105212,
+        "t_s": 1.5003900769806933
+      },
+      {
+        "gl_mtrack_pss_kb": 61384,
+        "gl_mtrack_rss_kb": 61384,
+        "graphics_pss_kb": 61384,
+        "graphics_rss_kb": 61384,
+        "total_pss_kb": 96808,
+        "total_rss_kb": 105212,
+        "t_s": 1.5414178459905088
+      },
+      {
+        "gl_mtrack_pss_kb": 62224,
+        "gl_mtrack_rss_kb": 62224,
+        "graphics_pss_kb": 62224,
+        "graphics_rss_kb": 62224,
+        "total_pss_kb": 97648,
+        "total_rss_kb": 106052,
+        "t_s": 1.5891052299994044
+      },
+      {
+        "gl_mtrack_pss_kb": 62808,
+        "gl_mtrack_rss_kb": 62808,
+        "graphics_pss_kb": 62808,
+        "graphics_rss_kb": 62808,
+        "total_pss_kb": 98232,
+        "total_rss_kb": 106636,
+        "t_s": 1.6413469999970403
+      },
+      {
+        "gl_mtrack_pss_kb": 63064,
+        "gl_mtrack_rss_kb": 63064,
+        "graphics_pss_kb": 63064,
+        "graphics_rss_kb": 63064,
+        "total_pss_kb": 98488,
+        "total_rss_kb": 106892,
+        "t_s": 1.6837538460094947
+      },
+      {
+        "gl_mtrack_pss_kb": 63064,
+        "gl_mtrack_rss_kb": 63064,
+        "graphics_pss_kb": 63064,
+        "graphics_rss_kb": 63064,
+        "total_pss_kb": 98036,
+        "total_rss_kb": 106440,
+        "t_s": 1.7299575379875023
+      }
+    ],
+    "peak_graphics_kb": 63064,
+    "min_graphics_kb": 44628,
+    "peak_total_pss_kb": 98488
+  },
+  "label": "diag-b32-mixed-s24",
+  "error": null,
+  "thermal_before": {
+    "status": 0,
+    "celsius": {
+      "CPU": 28.379,
+      "GPU": 28.379,
+      "BATTERY": 25.425,
+      "SKIN": 27.771,
+      "POWER_AMPLIFIER": 27.676,
+      "NPU": 28.379
+    }
+  },
+  "thermal_after": {
+    "status": 0,
+    "celsius": {
+      "CPU": 32.522,
+      "GPU": 32.522,
+      "BATTERY": 25.4,
+      "SKIN": 28.519,
+      "POWER_AMPLIFIER": 28.334,
+      "NPU": 32.522
+    }
+  },
+  "meminfo_before": "MemTotal:        5741464 kB\nMemFree:          458092 kB\nMemAvailable:    2964788 kB\nBuffers:            3208 kB\nCached:          2613776 kB\nSwapCached:        20180 kB\nActive:          2145460 kB\nInactive:        1429932 kB\nActive(anon):     518624 kB\nInactive(anon):   540880 kB\nActive(file):    1626836 kB\nInactive(file):   889052 kB\nUnevictable:       89396 kB\nVital:                 0 kB\nStaple:                0 kB\nMlocked:           89368 kB\nSwapTotal:       6291452 kB\nSwapFree:        4662776 kB\nDirty:                44 kB\nWriteback:            16 kB\nAnonPages:       1044184 kB\nMapped:           924984 kB\nShmem:             13444 kB\nKReclaimable:     135976 kB\nSlab:             467232 kB\nSReclaimable:     135976 kB\nSUnreclaim:       331256 kB\nKernelStack:       89104 kB\nShadowCallStack:   22308 kB\nPageTables:       144976 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     9162184 kB\nCommitted_AS:   132731700 kB\nVmallocTotal:   263061440 kB\nVmallocUsed:      249552 kB\nVmallocChunk:          0 kB\nPercpu:            10112 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nCmaTotal:         212992 kB\nCmaFree:            1128 kB\n",
+  "meminfo_after": "MemTotal:        5741464 kB\nMemFree:          408212 kB\nMemAvailable:    2943400 kB\nBuffers:            3208 kB\nCached:          2641612 kB\nSwapCached:        20180 kB\nActive:          2153964 kB\nInactive:        1454796 kB\nActive(anon):     517092 kB\nInactive(anon):   547944 kB\nActive(file):    1636872 kB\nInactive(file):   906852 kB\nUnevictable:       89396 kB\nVital:                 0 kB\nStaple:                0 kB\nMlocked:           89368 kB\nSwapTotal:       6291452 kB\nSwapFree:        4663032 kB\nDirty:               472 kB\nWriteback:             0 kB\nAnonPages:       1049684 kB\nMapped:           924984 kB\nShmem:             13444 kB\nKReclaimable:     136632 kB\nSlab:             467876 kB\nSReclaimable:     136632 kB\nSUnreclaim:       331244 kB\nKernelStack:       89120 kB\nShadowCallStack:   22324 kB\nPageTables:       145044 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     9162184 kB\nCommitted_AS:   132731704 kB\nVmallocTotal:   263061440 kB\nVmallocUsed:      249548 kB\nVmallocChunk:          0 kB\nPercpu:            10112 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nCmaTotal:         212992 kB\nCmaFree:            1392 kB\n",
+  "iree_allocator": {
+    "device_bytes_peak": 60703492,
+    "host_bytes_peak": 424448
+  },
+  "vk_ledger": {
+    "live_bytes": 0,
+    "peak_bytes": 60703492,
+    "alloc_count": 250,
+    "free_count": 250,
+    "alloc_bytes_total": 999779396,
+    "free_bytes_total": 999779396,
+    "sparse_count": 0
+  },
+  "vk_trace_replay": {
+    "replayed_live_bytes_at_exit": 0,
+    "replayed_peak_bytes": 60703492,
+    "replayed_alloc_count": 250,
+    "replayed_free_count": 250,
+    "allocation_histogram": [
+      {
+        "bytes": 37966080,
+        "memory_type": 0,
+        "count": 25
+      },
+      {
+        "bytes": 1383680,
+        "memory_type": 0,
+        "count": 16
+      },
+      {
+        "bytes": 848960,
+        "memory_type": 0,
+        "count": 25
+      },
+      {
+        "bytes": 424448,
+        "memory_type": 0,
+        "count": 5
+      },
+      {
+        "bytes": 98304,
+        "memory_type": 0,
+        "count": 48
+      },
+      {
+        "bytes": 24576,
+        "memory_type": 0,
+        "count": 17
+      },
+      {
+        "bytes": 128,
+        "memory_type": 0,
+        "count": 40
+      },
+      {
+        "bytes": 32,
+        "memory_type": 0,
+        "count": 17
+      },
+      {
+        "bytes": 4,
+        "memory_type": 0,
+        "count": 57
+      }
+    ]
+  },
+  "compiler_transient_bytes": [
+    4,
+    848960,
+    37966080
+  ]
+}
