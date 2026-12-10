@@ -21,7 +21,7 @@ These are small CIFAR variants. The CNNs use no batch normalization and lower 1�
 
 ## Memory accounting on unified memory
 
-`device_bytes_peak` and `host_bytes_peak` are fields from the IREE Vulkan HAL allocator accounting from worker creation through disposal of the trial's client. The pinned native Vulkan release path frees buffers without decrementing those statistics. In the original runs `device_bytes_peak` can therefore accumulate bytes from already-released buffers and cannot represent live peak memory. Actual live peaks have yet to be measured. [Allocator accounting bug](../pjrt/BUGS.md#vulkan-allocator-statistics-missed-native-buffer-frees)
+`device_bytes_peak` and `host_bytes_peak` are fields from the IREE Vulkan HAL allocator accounting from worker creation through disposal of the trial's client. The pinned native Vulkan release path frees buffers without decrementing those statistics. In the original runs `device_bytes_peak` can therefore accumulate bytes from already-released buffers and cannot represent live peak memory. A separate diagnostic worker later fixed native release accounting and cross-checked Tiny ViT `mixed` (24 updates) against an independent `VkMemoryRequirements.size` ledger, `/proc/<pid>/smaps` (`/dev/mali` `Size`), and `dumpsys meminfo` `Graphics`. Across batches 16, 32, and 64 the corrected HAL/Vulkan peak is **40.66**, **57.89**, and **94.94 MiB** (matching `/proc` `smaps` at 43.96–98.52 MiB and `dumpsys Graphics` at 44.22–98.90 MiB within 3.30–3.96 MiB of driver overhead), fitting `22.13 MiB + 1,161.98 KiB/image` (`R² = 0.9997`). Compared with the 799.5 KiB/image saved-activation estimate, the +362.48 KiB/image slope gap comes from the compiler's `stream.resource.alloca <transient>` peak workspace and alignment (`1,089.89 KiB/image`, +290.39 KiB/image) plus 24 preloaded input batches (`72.09 KiB/image`), while `19.43 MiB` of the fixed intercept comes from `trajectory.append(loss)` retaining all 24 step output buffers (`848,960 B` each) until `jax.device_get`. [Allocator accounting bug](../pjrt/BUGS.md#vulkan-allocator-statistics-missed-native-buffer-frees) · [Tiny ViT memory report](data/vision-y36m/vit-sweep/memory/README.md)
 
 The trial also records `VmHWM` and `VmRSS` from `/proc/<pid>/status` for the Python process and for the GPU worker. `VmHWM` is the process's lifetime peak resident set through the sample. `VmRSS` is the resident set at the sample. Training and validation end samples are recorded separately. The Python process's values exclude the separate IREE compiler process. GPU allocations can be missing from RSS or shared with another process, so the worker's RSS, Python's RSS and allocator counters should be read independently.
 
@@ -61,6 +61,10 @@ All loss and parameter checks passed. The largest per-update loss error against 
 | ResNet-8 | 16 | 19/128 | 19/128 | 2.2889 | 2.2889 |
 
 ![CIFAR-10 cross-entropy at every timed update for all four configurations](figures/vision-loss.png)
+
+### Batch 128 Tiny ViT check
+
+With live memory verified far below Android's ~3 GiB `MemAvailable`, Tiny ViT also fits at batch 128 (**169.45 MiB** mixed, **206.41 MiB** FP32 on 24 updates in the corrected HAL/Vulkan ledger) and passes all 24-update numerical checks. Under the 3-repeat rotating protocol (`steps=55`, timing windows 15.68–47.84 s, fixed `cpu-fp32` batch-8 control median **63.30 images/s**), only the fastest CPU precision from the 24-step probe (`CPU mixed`, 151.13 vs `CPU FP32` 148.69 images/s) was timed on CPU: median throughputs are **447.75 images/s** for Mali mixed, **370.88 images/s** for Mali FP32, and **151.66 images/s** for CPU mixed (**2.95×** Mali/CPU). [Batch 128 measurements](data/vision-y36m/vit-sweep/memory/batch128.json) · [Memory report](data/vision-y36m/vit-sweep/memory/README.md)
 
 ## ResNet-8 compiler fallback
 
