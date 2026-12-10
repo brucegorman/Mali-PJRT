@@ -1,0 +1,49 @@
+{
+  "thermal_before": {
+    "status": 0,
+    "celsius": {
+      "CPU": 26.774,
+      "GPU": 26.774,
+      "BATTERY": 24.4,
+      "SKIN": 26.046,
+      "POWER_AMPLIFIER": 25.995,
+      "NPU": 26.774
+    }
+  },
+  "thermal_after": {
+    "status": 0,
+    "celsius": {
+      "CPU": 34.142,
+      "GPU": 34.142,
+      "BATTERY": 24.5,
+      "SKIN": 27.819,
+      "POWER_AMPLIFIER": 27.436,
+      "NPU": 34.142
+    }
+  },
+  "device": "Mali-G57 MC2",
+  "m": 2048,
+  "n": 1024,
+  "k": 1024,
+  "iters": 160,
+  "wall_s": 9.166345845995238,
+  "boot_start_s": 282399.24725881504,
+  "boot_end_s": 282408.413623431,
+  "effective_gflops": 74.96932571666323,
+  "checksum": -10337.080078125,
+  "counters": {
+    "window_boot_s": 9.166846768988762,
+    "gpu_active_cycles": 8167266238,
+    "core_active_cycles": 16312448314,
+    "effective_gpu_mhz_over_window": 890.956993590171,
+    "effective_core_mhz_over_window": 1779.5048532047736,
+    "bin_count": 91,
+    "active_bin_count": 91,
+    "active_bin_mhz_median": 882.8550845235625,
+    "active_bin_mhz_p90": 918.5341231717779,
+    "active_bin_mhz_max": 920.1343249075888,
+    "core_over_gpu_ratio": 1.9972960154161195,
+    "fma_util_pct_core_weighted": 65.86323607707358
+  },
+  "effective_gpu_mhz_over_wall": 891.0056826590571
+}

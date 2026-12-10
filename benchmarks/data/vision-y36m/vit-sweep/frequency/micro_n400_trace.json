@@ -1,0 +1,374 @@
+{
+  "n": 400,
+  "elements": 256,
+  "repeats_per_mode": 4,
+  "interval_ms": 2,
+  "thermal_before": {
+    "status": 0,
+    "celsius": {
+      "CPU": 28.639,
+      "GPU": 28.639,
+      "BATTERY": 25.4,
+      "SKIN": 28.241,
+      "POWER_AMPLIFIER": 28.148,
+      "NPU": 28.639
+    }
+  },
+  "thermal_after": {
+    "status": 0,
+    "celsius": {
+      "CPU": 32.14,
+      "GPU": 32.14,
+      "BATTERY": 25.4,
+      "SKIN": 28.565,
+      "POWER_AMPLIFIER": 28.38,
+      "NPU": 32.14
+    }
+  },
+  "samples": [
+    {
+      "n": 400,
+      "mode": "off",
+      "round": 1,
+      "tag": "r1_off",
+      "before": {
+        "clock_boottime_ns": 283271242795405,
+        "thermal_celsius": {
+          "CPU": 32.675,
+          "GPU": 32.675
+        },
+        "status": 0
+      },
+      "after": {
+        "clock_boottime_ns": 283271316926790,
+        "thermal_celsius": {
+          "CPU": 32.675,
+          "GPU": 32.675
+        },
+        "status": 0
+      },
+      "start_ns": 283271244024329,
+      "end_ns": 283271275288098,
+      "wall_ns": 30524000,
+      "gpu_ns": [],
+      "counters": {
+        "window_boot_s": 0.0319666929426603,
+        "gpu_active_cycles": 2131855,
+        "core_active_cycles": 674414,
+        "effective_gpu_mhz_over_window": 66.68988261700946,
+        "effective_core_mhz_over_window": 21.097396631228584,
+        "bin_count": 12,
+        "active_bin_count": 6,
+        "active_bin_mhz_median": 122.72051601571033,
+        "active_bin_mhz_p90": 136.94183480750573,
+        "active_bin_mhz_max": 157.75067280152302,
+        "core_over_gpu_ratio": 0.3163507837071471,
+        "fma_util_pct_core_weighted": 0.457879200741681
+      },
+      "effective_gpu_mhz_over_wall": 69.84192766347792,
+      "effective_gpu_mhz_over_gpu_ns": null
+    },
+    {
+      "n": 400,
+      "mode": "whole",
+      "round": 1,
+      "tag": "r1_whole",
+      "before": {
+        "clock_boottime_ns": 283271357436021,
+        "thermal_celsius": {
+          "CPU": 32.675,
+          "GPU": 32.675
+        },
+        "status": 0
+      },
+      "after": {
+        "clock_boottime_ns": 283271415356636,
+        "thermal_celsius": {
+          "CPU": 32.675,
+          "GPU": 32.675
+        },
+        "status": 0
+      },
+      "start_ns": 283271358530559,
+      "end_ns": 283271371820944,
+      "wall_ns": 12372000,
+      "gpu_ns": [
+        2553769
+      ],
+      "counters": {
+        "window_boot_s": 0.014241845987271518,
+        "gpu_active_cycles": 1011328,
+        "core_active_cycles": 594453,
+        "effective_gpu_mhz_over_window": 71.01101928105827,
+        "effective_core_mhz_over_window": 41.7398840382971,
+        "bin_count": 5,
+        "active_bin_count": 2,
+        "active_bin_mhz_median": 222.42285374224502,
+        "active_bin_mhz_p90": 194.04719683613237,
+        "active_bin_mhz_max": 250.7985106483577,
+        "core_over_gpu_ratio": 0.5877944643083154,
+        "fma_util_pct_core_weighted": 0.538310090893645
+      },
+      "effective_gpu_mhz_over_wall": 81.74329130294213,
+      "effective_gpu_mhz_over_gpu_ns": 396.013891624497
+    },
+    {
+      "n": 400,
+      "mode": "whole",
+      "round": 2,
+      "tag": "r2_whole",
+      "before": {
+        "clock_boottime_ns": 283271455584713,
+        "thermal_celsius": {
+          "CPU": 32.675,
+          "GPU": 32.675
+        },
+        "status": 0
+      },
+      "after": {
+        "clock_boottime_ns": 283271508614867,
+        "thermal_celsius": {
+          "CPU": 32.247,
+          "GPU": 32.247
+        },
+        "status": 0
+      },
+      "start_ns": 283271455905944,
+      "end_ns": 283271466744405,
+      "wall_ns": 10133615,
+      "gpu_ns": [
+        2553769
+      ],
+      "counters": {
+        "window_boot_s": 0.011244308028835803,
+        "gpu_active_cycles": 1011745,
+        "core_active_cycles": 594801,
+        "effective_gpu_mhz_over_window": 89.97841373656789,
+        "effective_core_mhz_over_window": 52.8979638831171,
+        "bin_count": 4,
+        "active_bin_count": 2,
+        "active_bin_mhz_median": 226.1177867134029,
+        "active_bin_mhz_p90": 155.57729603924787,
+        "active_bin_mhz_max": 296.6582773875579,
+        "core_over_gpu_ratio": 0.5878961596054342,
+        "fma_util_pct_core_weighted": 0.5379947869236937
+      },
+      "effective_gpu_mhz_over_wall": 99.84048140767139,
+      "effective_gpu_mhz_over_gpu_ns": 396.17717969009726
+    },
+    {
+      "n": 400,
+      "mode": "off",
+      "round": 2,
+      "tag": "r2_off",
+      "before": {
+        "clock_boottime_ns": 283271544621944,
+        "thermal_celsius": {
+          "CPU": 32.247,
+          "GPU": 32.247
+        },
+        "status": 0
+      },
+      "after": {
+        "clock_boottime_ns": 283271624963405,
+        "thermal_celsius": {
+          "CPU": 32.247,
+          "GPU": 32.247
+        },
+        "status": 0
+      },
+      "start_ns": 283271545707175,
+      "end_ns": 283271581917867,
+      "wall_ns": 35435692,
+      "gpu_ns": [],
+      "counters": {
+        "window_boot_s": 0.03699815401341766,
+        "gpu_active_cycles": 2204749,
+        "core_active_cycles": 696377,
+        "effective_gpu_mhz_over_window": 59.59078388614824,
+        "effective_core_mhz_over_window": 18.821939055322964,
+        "bin_count": 15,
+        "active_bin_count": 6,
+        "active_bin_mhz_median": 135.05798854493645,
+        "active_bin_mhz_p90": 142.68044203811624,
+        "active_bin_mhz_max": 161.2205179736261,
+        "core_over_gpu_ratio": 0.3158531878231944,
+        "fma_util_pct_core_weighted": 0.4509051962184277
+      },
+      "effective_gpu_mhz_over_wall": 62.21831367086043,
+      "effective_gpu_mhz_over_gpu_ns": null
+    },
+    {
+      "n": 400,
+      "mode": "off",
+      "round": 3,
+      "tag": "r3_off",
+      "before": {
+        "clock_boottime_ns": 283271667194867,
+        "thermal_celsius": {
+          "CPU": 32.247,
+          "GPU": 32.247
+        },
+        "status": 0
+      },
+      "after": {
+        "clock_boottime_ns": 283271739643482,
+        "thermal_celsius": {
+          "CPU": 32.247,
+          "GPU": 32.247
+        },
+        "status": 0
+      },
+      "start_ns": 283271668023175,
+      "end_ns": 283271698979482,
+      "wall_ns": 30186770,
+      "gpu_ns": [],
+      "counters": {
+        "window_boot_s": 0.0316350000211969,
+        "gpu_active_cycles": 2165805,
+        "core_active_cycles": 685337,
+        "effective_gpu_mhz_over_window": 68.46230436379994,
+        "effective_core_mhz_over_window": 21.66388492305335,
+        "bin_count": 13,
+        "active_bin_count": 6,
+        "active_bin_mhz_median": 128.61711603473094,
+        "active_bin_mhz_p90": 142.90811533597707,
+        "active_bin_mhz_max": 187.06600629518235,
+        "core_over_gpu_ratio": 0.31643522847163064,
+        "fma_util_pct_core_weighted": 0.45174852383571873
+      },
+      "effective_gpu_mhz_over_wall": 71.74682816346365,
+      "effective_gpu_mhz_over_gpu_ns": null
+    },
+    {
+      "n": 400,
+      "mode": "whole",
+      "round": 3,
+      "tag": "r3_whole",
+      "before": {
+        "clock_boottime_ns": 283271783087175,
+        "thermal_celsius": {
+          "CPU": 32.247,
+          "GPU": 32.247
+        },
+        "status": 0
+      },
+      "after": {
+        "clock_boottime_ns": 283271840955405,
+        "thermal_celsius": {
+          "CPU": 32.247,
+          "GPU": 32.247
+        },
+        "status": 0
+      },
+      "start_ns": 283271783791790,
+      "end_ns": 283271796011175,
+      "wall_ns": 11239770,
+      "gpu_ns": [
+        2555692
+      ],
+      "counters": {
+        "window_boot_s": 0.01283453800715506,
+        "gpu_active_cycles": 1012241,
+        "core_active_cycles": 594899,
+        "effective_gpu_mhz_over_window": 78.86851863586293,
+        "effective_core_mhz_over_window": 46.35141519455962,
+        "bin_count": 5,
+        "active_bin_count": 1,
+        "active_bin_mhz_median": 392.0925751478428,
+        "active_bin_mhz_p90": 392.0925751478428,
+        "active_bin_mhz_max": 392.0925751478428,
+        "core_over_gpu_ratio": 0.5877049042668693,
+        "fma_util_pct_core_weighted": 0.5379062803501098
+      },
+      "effective_gpu_mhz_over_wall": 90.05887131142362,
+      "effective_gpu_mhz_over_gpu_ns": 396.07315748533074
+    },
+    {
+      "n": 400,
+      "mode": "whole",
+      "round": 4,
+      "tag": "r4_whole",
+      "before": {
+        "clock_boottime_ns": 283271883664713,
+        "thermal_celsius": {
+          "CPU": 32.247,
+          "GPU": 32.247
+        },
+        "status": 0
+      },
+      "after": {
+        "clock_boottime_ns": 283271953195790,
+        "thermal_celsius": {
+          "CPU": 31.62,
+          "GPU": 31.62
+        },
+        "status": 0
+      },
+      "start_ns": 283271884469944,
+      "end_ns": 283271898896636,
+      "wall_ns": 13485538,
+      "gpu_ns": [
+        2554154
+      ],
+      "counters": {
+        "window_boot_s": 0.014904923038557172,
+        "gpu_active_cycles": 1012243,
+        "core_active_cycles": 595003,
+        "effective_gpu_mhz_over_window": 67.91333288883504,
+        "effective_core_mhz_over_window": 39.91989750371751,
+        "bin_count": 6,
+        "active_bin_count": 1,
+        "active_bin_mhz_median": 374.47719687971005,
+        "active_bin_mhz_p90": 374.47719687971005,
+        "active_bin_mhz_max": 374.47719687971005,
+        "core_over_gpu_ratio": 0.5878064852016759,
+        "fma_util_pct_core_weighted": 0.5378121727806414
+      },
+      "effective_gpu_mhz_over_wall": 75.06137315396685,
+      "effective_gpu_mhz_over_gpu_ns": 396.312438482566
+    },
+    {
+      "n": 400,
+      "mode": "off",
+      "round": 4,
+      "tag": "r4_off",
+      "before": {
+        "clock_boottime_ns": 283272001133944,
+        "thermal_celsius": {
+          "CPU": 31.62,
+          "GPU": 31.62
+        },
+        "status": 0
+      },
+      "after": {
+        "clock_boottime_ns": 283272073393559,
+        "thermal_celsius": {
+          "CPU": 31.62,
+          "GPU": 31.62
+        },
+        "status": 0
+      },
+      "start_ns": 283272001991175,
+      "end_ns": 283272029387790,
+      "wall_ns": 26619077,
+      "gpu_ns": [],
+      "counters": {
+        "window_boot_s": 0.027906768955290318,
+        "gpu_active_cycles": 2132782,
+        "core_active_cycles": 677559,
+        "effective_gpu_mhz_over_window": 76.42525737812747,
+        "effective_core_mhz_over_window": 24.27937827863639,
+        "bin_count": 9,
+        "active_bin_count": 3,
+        "active_bin_mhz_median": 206.90106620035672,
+        "active_bin_mhz_p90": 206.90106620035672,
+        "active_bin_mhz_max": 218.00020056619272,
+        "core_over_gpu_ratio": 0.31768788371244694,
+        "fma_util_pct_core_weighted": 0.47110294397831043
+      },
+      "effective_gpu_mhz_over_wall": 80.12231228002383,
+      "effective_gpu_mhz_over_gpu_ns": null
+    }
+  ]
+}

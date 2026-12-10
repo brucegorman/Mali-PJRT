@@ -1,0 +1,2 @@
+WARNING:2026-12-10 02:01:40,406:jax._src.xla_bridge:822: Platform 'mali' is experimental and not all JAX functionality may be correctly supported!
+CALIB_RESULT {"device": "Mali-G57 MC2", "m": 2048, "n": 1024, "k": 1024, "iters": 160, "wall_s": 9.166345845995238, "boot_start_s": 282399.24725881504, "boot_end_s": 282408.413623431, "effective_gflops": 74.96932571666323, "checksum": -10337.080078125}
