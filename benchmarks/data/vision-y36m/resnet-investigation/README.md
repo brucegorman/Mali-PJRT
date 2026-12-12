@@ -1,5 +1,7 @@
 # ResNet-8 on Mali-G57
 
+> **Superseded ratios.** The 0.719× ratio on this page predate Campaign C. Those runs did not pin CPU threads per model, control background processes, or separate the effect of the GPU counter sampler. Use the [Campaign C final table](../campaign-c/FINAL_TABLE.md) for current ratios. The measurements here remain as recorded.
+
 These FP32 CIFAR-10 experiments on the vivo Y36m follow up the original split-convolution result. All training and compilation ran on the phone.
 
 | Round | Question and method | Result and files |

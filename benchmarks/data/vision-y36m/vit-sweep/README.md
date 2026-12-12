@@ -1,5 +1,7 @@
 # Tiny ViT batch sweep on the vivo Y36m
 
+> **Superseded ratios.** The throughput ratios on this page predate Campaign C. Those runs did not pin CPU threads per model, control background processes, or separate the effect of the GPU counter sampler. Use the [Campaign C final table](../campaign-c/FINAL_TABLE.md) for current ratios. The measurements here remain as recorded.
+
 All compilation and training ran on the phone with the pinned IREE compiler and the CIFAR-10 fixture. Every timed trial discarded one warm-up and synchronized after each update. Training time excludes compilation and validation. Trials rotated device/precision order within each batch, with at least 20 s of cooling, thermal status 0, and a CPU/GPU start cap of 38 °C. The device allocator statistic is the worker's IREE counter at exit. The pinned Vulkan release path omits a statistics decrement, so reported peaks can grow with the number of updates. [Allocator source audit](ALLOCATOR.md) [Raw trials and sample fingerprints](sweep-results.json) · [Reproduction commands](REPRODUCE.md)
 
 ## Capacity probe

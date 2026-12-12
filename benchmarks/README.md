@@ -1,5 +1,7 @@
 # Mali benchmarks on Android
 
+> **Superseded ratios.** The MLP Mali-to-CPU ratios on this page predate Campaign C. Those runs did not pin CPU threads per model, control background processes, or separate the effect of the GPU counter sampler. Use the [Campaign C final table](data/vision-y36m/campaign-c/FINAL_TABLE.md) for current ratios. The measurements here remain as recorded.
+
 These benchmarks run on a vivo Y36m with a Mali-G57 MC2 GPU and Android 13. The phone compiles and executes the JAX training graph. Qwen decode offloads eligible Q4 projections through Vulkan and runs the rest of the model on the CPU. [Qwen build and data](data/qwen-y36m/SOURCE.json) · [PJRT build and data](data/valhall-y36m/results.json)
 
 The CIFAR-10 study compares CPU and Mali training at several batch sizes for Tiny ViT, MobileNetV2-small and ResNet-8. [Vision methodology and measurements](VISION.md)

@@ -1,5 +1,7 @@
 # CIFAR-10 training on the vivo Y36m
 
+> **Superseded ratios.** Mali-to-CPU ratios on this page predate Campaign C. Those runs did not pin CPU threads per model, control background processes, or separate the effect of the GPU counter sampler. Use the [Campaign C final table](data/vision-y36m/campaign-c/FINAL_TABLE.md) for current ratios. The measurements here remain as recorded.
+
 ## Workloads
 
 Each model trains all of its parameters with momentum SGD (momentum 0.9, learning rate 0.01) and mean cross-entropy. The runner samples a deterministic permutation of the 50,000 training images and uses the same initialization, sample order and step count across devices and precisions at each batch size. It uses a separate fixed subset of the CIFAR-10 test split to report cross-entropy and top-1 accuracy after the selected update budget. The short trials characterize training throughput and numerical agreement over that budget. Dataset loading, image normalization and the augmentation policy are identical across devices. The models use no augmentation.
