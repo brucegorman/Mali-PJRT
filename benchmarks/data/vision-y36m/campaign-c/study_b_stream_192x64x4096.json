@@ -1,0 +1,234 @@
+{
+  "base": [
+    {
+      "line_no": 3247,
+      "header": "stream.cmd.dispatch @main_dispatch_125::@main_dispatch_125_matmul_192x64x4096_f32xf16xf32(%c55056128_i32, %c30514432_i32, %c161792_i32 : i32, i32, i32) {",
+      "bindings": [
+        {
+          "var": "%arg10",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 74454784,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c74454784",
+          "same_offset_producer": null
+        },
+        {
+          "var": "%arg10",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 74454784,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c74454784",
+          "same_offset_producer": null
+        }
+      ],
+      "context_prev_5_dispatches": [
+        "stream.cmd.dispatch @main_dispatch_120::@main_dispatch_120_batch_matmul_256x64x16x64_f32xf16xf32(%c70260480_i32, %c45718784_i32, %c49813248_i32 : i32, i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_121::@main_dispatch_121_elementwise_262144_f16xf32(%c49813248_i32, %c62496000_i32 : i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_120::@main_dispatch_120_batch_matmul_256x64x16x64_f32xf16xf32(%c66066176_i32, %c46243072_i32, %c45718784_i32 : i32, i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_121::@main_dispatch_121_elementwise_262144_f16xf32(%c45718784_i32, %c51910400_i32 : i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_124::@main_dispatch_124_elementwise_transpose_3x64x4x64x16_f32(%c58301696_i32, %c61447424_i32, %c51910400_i32, %c45718784_i32, %c55056128_i32 : i32, i32, i32, i32, i32) {"
+      ]
+    },
+    {
+      "line_no": 3403,
+      "header": "stream.cmd.dispatch @main_dispatch_125::@main_dispatch_125_matmul_192x64x4096_f32xf16xf32(%c41524480_i32, %c24222976_i32, %c49288960_i32 : i32, i32, i32) {",
+      "bindings": [
+        {
+          "var": "%arg10",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 74454784,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c74454784",
+          "same_offset_producer": null
+        },
+        {
+          "var": "%arg10",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 74454784,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c74454784",
+          "same_offset_producer": null
+        }
+      ],
+      "context_prev_5_dispatches": [
+        "stream.cmd.dispatch @main_dispatch_120::@main_dispatch_120_batch_matmul_256x64x16x64_f32xf16xf32(%c51910400_i32, %c24747264_i32, %c46767360_i32 : i32, i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_121::@main_dispatch_121_elementwise_262144_f16xf32(%c46767360_i32, %c39427328_i32 : i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_120::@main_dispatch_120_batch_matmul_256x64x16x64_f32xf16xf32(%c42573056_i32, %c25271552_i32, %c24747264_i32 : i32, i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_121::@main_dispatch_121_elementwise_262144_f16xf32(%c24747264_i32, %c30938880_i32 : i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_124::@main_dispatch_124_elementwise_transpose_3x64x4x64x16_f32(%c35233024_i32, %c38378752_i32, %c30938880_i32, %c24747264_i32, %c41524480_i32 : i32, i32, i32, i32, i32) {"
+      ]
+    },
+    {
+      "line_no": 3559,
+      "header": "stream.cmd.dispatch @main_dispatch_125::@main_dispatch_125_matmul_192x64x4096_f32xf16xf32(%c30938880_i32, %c2727168_i32, %c49288960_i32 : i32, i32, i32) {",
+      "bindings": [
+        {
+          "var": "%arg10",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 74454784,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c74454784",
+          "same_offset_producer": null
+        },
+        {
+          "var": "%arg10",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 74454784,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c74454784",
+          "same_offset_producer": null
+        }
+      ],
+      "context_prev_5_dispatches": [
+        "stream.cmd.dispatch @main_dispatch_120::@main_dispatch_120_batch_matmul_256x64x16x64_f32xf16xf32(%c13737216_i32, %c3251456_i32, %c4300032_i32 : i32, i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_121::@main_dispatch_121_elementwise_262144_f16xf32(%c4300032_i32, %c6362880_i32 : i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_120::@main_dispatch_120_batch_matmul_256x64x16x64_f32xf16xf32(%c61347584_i32, %c3775744_i32, %c3251456_i32 : i32, i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_121::@main_dispatch_121_elementwise_262144_f16xf32(%c3251456_i32, %c57153280_i32 : i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_124::@main_dispatch_124_elementwise_transpose_3x64x4x64x16_f32(%c54007552_i32, %c5314304_i32, %c57153280_i32, %c60299008_i32, %c30938880_i32 : i32, i32, i32, i32, i32) {"
+      ]
+    }
+  ],
+  "packed": [
+    {
+      "line_no": 3311,
+      "header": "stream.cmd.dispatch @main_dispatch_135::@main_dispatch_135_matmul_192x64x4096_f32xf16xf32(%c43876352_i32 : i32) {",
+      "bindings": [
+        {
+          "var": "%arg9",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 3694592,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c3694592",
+          "same_offset_producer": null
+        },
+        {
+          "var": "%arg6",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 64990976,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c64990976",
+          "same_offset_producer": null
+        },
+        {
+          "var": "%arg9",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 3694592,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c3694592",
+          "same_offset_producer": null
+        }
+      ],
+      "context_prev_5_dispatches": [
+        "stream.cmd.dispatch @main_dispatch_128::@main_dispatch_128_elementwise_262144_f16xf32(%c12066816_i32, %c0_i32 : i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_131::@main_dispatch_131_elementwise_transpose_3x64x4x64x16_f32 {",
+        "stream.cmd.dispatch @main_dispatch_132::@main_dispatch_132_transpose_64x192_f16(%c131072_i32 : i32) {",
+        "stream.cmd.dispatch @main_dispatch_133::@main_dispatch_133_matmul_4096x64x192_f32xf16xf32 {",
+        "stream.cmd.dispatch @main_dispatch_134::@main_dispatch_134_transpose_3x64x4x64x16_f32 {"
+      ]
+    },
+    {
+      "line_no": 3562,
+      "header": "stream.cmd.dispatch @main_dispatch_135::@main_dispatch_135_matmul_192x64x4096_f32xf16xf32(%c22773760_i32 : i32) {",
+      "bindings": [
+        {
+          "var": "%arg9",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 3694592,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c3694592",
+          "same_offset_producer": null
+        },
+        {
+          "var": "%arg6",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 64990976,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c64990976",
+          "same_offset_producer": null
+        },
+        {
+          "var": "%arg9",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 3694592,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c3694592",
+          "same_offset_producer": null
+        }
+      ],
+      "context_prev_5_dispatches": [
+        "stream.cmd.dispatch @main_dispatch_128::@main_dispatch_128_elementwise_262144_f16xf32(%c12066816_i32, %c0_i32 : i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_131::@main_dispatch_131_elementwise_transpose_3x64x4x64x16_f32 {",
+        "stream.cmd.dispatch @main_dispatch_132::@main_dispatch_132_transpose_64x192_f16(%c65536_i32 : i32) {",
+        "stream.cmd.dispatch @main_dispatch_133::@main_dispatch_133_matmul_4096x64x192_f32xf16xf32 {",
+        "stream.cmd.dispatch @main_dispatch_134::@main_dispatch_134_transpose_3x64x4x64x16_f32 {"
+      ]
+    },
+    {
+      "line_no": 3813,
+      "header": "stream.cmd.dispatch @main_dispatch_135::@main_dispatch_135_matmul_192x64x4096_f32xf16xf32(%c1671168_i32 : i32) {",
+      "bindings": [
+        {
+          "var": "%arg21",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 4119040,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c4119040",
+          "same_offset_producer": null
+        },
+        {
+          "var": "%arg6",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 64990976,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c64990976",
+          "same_offset_producer": null
+        },
+        {
+          "var": "%arg21",
+          "offset": 0,
+          "offset_mod_64": 0,
+          "offset_mod_256": 0,
+          "length": 4119040,
+          "resource_type": "!stream.resource<transient>",
+          "resource_size": "%c4119040",
+          "same_offset_producer": null
+        }
+      ],
+      "context_prev_5_dispatches": [
+        "stream.cmd.dispatch @main_dispatch_128::@main_dispatch_128_elementwise_262144_f16xf32(%c12066816_i32, %c0_i32 : i32, i32) {",
+        "stream.cmd.dispatch @main_dispatch_131::@main_dispatch_131_elementwise_transpose_3x64x4x64x16_f32 {",
+        "stream.cmd.dispatch @main_dispatch_132::@main_dispatch_132_transpose_64x192_f16(%c0_i32 : i32) {",
+        "stream.cmd.dispatch @main_dispatch_133::@main_dispatch_133_matmul_4096x64x192_f32xf16xf32 {",
+        "stream.cmd.dispatch @main_dispatch_134::@main_dispatch_134_transpose_3x64x4x64x16_f32 {"
+      ]
+    }
+  ]
+}

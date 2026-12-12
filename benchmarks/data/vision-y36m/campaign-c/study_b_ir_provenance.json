@@ -1,0 +1,18 @@
+{
+  "base": {
+    "stream_dispatch_lines": [
+      "stream.cmd.dispatch @main_dispatch_125::@main_dispatch_125_matmul_192x64x4096_f32xf16xf32(%c55056128_i32, %c30514432_i32, %c161792_i32 : i32, i32, i32) {",
+      "stream.cmd.dispatch @main_dispatch_125::@main_dispatch_125_matmul_192x64x4096_f32xf16xf32(%c41524480_i32, %c24222976_i32, %c49288960_i32 : i32, i32, i32) {",
+      "stream.cmd.dispatch @main_dispatch_125::@main_dispatch_125_matmul_192x64x4096_f32xf16xf32(%c30938880_i32, %c2727168_i32, %c49288960_i32 : i32, i32, i32) {"
+    ],
+    "hal_dispatch_lines": []
+  },
+  "packed": {
+    "stream_dispatch_lines": [
+      "stream.cmd.dispatch @main_dispatch_135::@main_dispatch_135_matmul_192x64x4096_f32xf16xf32(%c43876352_i32 : i32) {",
+      "stream.cmd.dispatch @main_dispatch_135::@main_dispatch_135_matmul_192x64x4096_f32xf16xf32(%c22773760_i32 : i32) {",
+      "stream.cmd.dispatch @main_dispatch_135::@main_dispatch_135_matmul_192x64x4096_f32xf16xf32(%c1671168_i32 : i32) {"
+    ],
+    "hal_dispatch_lines": []
+  }
+}

@@ -1,0 +1,76 @@
+WARNING:2026-12-10 22:51:56,436:jax._src.xla_bridge:822: Platform 'mali' is experimental and not all JAX functionality may be correctly supported!
+Compiling resnet-8 mali fp32 batch=16 split=False
+/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py:27:8: error: 'linalg.conv_2d_nhwc_hwcf' op attribute 'strides' failed to satisfy constraint: 64-bit signless int elements attribute of shape [2]
+    y = jax.lax.conv_general_dilated(
+       ^
+/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py:124:15: note: called from
+        return conv(x, w, dtype, stride=stride, split_standard=split_standard)
+              ^
+/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py:128:20: note: called from
+    x = jax.nn.relu(spatial(images, weights[0]))
+                   ^
+/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py:185:11: note: called from
+    return resnet(weights, images, dtype, split_standard, im2col=im2col)
+          ^
+/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py:181:15: note: called from
+        return predict(
+              ^
+/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py:193:62: note: called from
+        value, gradient = jax.value_and_grad(lambda w: losses(forward(w, x), y).mean())(p)
+                                                             ^
+/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py:193:26: note: called from
+        value, gradient = jax.value_and_grad(lambda w: losses(forward(w, x), y).mean())(p)
+                         ^
+/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py:126:14: note: called from
+    lowered = jax.jit(function).lower(*operands)
+             ^
+/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py:198:27: note: called from
+    train, train_compile = compile_function(
+                          ^
+/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py:357:4: note: called from
+    run(args)
+   ^
+/data/local/tmp/jax-mali-vision-run.6d4iIJ/vision_models.py:27:8: note: see current operation: 
+%39 = "linalg.conv_2d_nhwc_hwcf"(%38, %11, %37) <{dilations = dense<1> : tensor<1xi64>, operandSegmentSizes = array<i32: 2, 1>, strides = dense<1> : tensor<1xi64>}> ({
+^bb0(%arg504: f32, %arg505: f32, %arg506: f32):
+  %596 = "arith.mulf"(%arg504, %arg505) <{fastmath = #arith.fastmath<none>}> : (f32, f32) -> f32
+  %597 = "arith.addf"(%arg506, %596) <{fastmath = #arith.fastmath<none>}> : (f32, f32) -> f32
+  "linalg.yield"(%597) : (f32) -> ()
+}) : (tensor<16x34x34x3xf32>, tensor<3x3x3x16xf32>, tensor<16x32x32x16xf32>) -> tensor<16x32x32x16xf32>
+    y = jax.lax.conv_general_dilated(
+       ^
+Traceback (most recent call last):
+  File "/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py", line 361, in <module>
+    main()
+  File "/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py", line 357, in main
+    run(args)
+  File "/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py", line 198, in run
+    train, train_compile = compile_function(
+                           ^^^^^^^^^^^^^^^^^
+  File "/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py", line 135, in compile_function
+    compiled = lowered.compile()
+               ^^^^^^^^^^^^^^^^^
+  File "/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/stages.py", line 601, in compile
+    self._lowering.compile(**kw),  # pytype: disable=wrong-keyword-args
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/interpreters/pxla.py", line 2467, in compile
+    executable = UnloadedMeshExecutable.from_hlo(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/interpreters/pxla.py", line 3009, in from_hlo
+    xla_executable = _cached_compilation(
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/interpreters/pxla.py", line 2800, in _cached_compilation
+    xla_executable = compiler.compile_or_get_cached(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/compiler.py", line 401, in compile_or_get_cached
+    return backend_compile(
+           ^^^^^^^^^^^^^^^^
+  File "/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/profiler.py", line 354, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/compiler.py", line 342, in backend_compile
+    raise e
+  File "/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/compiler.py", line 335, in backend_compile
+    return backend.compile(
+           ^^^^^^^^^^^^^^^^
+jaxlib._jax.XlaRuntimeError: INVALID_ARGUMENT: IREE could not compile the StableHLO program (see compiler stderr)

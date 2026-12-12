@@ -1,0 +1,2643 @@
+{
+  "probes": [
+    {
+      "pid": 28479,
+      "main_tid": 28479,
+      "monitor_tid": 28526,
+      "sched_getaffinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "env_XLA_FLAGS": "",
+      "env_OMP_NUM_THREADS": "",
+      "train_s_15steps": 3.282165538985282,
+      "img_per_s": 73.12245441288701,
+      "snapshot_count": 51,
+      "total_threads": 38,
+      "active_threads_tick_delta_gt0": 11,
+      "threads": [
+        {
+          "tid": 28479,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 2,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28485,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28486,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28487,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28488,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28490,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28491,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28492,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28493,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 99,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28494,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 95,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28495,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 90,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28496,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 95,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28497,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 93,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28498,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 97,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28499,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 85,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28500,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 93,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28501,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28502,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28503,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28504,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28505,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            0
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28506,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28507,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            0
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28508,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 2,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28509,
+          "comm": "llvm-worker-0",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28510,
+          "comm": "llvm-worker-1",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            1
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28511,
+          "comm": "llvm-worker-2",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28512,
+          "comm": "llvm-worker-3",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28517,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28518,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28519,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28520,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28521,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28522,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28523,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28524,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28525,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28526,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 72,
+          "cores_seen": [
+            6,
+            7
+          ],
+          "running_cores": [
+            6,
+            7
+          ]
+        }
+      ],
+      "label": "default",
+      "env_vars": [],
+      "prefix": []
+    },
+    {
+      "pid": 28527,
+      "main_tid": 28527,
+      "monitor_tid": 28633,
+      "sched_getaffinity": [
+        6,
+        7
+      ],
+      "env_XLA_FLAGS": "",
+      "env_OMP_NUM_THREADS": "",
+      "train_s_15steps": 1.6325027690036222,
+      "img_per_s": 147.01353318161966,
+      "snapshot_count": 30,
+      "total_threads": 12,
+      "active_threads_tick_delta_gt0": 5,
+      "threads": [
+        {
+          "tid": 28527,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "6-7",
+          "tick_delta": 1,
+          "cores_seen": [
+            6,
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28533,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "6-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28534,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "6-7",
+          "tick_delta": 130,
+          "cores_seen": [
+            6,
+            7
+          ],
+          "running_cores": [
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28535,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "6-7",
+          "tick_delta": 128,
+          "cores_seen": [
+            6,
+            7
+          ],
+          "running_cores": [
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28536,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "6-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6,
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28537,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "6-7",
+          "tick_delta": 1,
+          "cores_seen": [
+            6,
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28538,
+          "comm": "llvm-worker-0",
+          "cpus_allowed": "6-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28539,
+          "comm": "llvm-worker-1",
+          "cpus_allowed": "6-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28542,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "6-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28543,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "6-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28544,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "6-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28633,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "6-7",
+          "tick_delta": 13,
+          "cores_seen": [
+            6,
+            7
+          ],
+          "running_cores": [
+            6,
+            7
+          ]
+        }
+      ],
+      "label": "pin-2big",
+      "env_vars": [],
+      "prefix": [
+        "taskset",
+        "c0"
+      ]
+    },
+    {
+      "pid": 28634,
+      "main_tid": 28634,
+      "monitor_tid": 28681,
+      "sched_getaffinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "env_XLA_FLAGS": "",
+      "env_OMP_NUM_THREADS": "",
+      "train_s_15steps": 3.2648193850181997,
+      "img_per_s": 73.51095778876054,
+      "snapshot_count": 50,
+      "total_threads": 38,
+      "active_threads_tick_delta_gt0": 11,
+      "threads": [
+        {
+          "tid": 28634,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 2,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28640,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28641,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28642,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28643,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28644,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28645,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            0
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28646,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28647,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 91,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28648,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 88,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28649,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 90,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "tid": 28650,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 90,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28651,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 90,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28652,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 98,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28653,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 92,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "tid": 28654,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 93,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "tid": 28655,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            1
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28656,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28657,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28658,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28659,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            0
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28660,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28661,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4,
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28662,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 2,
+          "cores_seen": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28663,
+          "comm": "llvm-worker-0",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28664,
+          "comm": "llvm-worker-1",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            1
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28665,
+          "comm": "llvm-worker-2",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28666,
+          "comm": "llvm-worker-3",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28671,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            1
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28672,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28673,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28674,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            1
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28675,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28676,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28677,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28678,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28679,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28681,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 71,
+          "cores_seen": [
+            6,
+            7
+          ],
+          "running_cores": [
+            6,
+            7
+          ]
+        }
+      ],
+      "label": "pin-all8",
+      "env_vars": [],
+      "prefix": [
+        "taskset",
+        "ff"
+      ]
+    },
+    {
+      "pid": 28684,
+      "main_tid": 28684,
+      "monitor_tid": 28717,
+      "sched_getaffinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "env_XLA_FLAGS": "",
+      "env_OMP_NUM_THREADS": "",
+      "train_s_15steps": 1.8575775389908813,
+      "img_per_s": 129.2005286252431,
+      "snapshot_count": 30,
+      "total_threads": 26,
+      "active_threads_tick_delta_gt0": 5,
+      "threads": [
+        {
+          "tid": 28684,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 2,
+          "cores_seen": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ],
+          "running_cores": [
+            1
+          ]
+        },
+        {
+          "tid": 28689,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            0
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28690,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28691,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            1
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28692,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28693,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28694,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28695,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28696,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 150,
+          "cores_seen": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            1,
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28697,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 140,
+          "cores_seen": [
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "running_cores": [
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28698,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 1,
+          "cores_seen": [
+            0,
+            1,
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28699,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28700,
+          "comm": "llvm-worker-0",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28701,
+          "comm": "llvm-worker-1",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            1
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28702,
+          "comm": "llvm-worker-2",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28703,
+          "comm": "llvm-worker-3",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28708,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28709,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28710,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            0
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28711,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28712,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28713,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28714,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28715,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28716,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28717,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 30,
+          "cores_seen": [
+            6,
+            7
+          ],
+          "running_cores": [
+            6,
+            7
+          ]
+        }
+      ],
+      "label": "nproc2",
+      "env_vars": [
+        "NPROC=2"
+      ],
+      "prefix": []
+    },
+    {
+      "pid": 28720,
+      "main_tid": 28720,
+      "monitor_tid": 28770,
+      "sched_getaffinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "env_XLA_FLAGS": "--xla_cpu_multi_thread_eigen=false",
+      "env_OMP_NUM_THREADS": "",
+      "train_s_15steps": 3.2535079999943264,
+      "img_per_s": 73.76653138717302,
+      "snapshot_count": 50,
+      "total_threads": 38,
+      "active_threads_tick_delta_gt0": 11,
+      "threads": [
+        {
+          "tid": 28720,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 4,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28725,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28726,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28727,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            1
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28728,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28729,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28730,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28731,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28734,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 94,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28735,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 96,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28736,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 93,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28737,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 90,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "tid": 28738,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 92,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28739,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 96,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28740,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 90,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "tid": 28741,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 85,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "tid": 28742,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28743,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            0
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28744,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28745,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28746,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 2,
+          "cores_seen": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28747,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28748,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28749,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            1
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28750,
+          "comm": "llvm-worker-0",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28751,
+          "comm": "llvm-worker-1",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            1
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28752,
+          "comm": "llvm-worker-2",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28753,
+          "comm": "llvm-worker-3",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28758,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28759,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28760,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28761,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28762,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28763,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28764,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28768,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28769,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28770,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 72,
+          "cores_seen": [
+            6,
+            7
+          ],
+          "running_cores": [
+            6,
+            7
+          ]
+        }
+      ],
+      "label": "xla-eigen-false",
+      "env_vars": [
+        "XLA_FLAGS=--xla_cpu_multi_thread_eigen=false"
+      ],
+      "prefix": []
+    },
+    {
+      "pid": 28775,
+      "main_tid": 28775,
+      "monitor_tid": 28823,
+      "sched_getaffinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "env_XLA_FLAGS": "",
+      "env_OMP_NUM_THREADS": "",
+      "train_s_15steps": 3.338712924043648,
+      "img_per_s": 71.88398806966802,
+      "snapshot_count": 50,
+      "total_threads": 38,
+      "active_threads_tick_delta_gt0": 11,
+      "threads": [
+        {
+          "tid": 28775,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 3,
+          "cores_seen": [
+            0,
+            1,
+            3,
+            6,
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28780,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28781,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            0
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28782,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28783,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28784,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28785,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28786,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28787,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 94,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28788,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 89,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28789,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 93,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28790,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 97,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28791,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 94,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "tid": 28792,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 91,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28793,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 90,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7
+          ],
+          "running_cores": [
+            1,
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "tid": 28794,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 93,
+          "cores_seen": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "running_cores": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "tid": 28795,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            0
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28796,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            2
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28797,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28798,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            1
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28799,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28800,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28801,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28802,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 2,
+          "cores_seen": [
+            1,
+            2,
+            3,
+            4,
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28803,
+          "comm": "llvm-worker-0",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28805,
+          "comm": "llvm-worker-1",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28806,
+          "comm": "llvm-worker-2",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28807,
+          "comm": "llvm-worker-3",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28812,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            3
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28813,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            5
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28814,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28815,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28816,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28817,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            4
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28818,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            6
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28819,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28820,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 0,
+          "cores_seen": [
+            7
+          ],
+          "running_cores": []
+        },
+        {
+          "tid": 28823,
+          "comm": "ld-linux-aarch6",
+          "cpus_allowed": "0-7",
+          "tick_delta": 78,
+          "cores_seen": [
+            6,
+            7
+          ],
+          "running_cores": [
+            6,
+            7
+          ]
+        }
+      ],
+      "label": "tf-intra2",
+      "env_vars": [
+        "TF_NUM_INTRAOP_THREADS=2"
+      ],
+      "prefix": []
+    }
+  ]
+}

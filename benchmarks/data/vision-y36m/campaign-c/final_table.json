@@ -1,0 +1,844 @@
+{
+  "rows": [
+    {
+      "id": "vit-2",
+      "rerun": {
+        "mali": {
+          "median": 62.92243390212355,
+          "round": "Issue 2",
+          "config": "mixed",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue2-vit-b2-s700-sampler_off-p1i1",
+            "issue2-vit-b2-s700-sampler_off-p1i4",
+            "issue2-vit-b2-s700-sampler_off-p2i1",
+            "issue2-vit-b2-s700-sampler_off-p2i4",
+            "issue2-vit-b2-s700-sampler_off-p3i1",
+            "issue2-vit-b2-s700-sampler_off-p3i4",
+            "issue2-vit-b2-s700-sampler_off-p4i1",
+            "issue2-vit-b2-s700-sampler_off-p4i4",
+            "issue2-vit-b2-s700-sampler_off-p5i1",
+            "issue2-vit-b2-s700-sampler_off-p5i4"
+          ]
+        },
+        "cpu": {
+          "median": 112.9814865058584,
+          "round": "Main",
+          "config": "fp32, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b2-s700-cpu-fp32-r1",
+            "main-vit-b2-s700-cpu-fp32-r2",
+            "main-vit-b2-s700-cpu-fp32-r3"
+          ]
+        },
+        "ratio": 0.5569269430603646,
+        "same_round": false
+      },
+      "first": {
+        "mali": {
+          "median": 62.92232937562984,
+          "round": "Issue 2",
+          "config": "mixed",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue2-vit-b2-s700-sampler_off-p1i1",
+            "issue2-vit-b2-s700-sampler_off-p1i4",
+            "issue2-vit-b2-s700-sampler_off-p2i1",
+            "issue2-vit-b2-s700-sampler_off-p2i4",
+            "issue2-vit-b2-s700-sampler_off-p3i1",
+            "issue2-vit-b2-s700-sampler_off-p3i4",
+            "issue2-vit-b2-s700-sampler_off-p4i1",
+            "issue2-vit-b2-s700-sampler_off-p4i4",
+            "issue2-vit-b2-s700-sampler_off-p5i1",
+            "issue2-vit-b2-s700-sampler_off-p5i4"
+          ]
+        },
+        "cpu": {
+          "median": 112.9814865058584,
+          "round": "Main",
+          "config": "fp32, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b2-s700-cpu-fp32-r1",
+            "main-vit-b2-s700-cpu-fp32-r2",
+            "main-vit-b2-s700-cpu-fp32-r3"
+          ]
+        },
+        "ratio": 0.5569260178955704,
+        "same_round": false
+      }
+    },
+    {
+      "id": "vit-4",
+      "rerun": {
+        "mali": {
+          "median": 97.40203100017786,
+          "round": "Main",
+          "config": "mixed",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b4-s450-mali-mixed-r1",
+            "main-vit-b4-s450-mali-mixed-r2",
+            "main-vit-b4-s450-mali-mixed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 156.74490717238686,
+          "round": "Main",
+          "config": "fp32, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b4-s450-cpu-fp32-r1",
+            "main-vit-b4-s450-cpu-fp32-r2",
+            "main-vit-b4-s450-cpu-fp32-r3"
+          ]
+        },
+        "ratio": 0.6214047573045282,
+        "same_round": true
+      },
+      "first": {
+        "mali": {
+          "median": 97.58942403242573,
+          "round": "Main",
+          "config": "mixed",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b4-s450-mali-mixed-r1",
+            "main-vit-b4-s450-mali-mixed-r2",
+            "main-vit-b4-s450-mali-mixed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 156.74490717238686,
+          "round": "Main",
+          "config": "fp32, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b4-s450-cpu-fp32-r1",
+            "main-vit-b4-s450-cpu-fp32-r2",
+            "main-vit-b4-s450-cpu-fp32-r3"
+          ]
+        },
+        "ratio": 0.6226002859863103,
+        "same_round": true
+      }
+    },
+    {
+      "id": "vit-8",
+      "rerun": {
+        "mali": {
+          "median": 154.531853198601,
+          "round": "Main",
+          "config": "fp32",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b8-s315-mali-fp32-r1",
+            "main-vit-b8-s315-mali-fp32-r2",
+            "main-vit-b8-s315-mali-fp32-r3"
+          ]
+        },
+        "cpu": {
+          "median": 154.3327469917075,
+          "round": "Main",
+          "config": "mixed, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b8-s315-cpu-mixed-r1",
+            "main-vit-b8-s315-cpu-mixed-r2",
+            "main-vit-b8-s315-cpu-mixed-r3"
+          ]
+        },
+        "ratio": 1.0012901099136413,
+        "same_round": true
+      },
+      "first": {
+        "mali": {
+          "median": 156.74546574987374,
+          "round": "Main",
+          "config": "fp32",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b8-s315-mali-fp32-r1",
+            "main-vit-b8-s315-mali-fp32-r2",
+            "main-vit-b8-s315-mali-fp32-r3"
+          ]
+        },
+        "cpu": {
+          "median": 154.3327469917075,
+          "round": "Main",
+          "config": "mixed, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b8-s315-cpu-mixed-r1",
+            "main-vit-b8-s315-cpu-mixed-r2",
+            "main-vit-b8-s315-cpu-mixed-r3"
+          ]
+        },
+        "ratio": 1.015633226293159,
+        "same_round": true
+      }
+    },
+    {
+      "id": "vit-16",
+      "rerun": {
+        "mali": {
+          "median": 299.48568362013134,
+          "round": "Issue 2",
+          "config": "mixed",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue2-vit-b16-s225-sampler_off-p1i1",
+            "issue2-vit-b16-s225-sampler_off-p1i4",
+            "issue2-vit-b16-s225-sampler_off-p2i1",
+            "issue2-vit-b16-s225-sampler_off-p2i4",
+            "issue2-vit-b16-s225-sampler_off-p3i1",
+            "issue2-vit-b16-s225-sampler_off-p3i4",
+            "issue2-vit-b16-s225-sampler_off-p4i1",
+            "issue2-vit-b16-s225-sampler_off-p4i4",
+            "issue2-vit-b16-s225-sampler_off-p5i1",
+            "issue2-vit-b16-s225-sampler_off-p5i4"
+          ]
+        },
+        "cpu": {
+          "median": 143.99956754605705,
+          "round": "Main",
+          "config": "mixed, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b16-s225-cpu-mixed-r1",
+            "main-vit-b16-s225-cpu-mixed-r2",
+            "main-vit-b16-s225-cpu-mixed-r3"
+          ]
+        },
+        "ratio": 2.0797679376665026,
+        "same_round": false
+      },
+      "first": {
+        "mali": {
+          "median": 299.48568362013134,
+          "round": "Issue 2",
+          "config": "mixed",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue2-vit-b16-s225-sampler_off-p1i1",
+            "issue2-vit-b16-s225-sampler_off-p1i4",
+            "issue2-vit-b16-s225-sampler_off-p2i1",
+            "issue2-vit-b16-s225-sampler_off-p2i4",
+            "issue2-vit-b16-s225-sampler_off-p3i1",
+            "issue2-vit-b16-s225-sampler_off-p3i4",
+            "issue2-vit-b16-s225-sampler_off-p4i1",
+            "issue2-vit-b16-s225-sampler_off-p4i4",
+            "issue2-vit-b16-s225-sampler_off-p5i1",
+            "issue2-vit-b16-s225-sampler_off-p5i4"
+          ]
+        },
+        "cpu": {
+          "median": 143.99956754605705,
+          "round": "Main",
+          "config": "mixed, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b16-s225-cpu-mixed-r1",
+            "main-vit-b16-s225-cpu-mixed-r2",
+            "main-vit-b16-s225-cpu-mixed-r3"
+          ]
+        },
+        "ratio": 2.0797679376665026,
+        "same_round": false
+      }
+    },
+    {
+      "id": "vit-32",
+      "rerun": {
+        "mali": {
+          "median": 401.62992879949235,
+          "round": "Main",
+          "config": "mixed",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b32-s180-mali-mixed-r1",
+            "main-vit-b32-s180-mali-mixed-r2",
+            "main-vit-b32-s180-mali-mixed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 155.02509239957683,
+          "round": "Main",
+          "config": "mixed, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b32-s180-cpu-mixed-r1",
+            "main-vit-b32-s180-cpu-mixed-r2",
+            "main-vit-b32-s180-cpu-mixed-r3"
+          ]
+        },
+        "ratio": 2.590741425035194,
+        "same_round": true
+      },
+      "first": {
+        "mali": {
+          "median": 401.62992879949235,
+          "round": "Main",
+          "config": "mixed",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b32-s180-mali-mixed-r1",
+            "main-vit-b32-s180-mali-mixed-r2",
+            "main-vit-b32-s180-mali-mixed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 134.88541798940915,
+          "round": "Main",
+          "config": "fp32, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b32-s180-cpu-fp32-r1",
+            "main-vit-b32-s180-cpu-fp32-r2",
+            "main-vit-b32-s180-cpu-fp32-r3"
+          ]
+        },
+        "ratio": 2.9775637336203924,
+        "same_round": true
+      }
+    },
+    {
+      "id": "vit-64",
+      "rerun": {
+        "mali": {
+          "median": 457.2062005929139,
+          "round": "Issue 2",
+          "config": "mixed",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue2-vit-b64-s125-sampler_off-p1i1",
+            "issue2-vit-b64-s125-sampler_off-p1i4",
+            "issue2-vit-b64-s125-sampler_off-p2i1",
+            "issue2-vit-b64-s125-sampler_off-p2i4",
+            "issue2-vit-b64-s125-sampler_off-p3i1",
+            "issue2-vit-b64-s125-sampler_off-p3i4",
+            "issue2-vit-b64-s125-sampler_off-p4i1",
+            "issue2-vit-b64-s125-sampler_off-p4i4",
+            "issue2-vit-b64-s125-sampler_off-p5i1",
+            "issue2-vit-b64-s125-sampler_off-p5i4"
+          ]
+        },
+        "cpu": {
+          "median": 142.68174151958843,
+          "round": "Issue 1",
+          "config": "mixed, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue1-vit-b64-cpu-mixed-pin-2big-r1",
+            "issue1-vit-b64-cpu-mixed-pin-2big-r2",
+            "issue1-vit-b64-cpu-mixed-pin-2big-r3"
+          ]
+        },
+        "ratio": 3.204377769177601,
+        "same_round": false
+      },
+      "first": {
+        "mali": {
+          "median": 459.66554780510137,
+          "round": "Issue 2",
+          "config": "mixed",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue2-vit-b64-s125-sampler_off-p1i1",
+            "issue2-vit-b64-s125-sampler_off-p1i4",
+            "issue2-vit-b64-s125-sampler_off-p2i1",
+            "issue2-vit-b64-s125-sampler_off-p2i4",
+            "issue2-vit-b64-s125-sampler_off-p3i1",
+            "issue2-vit-b64-s125-sampler_off-p3i4",
+            "issue2-vit-b64-s125-sampler_off-p4i1",
+            "issue2-vit-b64-s125-sampler_off-p4i4",
+            "issue2-vit-b64-s125-sampler_off-p5i1",
+            "issue2-vit-b64-s125-sampler_off-p5i4"
+          ]
+        },
+        "cpu": {
+          "median": 142.68174151958843,
+          "round": "Issue 1",
+          "config": "mixed, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue1-vit-b64-cpu-mixed-pin-2big-r1",
+            "issue1-vit-b64-cpu-mixed-pin-2big-r2",
+            "issue1-vit-b64-cpu-mixed-pin-2big-r3"
+          ]
+        },
+        "ratio": 3.2216143629140874,
+        "same_round": false
+      }
+    },
+    {
+      "id": "vit-128",
+      "rerun": {
+        "mali": {
+          "median": 442.80215632531366,
+          "round": "Main",
+          "config": "mixed",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b128-s55-mali-mixed-r1",
+            "main-vit-b128-s55-mali-mixed-r2",
+            "main-vit-b128-s55-mali-mixed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 148.71090007384038,
+          "round": "Issue 1",
+          "config": "mixed, pin-2big2lit",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue1-vit-b128-cpu-mixed-pin-2big2lit-r1",
+            "issue1-vit-b128-cpu-mixed-pin-2big2lit-r2",
+            "issue1-vit-b128-cpu-mixed-pin-2big2lit-r3"
+          ]
+        },
+        "ratio": 2.9776039019698373,
+        "same_round": false
+      },
+      "first": {
+        "mali": {
+          "median": 442.80215632531366,
+          "round": "Main",
+          "config": "mixed",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b128-s55-mali-mixed-r1",
+            "main-vit-b128-s55-mali-mixed-r2",
+            "main-vit-b128-s55-mali-mixed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 148.71090007384038,
+          "round": "Issue 1",
+          "config": "mixed, pin-2big2lit",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue1-vit-b128-cpu-mixed-pin-2big2lit-r1",
+            "issue1-vit-b128-cpu-mixed-pin-2big2lit-r2",
+            "issue1-vit-b128-cpu-mixed-pin-2big2lit-r3"
+          ]
+        },
+        "ratio": 2.9776039019698373,
+        "same_round": false
+      }
+    },
+    {
+      "id": "mlp-default",
+      "rerun": {
+        "mali": {
+          "median": 4698.667125366901,
+          "round": "Main",
+          "config": "mixed, default tiles",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-mlp-mali-mixed-default-r1",
+            "main-mlp-mali-mixed-default-r2",
+            "main-mlp-mali-mixed-default-r3"
+          ]
+        },
+        "cpu": {
+          "median": 9016.288324456256,
+          "round": "Issue 1",
+          "config": "fp32, default",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue1-mlp-cpu-fp32-default-r1",
+            "issue1-mlp-cpu-fp32-default-r2",
+            "issue1-mlp-cpu-fp32-default-r3"
+          ]
+        },
+        "ratio": 0.5211309749957739,
+        "same_round": false
+      },
+      "first": {
+        "mali": {
+          "median": 4698.667125366901,
+          "round": "Main",
+          "config": "mixed, default tiles",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-mlp-mali-mixed-default-r1",
+            "main-mlp-mali-mixed-default-r2",
+            "main-mlp-mali-mixed-default-r3"
+          ]
+        },
+        "cpu": {
+          "median": 9016.288324456256,
+          "round": "Issue 1",
+          "config": "fp32, default",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue1-mlp-cpu-fp32-default-r1",
+            "issue1-mlp-cpu-fp32-default-r2",
+            "issue1-mlp-cpu-fp32-default-r3"
+          ]
+        },
+        "ratio": 0.5211309749957739,
+        "same_round": false
+      }
+    },
+    {
+      "id": "mlp-packed",
+      "rerun": {
+        "mali": {
+          "median": 10232.292737875041,
+          "round": "Issue 1",
+          "config": "mixed, packed + tuned",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "issue1-ref-mlp-packed-r1",
+            "issue1-ref-mlp-packed-r2",
+            "issue1-ref-mlp-packed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 9016.288324456256,
+          "round": "Issue 1",
+          "config": "fp32, default",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue1-mlp-cpu-fp32-default-r1",
+            "issue1-mlp-cpu-fp32-default-r2",
+            "issue1-mlp-cpu-fp32-default-r3"
+          ]
+        },
+        "ratio": 1.134867516394793,
+        "same_round": true
+      },
+      "first": {
+        "mali": {
+          "median": 10232.292737875041,
+          "round": "Issue 1",
+          "config": "mixed, packed + tuned",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "issue1-ref-mlp-packed-r1",
+            "issue1-ref-mlp-packed-r2",
+            "issue1-ref-mlp-packed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 9016.288324456256,
+          "round": "Issue 1",
+          "config": "fp32, default",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue1-mlp-cpu-fp32-default-r1",
+            "issue1-mlp-cpu-fp32-default-r2",
+            "issue1-mlp-cpu-fp32-default-r3"
+          ]
+        },
+        "ratio": 1.134867516394793,
+        "same_round": true
+      }
+    },
+    {
+      "id": "resnet-native",
+      "rerun": {
+        "mali": null,
+        "cpu": {
+          "median": 209.6027061240902,
+          "round": "Issue 1",
+          "config": "fp32, default",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue1-resnet-b16-cpu-fp32-default-r1",
+            "issue1-resnet-b16-cpu-fp32-default-r2",
+            "issue1-resnet-b16-cpu-fp32-default-r3"
+          ]
+        },
+        "ratio": null,
+        "same_round": null
+      },
+      "first": {
+        "mali": null,
+        "cpu": {
+          "median": 209.6027061240902,
+          "round": "Issue 1",
+          "config": "fp32, default",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue1-resnet-b16-cpu-fp32-default-r1",
+            "issue1-resnet-b16-cpu-fp32-default-r2",
+            "issue1-resnet-b16-cpu-fp32-default-r3"
+          ]
+        },
+        "ratio": null,
+        "same_round": null
+      }
+    },
+    {
+      "id": "resnet-pad4",
+      "rerun": {
+        "mali": {
+          "median": 162.1152977633323,
+          "round": "Issue 1",
+          "config": "fp32, im2col-pad4",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "issue1-ref-resnet-pad4-r1",
+            "issue1-ref-resnet-pad4-r2",
+            "issue1-ref-resnet-pad4-r3"
+          ]
+        },
+        "cpu": {
+          "median": 209.6027061240902,
+          "round": "Issue 1",
+          "config": "fp32, default",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue1-resnet-b16-cpu-fp32-default-r1",
+            "issue1-resnet-b16-cpu-fp32-default-r2",
+            "issue1-resnet-b16-cpu-fp32-default-r3"
+          ]
+        },
+        "ratio": 0.7734408622919013,
+        "same_round": true
+      },
+      "first": {
+        "mali": {
+          "median": 163.1232898034065,
+          "round": "Issue 1",
+          "config": "fp32, im2col-pad4",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "issue1-ref-resnet-pad4-r1",
+            "issue1-ref-resnet-pad4-r2",
+            "issue1-ref-resnet-pad4-r3"
+          ]
+        },
+        "cpu": {
+          "median": 209.6027061240902,
+          "round": "Issue 1",
+          "config": "fp32, default",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "issue1-resnet-b16-cpu-fp32-default-r1",
+            "issue1-resnet-b16-cpu-fp32-default-r2",
+            "issue1-resnet-b16-cpu-fp32-default-r3"
+          ]
+        },
+        "ratio": 0.7782499225312163,
+        "same_round": true
+      }
+    }
+  ],
+  "main_only_sensitivity": {
+    "32": {
+      "rerun": {
+        "mali": {
+          "median": 401.62992879949235,
+          "round": "Main",
+          "config": "mixed",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b32-s180-mali-mixed-r1",
+            "main-vit-b32-s180-mali-mixed-r2",
+            "main-vit-b32-s180-mali-mixed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 155.02509239957683,
+          "round": "Main",
+          "config": "mixed, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b32-s180-cpu-mixed-r1",
+            "main-vit-b32-s180-cpu-mixed-r2",
+            "main-vit-b32-s180-cpu-mixed-r3"
+          ]
+        },
+        "ratio": 2.590741425035194,
+        "same_round": true
+      },
+      "first": {
+        "mali": {
+          "median": 401.62992879949235,
+          "round": "Main",
+          "config": "mixed",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b32-s180-mali-mixed-r1",
+            "main-vit-b32-s180-mali-mixed-r2",
+            "main-vit-b32-s180-mali-mixed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 134.88541798940915,
+          "round": "Main",
+          "config": "fp32, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b32-s180-cpu-fp32-r1",
+            "main-vit-b32-s180-cpu-fp32-r2",
+            "main-vit-b32-s180-cpu-fp32-r3"
+          ]
+        },
+        "ratio": 2.9775637336203924,
+        "same_round": true
+      }
+    },
+    "64": {
+      "rerun": {
+        "mali": {
+          "median": 480.1162686036894,
+          "round": "Main",
+          "config": "mixed",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b64-s125-mali-mixed-r1",
+            "main-vit-b64-s125-mali-mixed-r2",
+            "main-vit-b64-s125-mali-mixed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 161.30778223570744,
+          "round": "Main",
+          "config": "mixed, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b64-s125-cpu-mixed-r1",
+            "main-vit-b64-s125-cpu-mixed-r2",
+            "main-vit-b64-s125-cpu-mixed-r3"
+          ]
+        },
+        "ratio": 2.976398670599352,
+        "same_round": true
+      },
+      "first": {
+        "mali": {
+          "median": 480.1162686036894,
+          "round": "Main",
+          "config": "mixed",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b64-s125-mali-mixed-r1",
+            "main-vit-b64-s125-mali-mixed-r2",
+            "main-vit-b64-s125-mali-mixed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 161.30778223570744,
+          "round": "Main",
+          "config": "mixed, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b64-s125-cpu-mixed-r1",
+            "main-vit-b64-s125-cpu-mixed-r2",
+            "main-vit-b64-s125-cpu-mixed-r3"
+          ]
+        },
+        "ratio": 2.976398670599352,
+        "same_round": true
+      }
+    },
+    "128": {
+      "rerun": {
+        "mali": {
+          "median": 442.80215632531366,
+          "round": "Main",
+          "config": "mixed",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b128-s55-mali-mixed-r1",
+            "main-vit-b128-s55-mali-mixed-r2",
+            "main-vit-b128-s55-mali-mixed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 153.44238843244705,
+          "round": "Main",
+          "config": "mixed, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b128-s55-cpu-mixed-r1",
+            "main-vit-b128-s55-cpu-mixed-r2",
+            "main-vit-b128-s55-cpu-mixed-r3"
+          ]
+        },
+        "ratio": 2.8857876943192733,
+        "same_round": true
+      },
+      "first": {
+        "mali": {
+          "median": 442.80215632531366,
+          "round": "Main",
+          "config": "mixed",
+          "sampler_enabled": true,
+          "trial_labels": [
+            "main-vit-b128-s55-mali-mixed-r1",
+            "main-vit-b128-s55-mali-mixed-r2",
+            "main-vit-b128-s55-mali-mixed-r3"
+          ]
+        },
+        "cpu": {
+          "median": 137.03547956971718,
+          "round": "Main",
+          "config": "fp32, pin-2big",
+          "sampler_enabled": false,
+          "trial_labels": [
+            "main-vit-b128-s55-cpu-fp32-r1",
+            "main-vit-b128-s55-cpu-fp32-r2",
+            "main-vit-b128-s55-cpu-fp32-r3"
+          ]
+        },
+        "ratio": 3.2312957032418517,
+        "same_round": true
+      }
+    }
+  },
+  "main_residual_anomalies": [
+    {
+      "label": "main-vit-b2-s700-mali-mixed-r1",
+      "mean": 5.351965673199582,
+      "peak": 6.091370558375634,
+      "rerun_rate": 63.48346725481921,
+      "first_rate": 63.49918430215846,
+      "unit": "img/s"
+    },
+    {
+      "label": "main-vit-b2-s700-mali-mixed-r2",
+      "mean": 6.032072133767049,
+      "peak": 7.196969696969697,
+      "rerun_rate": 62.832502173792406,
+      "first_rate": 62.36091652028802,
+      "unit": "img/s"
+    },
+    {
+      "label": "main-vit-b2-s700-mali-mixed-r3",
+      "mean": 7.10163702744082,
+      "peak": 20.025839793281655,
+      "rerun_rate": 64.48263760020943,
+      "first_rate": 62.585072495351405,
+      "unit": "img/s"
+    },
+    {
+      "label": "main-vit-b8-s315-cpu-mixed-r3",
+      "mean": 15.745393634840871,
+      "peak": 18.853503184713375,
+      "rerun_rate": 133.002109356099,
+      "first_rate": 148.23517270457393,
+      "unit": "img/s"
+    },
+    {
+      "label": "main-mlp-cpu-mixed-r3",
+      "mean": 2.6203236562330883,
+      "peak": 36.37515842839037,
+      "rerun_rate": 5465.909747726195,
+      "first_rate": 4985.061762535663,
+      "unit": "pairs/s"
+    }
+  ],
+  "main_retries": 19,
+  "main_trials": 102,
+  "main_only_b128_mixed_cpu": {
+    "rerun": 153.44238843244705,
+    "first": 132.7704038348205
+  },
+  "b64_off_vs_main_cpu": 2.8343716233407226
+}

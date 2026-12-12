@@ -1,0 +1,270 @@
+{
+  "returncode": 1,
+  "thermal_before": {
+    "status": 0,
+    "celsius": {
+      "CPU": 31.574,
+      "GPU": 31.574,
+      "BATTERY": 27.9,
+      "SKIN": 30.694,
+      "POWER_AMPLIFIER": 30.64,
+      "NPU": 31.574
+    }
+  },
+  "battery_before": {
+    "usb_powered": true,
+    "ac_powered": false,
+    "wireless_powered": false,
+    "status": 5,
+    "health": 2,
+    "level": 100,
+    "voltage_mv": 4378,
+    "temperature_tenths_c": 279,
+    "charge_counter_uah": 957000
+  },
+  "bg_before": {
+    "loadavg": "14.77 15.47 15.61 1/5079 2137",
+    "proc_stat_cpu_pct": 5.147058823529412,
+    "proc_stat_busy_jiffies": 42,
+    "proc_stat_total_jiffies": 816,
+    "top_10_other_processes": [
+      {
+        "pid": 15852,
+        "user": "root",
+        "cpu_pct_single_core": 3.4,
+        "mem_pct": 0.0,
+        "time": "0:16.06",
+        "args": "[kworker/u33:2-ufs_clk_gating_0]"
+      },
+      {
+        "pid": 15,
+        "user": "root",
+        "cpu_pct_single_core": 3.4,
+        "mem_pct": 0.0,
+        "time": "8:23.18",
+        "args": "[rcu_preempt]"
+      },
+      {
+        "pid": 14,
+        "user": "root",
+        "cpu_pct_single_core": 3.4,
+        "mem_pct": 0.0,
+        "time": "2:20.46",
+        "args": "[ksoftirqd/0]"
+      },
+      {
+        "pid": 2125,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/6:0-events_freezable_power_]"
+      },
+      {
+        "pid": 1268,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/0:3]"
+      },
+      {
+        "pid": 1176,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.32",
+        "args": "[kworker/u32:1-adb]"
+      },
+      {
+        "pid": 1175,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/3:2]"
+      },
+      {
+        "pid": 322,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/5:0-mm_percpu_wq]"
+      },
+      {
+        "pid": 32717,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.16",
+        "args": "[kworker/6:1-events_freezable_power_]"
+      },
+      {
+        "pid": 32692,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/4:1]"
+      }
+    ]
+  },
+  "screen_before": {
+    "mScreenState": "OFF",
+    "mState": "OFF"
+  },
+  "thermal_after": {
+    "status": 0,
+    "celsius": {
+      "CPU": 33.668,
+      "GPU": 33.668,
+      "BATTERY": 27.9,
+      "SKIN": 30.694,
+      "POWER_AMPLIFIER": 30.64,
+      "NPU": 33.668
+    }
+  },
+  "battery_after": {
+    "usb_powered": true,
+    "ac_powered": false,
+    "wireless_powered": false,
+    "status": 5,
+    "health": 2,
+    "level": 100,
+    "voltage_mv": 4378,
+    "temperature_tenths_c": 279,
+    "charge_counter_uah": 957000
+  },
+  "bg_after": {
+    "loadavg": "14.95 15.50 15.62 1/5080 2236",
+    "proc_stat_cpu_pct": 4.975728155339806,
+    "proc_stat_busy_jiffies": 41,
+    "proc_stat_total_jiffies": 824,
+    "top_10_other_processes": [
+      {
+        "pid": 494,
+        "user": "root",
+        "cpu_pct_single_core": 3.4,
+        "mem_pct": 0.0,
+        "time": "5:08.58",
+        "args": "[ipi_cpu_dvfs_rt]"
+      },
+      {
+        "pid": 31,
+        "user": "root",
+        "cpu_pct_single_core": 3.4,
+        "mem_pct": 0.0,
+        "time": "0:38.91",
+        "args": "[ksoftirqd/2]"
+      },
+      {
+        "pid": 2201,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.02",
+        "args": "[kworker/u33:1-kbase_pm_poweroff_wait]"
+      },
+      {
+        "pid": 2125,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/6:0-events]"
+      },
+      {
+        "pid": 1268,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/0:3]"
+      },
+      {
+        "pid": 1176,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.33",
+        "args": "[kworker/u32:1-adb]"
+      },
+      {
+        "pid": 1175,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/3:2]"
+      },
+      {
+        "pid": 322,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/5:0-mm_percpu_wq]"
+      },
+      {
+        "pid": 32717,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.16",
+        "args": "[kworker/6:1-events_freezable_power_]"
+      },
+      {
+        "pid": 32692,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/4:1]"
+      }
+    ]
+  },
+  "log_file": "raw\\resnet-b16-mali-fp32-oob-native.log",
+  "error_tail": [
+    "  %597 = \"arith.addf\"(%arg506, %596) <{fastmath = #arith.fastmath<none>}> : (f32, f32) -> f32",
+    "  \"linalg.yield\"(%597) : (f32) -> ()",
+    "}) : (tensor<16x34x34x3xf32>, tensor<3x3x3x16xf32>, tensor<16x32x32x16xf32>) -> tensor<16x32x32x16xf32>",
+    "    y = jax.lax.conv_general_dilated(",
+    "       ^",
+    "Traceback (most recent call last):",
+    "  File \"/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py\", line 361, in <module>",
+    "    main()",
+    "  File \"/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py\", line 357, in main",
+    "    run(args)",
+    "  File \"/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py\", line 198, in run",
+    "    train, train_compile = compile_function(",
+    "                           ^^^^^^^^^^^^^^^^^",
+    "  File \"/data/local/tmp/jax-mali-vision-run.6d4iIJ/campaign-c/campaign_vision_trial.py\", line 135, in compile_function",
+    "    compiled = lowered.compile()",
+    "               ^^^^^^^^^^^^^^^^^",
+    "  File \"/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/stages.py\", line 601, in compile",
+    "    self._lowering.compile(**kw),  # pytype: disable=wrong-keyword-args",
+    "    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/interpreters/pxla.py\", line 2467, in compile",
+    "    executable = UnloadedMeshExecutable.from_hlo(",
+    "                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/interpreters/pxla.py\", line 3009, in from_hlo",
+    "    xla_executable = _cached_compilation(",
+    "                     ^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/interpreters/pxla.py\", line 2800, in _cached_compilation",
+    "    xla_executable = compiler.compile_or_get_cached(",
+    "                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/compiler.py\", line 401, in compile_or_get_cached",
+    "    return backend_compile(",
+    "           ^^^^^^^^^^^^^^^^",
+    "  File \"/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/profiler.py\", line 354, in wrapper",
+    "    return func(*args, **kwargs)",
+    "           ^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/compiler.py\", line 342, in backend_compile",
+    "    raise e",
+    "  File \"/data/local/tmp/jax-mali-vision-run.6d4iIJ/site-packages/jax/_src/compiler.py\", line 335, in backend_compile",
+    "    return backend.compile(",
+    "           ^^^^^^^^^^^^^^^^",
+    "jaxlib._jax.XlaRuntimeError: INVALID_ARGUMENT: IREE could not compile the StableHLO program (see compiler stderr)"
+  ]
+}

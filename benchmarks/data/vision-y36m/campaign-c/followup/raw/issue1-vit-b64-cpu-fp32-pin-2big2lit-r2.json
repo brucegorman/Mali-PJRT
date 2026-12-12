@@ -1,0 +1,1015 @@
+{
+  "jax_version": "0.6.1",
+  "device": "cpu",
+  "model": "tiny-vit",
+  "platform": "cpu",
+  "precision": "fp32",
+  "batch": 64,
+  "steps": 125,
+  "seed": 47,
+  "learning_rate": 0.01,
+  "parameters": 106112,
+  "standard_conv": null,
+  "vit_pack_dx": false,
+  "sched_getaffinity": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "sampler_enabled": false,
+  "bg_monitor_enabled": true,
+  "bg_during": {
+    "sample_count": 60,
+    "interval_count": 59,
+    "pids_subtracted": [
+      6376
+    ],
+    "sys_cpu_mean_pct": 26.625687479780005,
+    "own_cpu_mean_pct": 24.943384018117115,
+    "bg_cpu_mean_pct": 1.6823034616628922,
+    "bg_cpu_raw_mean_pct": 1.6823034616628922,
+    "bg_cpu_max_pct_ge250ms": 3.4005037783375314,
+    "bg_cpu_max_pct_all": 4.054054054054054,
+    "series": [
+      {
+        "dt_s": 1.025508306978736,
+        "d_sys_total": 812,
+        "d_sys_busy": 211,
+        "d_own": 201,
+        "d_bg_raw": 10,
+        "sys_cpu_pct": 25.985221674876847,
+        "own_cpu_pct": 24.753694581280786,
+        "bg_cpu_pct": 1.2315270935960592
+      },
+      {
+        "dt_s": 1.0028571540024132,
+        "d_sys_total": 794,
+        "d_sys_busy": 217,
+        "d_own": 199,
+        "d_bg_raw": 18,
+        "sys_cpu_pct": 27.329974811083122,
+        "own_cpu_pct": 25.062972292191436,
+        "bg_cpu_pct": 2.2670025188916876
+      },
+      {
+        "dt_s": 1.0020664620096795,
+        "d_sys_total": 796,
+        "d_sys_busy": 210,
+        "d_own": 199,
+        "d_bg_raw": 11,
+        "sys_cpu_pct": 26.381909547738694,
+        "own_cpu_pct": 25.0,
+        "bg_cpu_pct": 1.3819095477386936
+      },
+      {
+        "dt_s": 1.0016815380076878,
+        "d_sys_total": 796,
+        "d_sys_busy": 208,
+        "d_own": 195,
+        "d_bg_raw": 13,
+        "sys_cpu_pct": 26.13065326633166,
+        "own_cpu_pct": 24.497487437185928,
+        "bg_cpu_pct": 1.6331658291457287
+      },
+      {
+        "dt_s": 1.0029693079995923,
+        "d_sys_total": 795,
+        "d_sys_busy": 208,
+        "d_own": 198,
+        "d_bg_raw": 10,
+        "sys_cpu_pct": 26.163522012578618,
+        "own_cpu_pct": 24.90566037735849,
+        "bg_cpu_pct": 1.2578616352201257
+      },
+      {
+        "dt_s": 1.0055002309964038,
+        "d_sys_total": 800,
+        "d_sys_busy": 212,
+        "d_own": 199,
+        "d_bg_raw": 13,
+        "sys_cpu_pct": 26.5,
+        "own_cpu_pct": 24.875,
+        "bg_cpu_pct": 1.625
+      },
+      {
+        "dt_s": 1.010281230963301,
+        "d_sys_total": 796,
+        "d_sys_busy": 213,
+        "d_own": 203,
+        "d_bg_raw": 10,
+        "sys_cpu_pct": 26.758793969849247,
+        "own_cpu_pct": 25.502512562814072,
+        "bg_cpu_pct": 1.256281407035176
+      },
+      {
+        "dt_s": 1.0018544610356912,
+        "d_sys_total": 799,
+        "d_sys_busy": 214,
+        "d_own": 198,
+        "d_bg_raw": 16,
+        "sys_cpu_pct": 26.783479349186482,
+        "own_cpu_pct": 24.780976220275345,
+        "bg_cpu_pct": 2.002503128911139
+      },
+      {
+        "dt_s": 1.0050876929890364,
+        "d_sys_total": 801,
+        "d_sys_busy": 213,
+        "d_own": 198,
+        "d_bg_raw": 15,
+        "sys_cpu_pct": 26.591760299625467,
+        "own_cpu_pct": 24.719101123595507,
+        "bg_cpu_pct": 1.8726591760299625
+      },
+      {
+        "dt_s": 1.002014537982177,
+        "d_sys_total": 799,
+        "d_sys_busy": 219,
+        "d_own": 198,
+        "d_bg_raw": 21,
+        "sys_cpu_pct": 27.409261576971215,
+        "own_cpu_pct": 24.780976220275345,
+        "bg_cpu_pct": 2.6282853566958697
+      },
+      {
+        "dt_s": 1.004561846028082,
+        "d_sys_total": 798,
+        "d_sys_busy": 213,
+        "d_own": 196,
+        "d_bg_raw": 17,
+        "sys_cpu_pct": 26.69172932330827,
+        "own_cpu_pct": 24.56140350877193,
+        "bg_cpu_pct": 2.130325814536341
+      },
+      {
+        "dt_s": 1.002990692970343,
+        "d_sys_total": 793,
+        "d_sys_busy": 215,
+        "d_own": 202,
+        "d_bg_raw": 13,
+        "sys_cpu_pct": 27.112232030264817,
+        "own_cpu_pct": 25.472887767969734,
+        "bg_cpu_pct": 1.639344262295082
+      },
+      {
+        "dt_s": 1.003069308004342,
+        "d_sys_total": 793,
+        "d_sys_busy": 203,
+        "d_own": 195,
+        "d_bg_raw": 8,
+        "sys_cpu_pct": 25.598991172761664,
+        "own_cpu_pct": 24.59016393442623,
+        "bg_cpu_pct": 1.008827238335435
+      },
+      {
+        "dt_s": 1.0024270770372823,
+        "d_sys_total": 794,
+        "d_sys_busy": 209,
+        "d_own": 202,
+        "d_bg_raw": 7,
+        "sys_cpu_pct": 26.32241813602015,
+        "own_cpu_pct": 25.44080604534005,
+        "bg_cpu_pct": 0.8816120906801007
+      },
+      {
+        "dt_s": 1.0026780769694597,
+        "d_sys_total": 793,
+        "d_sys_busy": 206,
+        "d_own": 198,
+        "d_bg_raw": 8,
+        "sys_cpu_pct": 25.97730138713745,
+        "own_cpu_pct": 24.968474148802017,
+        "bg_cpu_pct": 1.008827238335435
+      },
+      {
+        "dt_s": 1.0049942299956456,
+        "d_sys_total": 800,
+        "d_sys_busy": 212,
+        "d_own": 198,
+        "d_bg_raw": 14,
+        "sys_cpu_pct": 26.5,
+        "own_cpu_pct": 24.75,
+        "bg_cpu_pct": 1.75
+      },
+      {
+        "dt_s": 1.0051393079920672,
+        "d_sys_total": 796,
+        "d_sys_busy": 208,
+        "d_own": 200,
+        "d_bg_raw": 8,
+        "sys_cpu_pct": 26.13065326633166,
+        "own_cpu_pct": 25.12562814070352,
+        "bg_cpu_pct": 1.0050251256281406
+      },
+      {
+        "dt_s": 1.0057585390168242,
+        "d_sys_total": 797,
+        "d_sys_busy": 209,
+        "d_own": 198,
+        "d_bg_raw": 11,
+        "sys_cpu_pct": 26.223337515683813,
+        "own_cpu_pct": 24.843161856963615,
+        "bg_cpu_pct": 1.3801756587202008
+      },
+      {
+        "dt_s": 1.0050353839760646,
+        "d_sys_total": 800,
+        "d_sys_busy": 215,
+        "d_own": 201,
+        "d_bg_raw": 14,
+        "sys_cpu_pct": 26.875,
+        "own_cpu_pct": 25.125,
+        "bg_cpu_pct": 1.75
+      },
+      {
+        "dt_s": 1.0029500770033337,
+        "d_sys_total": 796,
+        "d_sys_busy": 218,
+        "d_own": 200,
+        "d_bg_raw": 18,
+        "sys_cpu_pct": 27.386934673366834,
+        "own_cpu_pct": 25.12562814070352,
+        "bg_cpu_pct": 2.2613065326633164
+      },
+      {
+        "dt_s": 1.003150231030304,
+        "d_sys_total": 797,
+        "d_sys_busy": 223,
+        "d_own": 197,
+        "d_bg_raw": 26,
+        "sys_cpu_pct": 27.979924717691343,
+        "own_cpu_pct": 24.717691342534504,
+        "bg_cpu_pct": 3.262233375156838
+      },
+      {
+        "dt_s": 1.0031547690159641,
+        "d_sys_total": 794,
+        "d_sys_busy": 227,
+        "d_own": 200,
+        "d_bg_raw": 27,
+        "sys_cpu_pct": 28.589420654911837,
+        "own_cpu_pct": 25.188916876574307,
+        "bg_cpu_pct": 3.4005037783375314
+      },
+      {
+        "dt_s": 1.002557846950367,
+        "d_sys_total": 794,
+        "d_sys_busy": 206,
+        "d_own": 197,
+        "d_bg_raw": 9,
+        "sys_cpu_pct": 25.944584382871536,
+        "own_cpu_pct": 24.811083123425693,
+        "bg_cpu_pct": 1.1335012594458438
+      },
+      {
+        "dt_s": 1.003921461000573,
+        "d_sys_total": 793,
+        "d_sys_busy": 206,
+        "d_own": 199,
+        "d_bg_raw": 7,
+        "sys_cpu_pct": 25.97730138713745,
+        "own_cpu_pct": 25.094577553593947,
+        "bg_cpu_pct": 0.8827238335435057
+      },
+      {
+        "dt_s": 1.0039895390509628,
+        "d_sys_total": 797,
+        "d_sys_busy": 220,
+        "d_own": 207,
+        "d_bg_raw": 13,
+        "sys_cpu_pct": 27.603513174404014,
+        "own_cpu_pct": 25.972396486825595,
+        "bg_cpu_pct": 1.631116687578419
+      },
+      {
+        "dt_s": 1.004527999961283,
+        "d_sys_total": 792,
+        "d_sys_busy": 204,
+        "d_own": 199,
+        "d_bg_raw": 5,
+        "sys_cpu_pct": 25.757575757575758,
+        "own_cpu_pct": 25.126262626262626,
+        "bg_cpu_pct": 0.6313131313131313
+      },
+      {
+        "dt_s": 1.003713615005836,
+        "d_sys_total": 802,
+        "d_sys_busy": 211,
+        "d_own": 196,
+        "d_bg_raw": 15,
+        "sys_cpu_pct": 26.30922693266833,
+        "own_cpu_pct": 24.438902743142144,
+        "bg_cpu_pct": 1.8703241895261846
+      },
+      {
+        "dt_s": 1.0037454619887285,
+        "d_sys_total": 797,
+        "d_sys_busy": 206,
+        "d_own": 194,
+        "d_bg_raw": 12,
+        "sys_cpu_pct": 25.846925972396487,
+        "own_cpu_pct": 24.341279799247175,
+        "bg_cpu_pct": 1.5056461731493098
+      },
+      {
+        "dt_s": 1.0027733080205508,
+        "d_sys_total": 795,
+        "d_sys_busy": 211,
+        "d_own": 201,
+        "d_bg_raw": 10,
+        "sys_cpu_pct": 26.540880503144653,
+        "own_cpu_pct": 25.28301886792453,
+        "bg_cpu_pct": 1.2578616352201257
+      },
+      {
+        "dt_s": 1.0056212299969047,
+        "d_sys_total": 800,
+        "d_sys_busy": 220,
+        "d_own": 201,
+        "d_bg_raw": 19,
+        "sys_cpu_pct": 27.5,
+        "own_cpu_pct": 25.125,
+        "bg_cpu_pct": 2.375
+      },
+      {
+        "dt_s": 1.0024418469984084,
+        "d_sys_total": 797,
+        "d_sys_busy": 220,
+        "d_own": 202,
+        "d_bg_raw": 18,
+        "sys_cpu_pct": 27.603513174404014,
+        "own_cpu_pct": 25.34504391468005,
+        "bg_cpu_pct": 2.258469259723965
+      },
+      {
+        "dt_s": 1.0036701540229842,
+        "d_sys_total": 798,
+        "d_sys_busy": 210,
+        "d_own": 198,
+        "d_bg_raw": 12,
+        "sys_cpu_pct": 26.31578947368421,
+        "own_cpu_pct": 24.81203007518797,
+        "bg_cpu_pct": 1.5037593984962405
+      },
+      {
+        "dt_s": 1.00475592300063,
+        "d_sys_total": 801,
+        "d_sys_busy": 216,
+        "d_own": 201,
+        "d_bg_raw": 15,
+        "sys_cpu_pct": 26.96629213483146,
+        "own_cpu_pct": 25.093632958801496,
+        "bg_cpu_pct": 1.8726591760299625
+      },
+      {
+        "dt_s": 1.0040369229973294,
+        "d_sys_total": 797,
+        "d_sys_busy": 203,
+        "d_own": 194,
+        "d_bg_raw": 9,
+        "sys_cpu_pct": 25.47051442910916,
+        "own_cpu_pct": 24.341279799247175,
+        "bg_cpu_pct": 1.1292346298619824
+      },
+      {
+        "dt_s": 1.0037957690074109,
+        "d_sys_total": 797,
+        "d_sys_busy": 213,
+        "d_own": 192,
+        "d_bg_raw": 21,
+        "sys_cpu_pct": 26.725219573400253,
+        "own_cpu_pct": 24.090338770388957,
+        "bg_cpu_pct": 2.6348808030112925
+      },
+      {
+        "dt_s": 1.0037048459635116,
+        "d_sys_total": 793,
+        "d_sys_busy": 205,
+        "d_own": 199,
+        "d_bg_raw": 6,
+        "sys_cpu_pct": 25.851197982345525,
+        "own_cpu_pct": 25.094577553593947,
+        "bg_cpu_pct": 0.7566204287515763
+      },
+      {
+        "dt_s": 1.0051105390302837,
+        "d_sys_total": 793,
+        "d_sys_busy": 213,
+        "d_own": 202,
+        "d_bg_raw": 11,
+        "sys_cpu_pct": 26.86002522068096,
+        "own_cpu_pct": 25.472887767969734,
+        "bg_cpu_pct": 1.3871374527112232
+      },
+      {
+        "dt_s": 1.0035762309562415,
+        "d_sys_total": 798,
+        "d_sys_busy": 215,
+        "d_own": 204,
+        "d_bg_raw": 11,
+        "sys_cpu_pct": 26.94235588972431,
+        "own_cpu_pct": 25.56390977443609,
+        "bg_cpu_pct": 1.3784461152882206
+      },
+      {
+        "dt_s": 1.0034738460090011,
+        "d_sys_total": 797,
+        "d_sys_busy": 210,
+        "d_own": 198,
+        "d_bg_raw": 12,
+        "sys_cpu_pct": 26.348808030112924,
+        "own_cpu_pct": 24.843161856963615,
+        "bg_cpu_pct": 1.5056461731493098
+      },
+      {
+        "dt_s": 1.004115461022593,
+        "d_sys_total": 791,
+        "d_sys_busy": 205,
+        "d_own": 196,
+        "d_bg_raw": 9,
+        "sys_cpu_pct": 25.9165613147914,
+        "own_cpu_pct": 24.778761061946902,
+        "bg_cpu_pct": 1.1378002528445006
+      },
+      {
+        "dt_s": 1.0037430769880302,
+        "d_sys_total": 794,
+        "d_sys_busy": 212,
+        "d_own": 197,
+        "d_bg_raw": 15,
+        "sys_cpu_pct": 26.700251889168765,
+        "own_cpu_pct": 24.811083123425693,
+        "bg_cpu_pct": 1.8891687657430731
+      },
+      {
+        "dt_s": 1.0024297700147144,
+        "d_sys_total": 793,
+        "d_sys_busy": 208,
+        "d_own": 199,
+        "d_bg_raw": 9,
+        "sys_cpu_pct": 26.229508196721312,
+        "own_cpu_pct": 25.094577553593947,
+        "bg_cpu_pct": 1.1349306431273645
+      },
+      {
+        "dt_s": 1.0025603069807403,
+        "d_sys_total": 794,
+        "d_sys_busy": 204,
+        "d_own": 196,
+        "d_bg_raw": 8,
+        "sys_cpu_pct": 25.692695214105793,
+        "own_cpu_pct": 24.68513853904282,
+        "bg_cpu_pct": 1.0075566750629723
+      },
+      {
+        "dt_s": 1.005591462017037,
+        "d_sys_total": 795,
+        "d_sys_busy": 207,
+        "d_own": 199,
+        "d_bg_raw": 8,
+        "sys_cpu_pct": 26.037735849056602,
+        "own_cpu_pct": 25.031446540880502,
+        "bg_cpu_pct": 1.0062893081761006
+      },
+      {
+        "dt_s": 1.001619076996576,
+        "d_sys_total": 794,
+        "d_sys_busy": 222,
+        "d_own": 196,
+        "d_bg_raw": 26,
+        "sys_cpu_pct": 27.95969773299748,
+        "own_cpu_pct": 24.68513853904282,
+        "bg_cpu_pct": 3.27455919395466
+      },
+      {
+        "dt_s": 1.002547077019699,
+        "d_sys_total": 792,
+        "d_sys_busy": 199,
+        "d_own": 196,
+        "d_bg_raw": 3,
+        "sys_cpu_pct": 25.126262626262626,
+        "own_cpu_pct": 24.747474747474747,
+        "bg_cpu_pct": 0.3787878787878788
+      },
+      {
+        "dt_s": 1.0047144619747996,
+        "d_sys_total": 804,
+        "d_sys_busy": 220,
+        "d_own": 200,
+        "d_bg_raw": 20,
+        "sys_cpu_pct": 27.36318407960199,
+        "own_cpu_pct": 24.875621890547265,
+        "bg_cpu_pct": 2.487562189054726
+      },
+      {
+        "dt_s": 1.0016171539900824,
+        "d_sys_total": 797,
+        "d_sys_busy": 212,
+        "d_own": 201,
+        "d_bg_raw": 11,
+        "sys_cpu_pct": 26.599749058971142,
+        "own_cpu_pct": 25.21957340025094,
+        "bg_cpu_pct": 1.3801756587202008
+      },
+      {
+        "dt_s": 1.0039796920027584,
+        "d_sys_total": 792,
+        "d_sys_busy": 211,
+        "d_own": 205,
+        "d_bg_raw": 6,
+        "sys_cpu_pct": 26.641414141414142,
+        "own_cpu_pct": 25.883838383838384,
+        "bg_cpu_pct": 0.7575757575757576
+      },
+      {
+        "dt_s": 1.005630846018903,
+        "d_sys_total": 797,
+        "d_sys_busy": 212,
+        "d_own": 194,
+        "d_bg_raw": 18,
+        "sys_cpu_pct": 26.599749058971142,
+        "own_cpu_pct": 24.341279799247175,
+        "bg_cpu_pct": 2.258469259723965
+      },
+      {
+        "dt_s": 1.0055584619985893,
+        "d_sys_total": 799,
+        "d_sys_busy": 227,
+        "d_own": 203,
+        "d_bg_raw": 24,
+        "sys_cpu_pct": 28.410513141426783,
+        "own_cpu_pct": 25.406758448060074,
+        "bg_cpu_pct": 3.0037546933667083
+      },
+      {
+        "dt_s": 1.0026623840094544,
+        "d_sys_total": 799,
+        "d_sys_busy": 219,
+        "d_own": 202,
+        "d_bg_raw": 17,
+        "sys_cpu_pct": 27.409261576971215,
+        "own_cpu_pct": 25.281602002503128,
+        "bg_cpu_pct": 2.127659574468085
+      },
+      {
+        "dt_s": 1.0037784620071761,
+        "d_sys_total": 808,
+        "d_sys_busy": 218,
+        "d_own": 197,
+        "d_bg_raw": 21,
+        "sys_cpu_pct": 26.980198019801982,
+        "own_cpu_pct": 24.38118811881188,
+        "bg_cpu_pct": 2.599009900990099
+      },
+      {
+        "dt_s": 1.003531384980306,
+        "d_sys_total": 799,
+        "d_sys_busy": 210,
+        "d_own": 198,
+        "d_bg_raw": 12,
+        "sys_cpu_pct": 26.2828535669587,
+        "own_cpu_pct": 24.780976220275345,
+        "bg_cpu_pct": 1.5018773466833542
+      },
+      {
+        "dt_s": 1.0023704610066488,
+        "d_sys_total": 793,
+        "d_sys_busy": 208,
+        "d_own": 197,
+        "d_bg_raw": 11,
+        "sys_cpu_pct": 26.229508196721312,
+        "own_cpu_pct": 24.84237074401009,
+        "bg_cpu_pct": 1.3871374527112232
+      },
+      {
+        "dt_s": 1.0044981539831497,
+        "d_sys_total": 792,
+        "d_sys_busy": 201,
+        "d_own": 197,
+        "d_bg_raw": 4,
+        "sys_cpu_pct": 25.37878787878788,
+        "own_cpu_pct": 24.873737373737374,
+        "bg_cpu_pct": 0.5050505050505051
+      },
+      {
+        "dt_s": 1.003038230992388,
+        "d_sys_total": 803,
+        "d_sys_busy": 219,
+        "d_own": 198,
+        "d_bg_raw": 21,
+        "sys_cpu_pct": 27.272727272727273,
+        "own_cpu_pct": 24.65753424657534,
+        "bg_cpu_pct": 2.61519302615193
+      },
+      {
+        "dt_s": 1.003487923007924,
+        "d_sys_total": 801,
+        "d_sys_busy": 216,
+        "d_own": 198,
+        "d_bg_raw": 18,
+        "sys_cpu_pct": 26.96629213483146,
+        "own_cpu_pct": 24.719101123595507,
+        "bg_cpu_pct": 2.247191011235955
+      },
+      {
+        "dt_s": 0.1824138460215181,
+        "d_sys_total": 148,
+        "d_sys_busy": 43,
+        "d_own": 37,
+        "d_bg_raw": 6,
+        "sys_cpu_pct": 29.054054054054053,
+        "own_cpu_pct": 25.0,
+        "bg_cpu_pct": 4.054054054054054
+      }
+    ]
+  },
+  "training_indices_sha256": "54af785f4aaa328735c2293dc026e38ce3abe9ebb866da7b6b2588b81fccc577",
+  "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+  "training_compile": {
+    "trace_and_lower_s": 0.5719565380131826,
+    "compile_and_load_s": 5.028489539050497
+  },
+  "evaluation_compile": {
+    "trace_and_lower_s": 0.18161846097791567,
+    "compile_and_load_s": 2.029539384995587
+  },
+  "train_s": 58.395170540956315,
+  "train_boot_start_s": 376573.31334189,
+  "train_boot_end_s": 376631.708528124,
+  "examples_per_s": 136.99763055557963,
+  "training_loss": [
+    2.627518653869629,
+    2.475780487060547,
+    2.4223999977111816,
+    2.3284928798675537,
+    2.3480477333068848,
+    2.1982920169830322,
+    2.0850653648376465,
+    2.327434539794922,
+    2.387479782104492,
+    2.0303478240966797,
+    2.385664939880371,
+    2.126141309738159,
+    1.9899755716323853,
+    1.9939689636230469,
+    1.955953598022461,
+    2.0017898082733154,
+    1.969375729560852,
+    2.0665135383605957,
+    2.1089181900024414,
+    2.100712776184082,
+    1.9853332042694092,
+    1.923259973526001,
+    2.063987970352173,
+    2.0924525260925293,
+    1.9014947414398193,
+    2.221587657928467,
+    1.9761102199554443,
+    1.9435397386550903,
+    2.2514259815216064,
+    2.070986747741699,
+    2.0813002586364746,
+    2.0955417156219482,
+    2.022324800491333,
+    1.9390212297439575,
+    2.016613483428955,
+    1.8967463970184326,
+    2.039337158203125,
+    1.9635145664215088,
+    1.971246600151062,
+    2.1660194396972656,
+    1.9356420040130615,
+    2.056823492050171,
+    1.9337725639343262,
+    2.142038583755493,
+    2.045271873474121,
+    1.7767316102981567,
+    1.9730629920959473,
+    1.9812922477722168,
+    1.9931833744049072,
+    1.7884455919265747,
+    2.123504638671875,
+    1.8723063468933105,
+    2.0098509788513184,
+    2.003960132598877,
+    2.0150840282440186,
+    1.9569554328918457,
+    1.9271882772445679,
+    1.9121406078338623,
+    2.245635747909546,
+    1.9241834878921509,
+    1.970107913017273,
+    1.7910802364349365,
+    1.9754889011383057,
+    1.909012794494629,
+    2.034430503845215,
+    1.8126673698425293,
+    1.9176092147827148,
+    1.8403260707855225,
+    1.7652747631072998,
+    1.8759137392044067,
+    1.9070913791656494,
+    1.8269712924957275,
+    2.0301613807678223,
+    2.028822660446167,
+    1.8340667486190796,
+    1.81913423538208,
+    1.7026190757751465,
+    2.0173492431640625,
+    1.986879825592041,
+    1.82517671585083,
+    1.9954437017440796,
+    2.0875511169433594,
+    1.8355786800384521,
+    1.884893536567688,
+    1.9565738439559937,
+    2.0064332485198975,
+    2.038137435913086,
+    1.7825558185577393,
+    1.8754470348358154,
+    2.0357565879821777,
+    1.7822189331054688,
+    1.8356841802597046,
+    1.9413853883743286,
+    1.8337724208831787,
+    2.004504680633545,
+    1.8761271238327026,
+    1.943096399307251,
+    1.958815336227417,
+    2.000744104385376,
+    1.8703477382659912,
+    1.8486573696136475,
+    2.0869669914245605,
+    1.8403329849243164,
+    1.9408197402954102,
+    1.9781208038330078,
+    1.8243916034698486,
+    1.8444857597351074,
+    1.892350435256958,
+    1.7983627319335938,
+    1.844139814376831,
+    1.9052863121032715,
+    1.7765560150146484,
+    1.9453084468841553,
+    1.9679501056671143,
+    1.8603938817977905,
+    1.9349117279052734,
+    1.733983039855957,
+    1.731024980545044,
+    1.9764093160629272,
+    2.1185355186462402,
+    1.9966323375701904,
+    1.8482000827789307,
+    1.8156853914260864,
+    1.7564167976379395,
+    1.9187341928482056
+  ],
+  "validation": {
+    "examples": 128,
+    "loss": 1.7328329011797905,
+    "correct": 44,
+    "accuracy": 0.34375
+  },
+  "at_training_end": {
+    "python_bytes": {
+      "VmHWM": 322363392,
+      "VmRSS": 298561536
+    },
+    "worker_bytes": null
+  },
+  "at_evaluation_end": {
+    "python_bytes": {
+      "VmHWM": 322363392,
+      "VmRSS": 251002880
+    },
+    "worker_bytes": null
+  },
+  "label": "issue1-vit-b64-cpu-fp32-pin-2big2lit-r2",
+  "thermal_before": {
+    "status": 0,
+    "celsius": {
+      "CPU": 34.463,
+      "GPU": 34.463,
+      "BATTERY": 29.5,
+      "SKIN": 34.339,
+      "POWER_AMPLIFIER": 34.291,
+      "NPU": 34.463
+    }
+  },
+  "battery_before": {
+    "usb_powered": true,
+    "ac_powered": false,
+    "wireless_powered": false,
+    "status": 5,
+    "health": 2,
+    "level": 100,
+    "voltage_mv": 4376,
+    "temperature_tenths_c": 295,
+    "charge_counter_uah": 948000
+  },
+  "bg_before": {
+    "loadavg": "15.47 16.04 16.11 1/5148 6366",
+    "proc_stat_cpu_pct": 6.324582338902148,
+    "proc_stat_busy_jiffies": 53,
+    "proc_stat_total_jiffies": 838,
+    "top_10_other_processes": [
+      {
+        "pid": 220,
+        "user": "root",
+        "cpu_pct_single_core": 6.8,
+        "mem_pct": 0.0,
+        "time": "15:56.80",
+        "args": "[psl_thd]"
+      },
+      {
+        "pid": 1574,
+        "user": "system",
+        "cpu_pct_single_core": 3.4,
+        "mem_pct": 7.9,
+        "time": "156:34.62",
+        "args": "system_server"
+      },
+      {
+        "pid": 253,
+        "user": "root",
+        "cpu_pct_single_core": 3.4,
+        "mem_pct": 0.0,
+        "time": "15:47.03",
+        "args": "[irq/173-(null)]"
+      },
+      {
+        "pid": 6263,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.01",
+        "args": "[kworker/u32:2-events_unbound]"
+      },
+      {
+        "pid": 6174,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.05",
+        "args": "[kworker/0:2-events]"
+      },
+      {
+        "pid": 6170,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/5:0-mm_percpu_wq]"
+      },
+      {
+        "pid": 6007,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/2:1-mm_percpu_wq]"
+      },
+      {
+        "pid": 5968,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.13",
+        "args": "[kworker/6:2-events]"
+      },
+      {
+        "pid": 5883,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/3:1-events]"
+      },
+      {
+        "pid": 5804,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.36",
+        "args": "[kworker/u32:1-events_unbound]"
+      }
+    ]
+  },
+  "screen_before": {
+    "mScreenState": "OFF",
+    "mState": "OFF"
+  },
+  "thermal_after": {
+    "status": 0,
+    "celsius": {
+      "CPU": 41.296,
+      "GPU": 41.296,
+      "BATTERY": 29.45,
+      "SKIN": 35.751,
+      "POWER_AMPLIFIER": 35.46,
+      "NPU": 41.296
+    }
+  },
+  "battery_after": {
+    "usb_powered": true,
+    "ac_powered": false,
+    "wireless_powered": false,
+    "status": 5,
+    "health": 2,
+    "level": 100,
+    "voltage_mv": 4375,
+    "temperature_tenths_c": 295,
+    "charge_counter_uah": 948000
+  },
+  "bg_after": {
+    "loadavg": "15.97 16.07 16.11 1/5149 6435",
+    "proc_stat_cpu_pct": 5.640423031727379,
+    "proc_stat_busy_jiffies": 48,
+    "proc_stat_total_jiffies": 851,
+    "top_10_other_processes": [
+      {
+        "pid": 2747,
+        "user": "system",
+        "cpu_pct_single_core": 3.3,
+        "mem_pct": 1.3,
+        "time": "20:39.34",
+        "args": "com.vivo.sps:rms"
+      },
+      {
+        "pid": 6418,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.01",
+        "args": "[kworker/6:0-events]"
+      },
+      {
+        "pid": 6263,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.06",
+        "args": "[kworker/u32:2-events_unbound]"
+      },
+      {
+        "pid": 6174,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.30",
+        "args": "[kworker/0:2-events]"
+      },
+      {
+        "pid": 6170,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/5:0-mm_percpu_wq]"
+      },
+      {
+        "pid": 6007,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/2:1-mm_percpu_wq]"
+      },
+      {
+        "pid": 5968,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.16",
+        "args": "[kworker/6:2-events_freezable_power_]"
+      },
+      {
+        "pid": 5883,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/3:1-events]"
+      },
+      {
+        "pid": 5804,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.36",
+        "args": "[kworker/u32:1-events_unbound]"
+      },
+      {
+        "pid": 5678,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.79",
+        "args": "[kworker/0:0-events]"
+      }
+    ]
+  },
+  "anomaly_attempt": 2,
+  "bg_anomaly": false
+}

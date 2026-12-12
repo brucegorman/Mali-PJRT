@@ -1,0 +1,349 @@
+{
+  "jax_version": "0.6.1",
+  "device": "Mali-G57 MC2",
+  "model": "tiny-vit",
+  "platform": "mali",
+  "precision": "fp32",
+  "batch": 2,
+  "steps": 24,
+  "seed": 47,
+  "learning_rate": 0.01,
+  "parameters": 106112,
+  "standard_conv": null,
+  "vit_pack_dx": false,
+  "sched_getaffinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "sampler_enabled": false,
+  "bg_monitor_enabled": true,
+  "bg_during": {
+    "sample_count": 2,
+    "interval_count": 1,
+    "pids_subtracted": [
+      20750,
+      20763
+    ],
+    "sys_cpu_mean_pct": 14.403973509933774,
+    "own_cpu_mean_pct": 9.437086092715232,
+    "bg_cpu_mean_pct": 4.966887417218543,
+    "bg_cpu_raw_mean_pct": 4.966887417218543,
+    "bg_cpu_max_pct_ge250ms": 4.966887417218543,
+    "bg_cpu_max_pct_all": 4.966887417218543,
+    "series": [
+      {
+        "dt_s": 0.7656886149779893,
+        "d_sys_total": 604,
+        "d_sys_busy": 87,
+        "d_own": 57,
+        "d_bg_raw": 30,
+        "sys_cpu_pct": 14.403973509933774,
+        "own_cpu_pct": 9.437086092715232,
+        "bg_cpu_pct": 4.966887417218543
+      }
+    ]
+  },
+  "training_indices_sha256": "9ff41c5ce04dc4ffe5148dd9061d32c6a9212d7a17fb40247da58d012bfba2db",
+  "validation_indices_sha256": "d5e62a29ac9baedc029ed15c5ed26132760f790f62c135629ed119a5f14bed3d",
+  "training_compile": {
+    "trace_and_lower_s": 0.5830886149778962,
+    "compile_and_load_s": 13.81377115502255
+  },
+  "evaluation_compile": {
+    "trace_and_lower_s": 0.20104700000956655,
+    "compile_and_load_s": 5.672682153992355
+  },
+  "train_s": 0.7629544619703665,
+  "train_boot_start_s": 367707.418765361,
+  "train_boot_end_s": 367708.181745361,
+  "examples_per_s": 62.91332234434765,
+  "training_loss": [
+    2.148571252822876,
+    3.3770880699157715,
+    2.0559000968933105,
+    2.046221971511841,
+    1.6316157579421997,
+    3.1651768684387207,
+    2.6691603660583496,
+    4.504446029663086,
+    4.020440578460693,
+    4.2687835693359375,
+    1.9553718566894531,
+    2.732769012451172,
+    0.41130900382995605,
+    1.8861877918243408,
+    4.948695182800293,
+    3.852376937866211,
+    2.0798251628875732,
+    4.536084175109863,
+    2.5456771850585938,
+    2.4094808101654053,
+    3.6966404914855957,
+    1.6330368518829346,
+    2.1275579929351807,
+    2.0123772621154785
+  ],
+  "validation": {
+    "examples": 128,
+    "loss": 2.385099045932293,
+    "correct": 18,
+    "accuracy": 0.140625
+  },
+  "at_training_end": {
+    "python_bytes": {
+      "VmHWM": 137031680,
+      "VmRSS": 137031680
+    },
+    "worker_bytes": {
+      "VmHWM": 74846208,
+      "VmRSS": 74579968
+    }
+  },
+  "at_evaluation_end": {
+    "python_bytes": {
+      "VmHWM": 144826368,
+      "VmRSS": 140988416
+    },
+    "worker_bytes": {
+      "VmHWM": 74846208,
+      "VmRSS": 68722688
+    }
+  },
+  "label": "check24-vit-b2-mali-fp32",
+  "iree_allocator": {
+    "device_bytes_peak": 239291172,
+    "host_bytes_peak": 1273568
+  },
+  "thermal_before": {
+    "status": 0,
+    "celsius": {
+      "CPU": 32.736,
+      "GPU": 32.736,
+      "BATTERY": 29.1,
+      "SKIN": 32.222,
+      "POWER_AMPLIFIER": 32.222,
+      "NPU": 32.736
+    }
+  },
+  "battery_before": {
+    "usb_powered": true,
+    "ac_powered": false,
+    "wireless_powered": false,
+    "status": 5,
+    "health": 2,
+    "level": 100,
+    "voltage_mv": 4377,
+    "temperature_tenths_c": 291,
+    "charge_counter_uah": 952000
+  },
+  "bg_before": {
+    "loadavg": "14.24 14.97 15.24 1/5139 20736",
+    "proc_stat_cpu_pct": 4.7440699126092385,
+    "proc_stat_busy_jiffies": 38,
+    "proc_stat_total_jiffies": 801,
+    "top_10_other_processes": [
+      {
+        "pid": 20724,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/5:0]"
+      },
+      {
+        "pid": 20697,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/2:1]"
+      },
+      {
+        "pid": 20476,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.29",
+        "args": "[kworker/u32:0-adb]"
+      },
+      {
+        "pid": 20381,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/3:2]"
+      },
+      {
+        "pid": 20303,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.13",
+        "args": "[kworker/6:1-events]"
+      },
+      {
+        "pid": 20209,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/4:1-mm_percpu_wq]"
+      },
+      {
+        "pid": 20208,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/5:2-mm_percpu_wq]"
+      },
+      {
+        "pid": 20093,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/0:2-mm_percpu_wq]"
+      },
+      {
+        "pid": 20057,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/2:2-events]"
+      },
+      {
+        "pid": 19919,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/1:2]"
+      }
+    ]
+  },
+  "screen_before": {
+    "mScreenState": "OFF",
+    "mState": "OFF"
+  },
+  "thermal_after": {
+    "status": 0,
+    "celsius": {
+      "CPU": 34.677,
+      "GPU": 34.677,
+      "BATTERY": 29.125,
+      "SKIN": 32.579,
+      "POWER_AMPLIFIER": 32.478,
+      "NPU": 34.677
+    }
+  },
+  "battery_after": {
+    "usb_powered": true,
+    "ac_powered": false,
+    "wireless_powered": false,
+    "status": 5,
+    "health": 2,
+    "level": 100,
+    "voltage_mv": 4377,
+    "temperature_tenths_c": 291,
+    "charge_counter_uah": 952000
+  },
+  "bg_after": {
+    "loadavg": "14.87 15.07 15.26 1/5139 20833",
+    "proc_stat_cpu_pct": 5.170387779083431,
+    "proc_stat_busy_jiffies": 44,
+    "proc_stat_total_jiffies": 851,
+    "top_10_other_processes": [
+      {
+        "pid": 494,
+        "user": "root",
+        "cpu_pct_single_core": 3.4,
+        "mem_pct": 0.0,
+        "time": "5:34.22",
+        "args": "[ipi_cpu_dvfs_rt]"
+      },
+      {
+        "pid": 20724,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/5:0]"
+      },
+      {
+        "pid": 20697,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/2:1]"
+      },
+      {
+        "pid": 20476,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.34",
+        "args": "[kworker/u32:0-adb]"
+      },
+      {
+        "pid": 20381,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/3:2]"
+      },
+      {
+        "pid": 20303,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.14",
+        "args": "[kworker/6:1-events_freezable_power_]"
+      },
+      {
+        "pid": 20209,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/4:1-mm_percpu_wq]"
+      },
+      {
+        "pid": 20208,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/5:2-mm_percpu_wq]"
+      },
+      {
+        "pid": 20093,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/0:2-mm_percpu_wq]"
+      },
+      {
+        "pid": 20057,
+        "user": "root",
+        "cpu_pct_single_core": 0.0,
+        "mem_pct": 0.0,
+        "time": "0:00.00",
+        "args": "[kworker/2:2-events]"
+      }
+    ]
+  },
+  "anomaly_attempt": 1,
+  "bg_anomaly": false
+}
